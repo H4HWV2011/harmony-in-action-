@@ -28,6 +28,12 @@ Use photographs with descriptive alternative text and accurate captions. Preserv
 
 **Photo record:** Main Street, Mount Hope, West Virginia; original repository filename `927824011_122199067502913767_7945099906943585260_n.jpg`. Photographer, capture date and reuse/credit terms have not been supplied and must be confirmed before broader republication. Do not invent attribution or assume a license from repository inclusion.
 
+## Project-specific conceptual artwork
+
+- [Mount Hope’s Cheerful Train Mural](Mount%20Hope%E2%80%99s%20Cheerful%20Train%20Mural.png) — conceptual artwork associated with the [Fayette County Community Arts Center](../common-ground/initiatives/fccac/README.md). Classification: proposed public-art concept, not documentary photography, a completed improvement or an approved design. Artist attribution, creation method and reuse terms remain to be documented; applicable third-party rights must be addressed before implementation or broader reuse.
+
+Keep conceptual art clearly captioned wherever it appears. Preserve the source image unchanged and distinguish it from photographs of existing conditions and from technical architectural or engineering documents. Project-specific artwork may retain its own colors while surrounding page elements follow the institutional conceptual palette.
+
 ## Reusable graphics
 
 - [Institutional framework](institutional-framework.svg)
