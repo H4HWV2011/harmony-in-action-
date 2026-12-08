@@ -6,7 +6,11 @@ The Greater Kanawha Valley Foundation
 
 - Historical BBLI capacity-building grant: Bridging the Gap: Volunteer Orientation and Coalfields Chronicles Initiative.
 - Recipient: Harmony for Hope, Inc.
-- Final report submitted July 28, 2026. According to the president's December 8, 2026 clarification, TGKVF required no further report; historical reporting is complete on that basis. No outstanding reporting action is recorded.
+- Amount: $10,000.
+- Award letter received: December 2023.
+- Funding received: approximately spring 2024.
+- Grant period: 2024–2025.
+- Final report due in 2025; not submitted until July 28, 2026. According to the president's December 8, 2026 clarification, TGKVF required no further report; historical reporting is complete on that basis. No outstanding reporting action is recorded.
 - This entry is a historical grant index; the original grant records are not reproduced here.
 
 No new funding or stewardship agreement is established. This record does not relate to the intended MountainShares DUNA's assets or governance.

@@ -6,7 +6,7 @@
 
 ## Historical grant
 
-**Bridging the Gap: Volunteer Orientation and Coalfields Chronicles Initiative.** Final report submitted July 28, 2026; closeout confirmation requested August 4. Harmony for Hope's president clarified on December 8, 2026 that TGKVF thanked the organization, wished it well and required no further report. Historical reporting is complete according to the president; no outstanding reporting action is recorded.
+**Bridging the Gap: Volunteer Orientation and Coalfields Chronicles Initiative.** $10,000 capacity-building grant for 2024–2025. Award letter received December 2023; funding received approximately spring 2024. The final report was due in 2025 and submitted July 28, 2026; closeout confirmation requested August 4, 2026. Harmony for Hope's president clarified on December 8, 2026 that TGKVF thanked the organization, wished it well and required no further report. Historical reporting is complete according to the president; no outstanding reporting action is recorded.
 
 The grant experience and ensuing organizational learning are part of Common Ground's predevelopment history. See [institutional capacity-building history and research sources](../../predevelopment/capacity-building/README.md).
 

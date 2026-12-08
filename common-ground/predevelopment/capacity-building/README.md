@@ -6,7 +6,7 @@
 
 ## Building Bridges Leadership Institute (BBLI)
 
-[The Greater Kanawha Valley Foundation (TGKVF)](../../organizations/greater-kanawha-valley-foundation/README.md) provided capacity-building support to Harmony for Hope, Inc. under the project titled **Bridging the Gap: Volunteer Orientation and Coalfields Chronicles Initiative**. The reported grant amount was $10,000. This investment is recorded as part of Harmony for Hope's institutional predevelopment history.
+[The Greater Kanawha Valley Foundation (TGKVF)](../../organizations/greater-kanawha-valley-foundation/README.md) provided capacity-building support to Harmony for Hope, Inc. under the project titled **Bridging the Gap: Volunteer Orientation and Coalfields Chronicles Initiative**. The $10,000 capacity-building grant was awarded for 2024–2025. Harmony for Hope received the award letter in December 2023 and received funding around spring 2024, as recalled by the organization's president. This investment is part of Harmony for Hope's institutional predevelopment history.
 
 The experience forms part of the history of institutional capacity preceding Common Ground. Harmony for Hope's practitioner account describes organizational learning and subsequent work in governance, documentation, infrastructure and resource coordination. This history should not be read as a claim that TGKVF funded every subsequent development or approved the current prospectus.
 
@@ -14,9 +14,12 @@ The experience forms part of the history of institutional capacity preceding Com
 
 | Date | Evidence or event | Status and interpretation |
 | --- | --- | --- |
-| 2024–2025 | BBLI capacity-building program period and historical grant relationship | Historical capacity-building support |
+| December 2023 | Award letter received | Historical award notification |
+| Spring 2024 (approximate) | Grant funding received | $10,000 capacity-building investment |
+| 2024–2025 | Awarded grant period | Historical capacity-building work |
+| 2025 | Original final report due | Report was not submitted by the original deadline |
 | Summer 2025 | Independent BBLI program assessment conducted by Red Spruce Collective | Program-level evaluation commissioned by TGKVF |
-| July 28, 2026 | Harmony for Hope submitted its final grant report | Report submission documented by sender; acknowledged as late |
+| July 28, 2026 | Harmony for Hope submitted its final grant report | Delayed submission after the original reporting deadline; the report described the grant-period work and reasons for the delay |
 | August 4, 2026 | Harmony for Hope followed up on closeout and shared its practitioner case study | Closeout confirmation requested; no further report required, according to Harmony for Hope's president's subsequent clarification |
 | August 5, 2026 | Independent assessment shared with Harmony for Hope | Subsequent evidence-informed review |
 | August 18, 2026 | Harmony for Hope reported revising its case study after reviewing the assessment | Documented reflective practice; revision reported by author |
@@ -49,7 +52,7 @@ Later predevelopment evidence includes the [documented letters of support and si
 
 ## Historical reporting status
 
-The final report was submitted July 28, 2026. Harmony for Hope's president confirmed that TGKVF required no further reporting. The grant is recorded as historical capacity-building support, with no outstanding reporting action. This index documents organizational development and research, not a grant compliance review. Nonpublic records remain outside this index.
+The final report was originally due in 2025 and remained unsubmitted until July 28, 2026. Subsequent reflections and predevelopment milestones are included here for historical context, not represented as grant-period deliverables or expenditures. Harmony for Hope's president confirmed that TGKVF required no further reporting. The grant is recorded as historical capacity-building support, with no outstanding reporting action. This index documents organizational development and research, not a grant compliance review. Nonpublic records remain outside this index.
 
 ## Institutional boundaries
 

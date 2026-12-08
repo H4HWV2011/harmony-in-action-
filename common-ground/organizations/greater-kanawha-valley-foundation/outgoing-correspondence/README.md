@@ -6,7 +6,7 @@ The Greater Kanawha Valley Foundation
 
 | Date | Administrative or research milestone |
 | --- | --- |
-| July 28, 2026 | Final report submitted; late submission acknowledged |
+| July 28, 2026 | Final report submitted after the original 2025 due date; late submission acknowledged |
 | August 4, 2026 | Closeout confirmation requested; public practitioner case study shared |
 | August 18, 2026 | Revision of case study following review of the independent assessment reported |
 
