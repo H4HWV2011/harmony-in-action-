@@ -6,7 +6,7 @@
 
 ## Building Bridges Leadership Institute (BBLI)
 
-[The Greater Kanawha Valley Foundation (TGKVF)](../../organizations/greater-kanawha-valley-foundation/README.md) provided capacity-building support to Harmony for Hope, Inc. under the project titled **Bridging the Gap: Volunteer Orientation and Coalfields Chronicles Initiative**. The reported grant amount was $10,000. Confirm the amount, award date, approved scope, expenditure allocation and any amendments against the original award and final report before relying on these as financial or compliance evidence.
+[The Greater Kanawha Valley Foundation (TGKVF)](../../organizations/greater-kanawha-valley-foundation/README.md) provided capacity-building support to Harmony for Hope, Inc. under the project titled **Bridging the Gap: Volunteer Orientation and Coalfields Chronicles Initiative**. The reported grant amount was $10,000. This investment is recorded as part of Harmony for Hope's institutional predevelopment history.
 
 The experience forms part of the history of institutional capacity preceding Common Ground. Harmony for Hope's practitioner account describes organizational learning and subsequent work in governance, documentation, infrastructure and resource coordination. This history should not be read as a claim that TGKVF funded every subsequent development or approved the current prospectus.
 
@@ -14,7 +14,7 @@ The experience forms part of the history of institutional capacity preceding Com
 
 | Date | Evidence or event | Status and interpretation |
 | --- | --- | --- |
-| 2024–2025 | BBLI capacity-building program period and historical grant relationship | Program context; exact award terms require original documentation |
+| 2024–2025 | BBLI capacity-building program period and historical grant relationship | Historical capacity-building support |
 | Summer 2025 | Independent BBLI program assessment conducted by Red Spruce Collective | Program-level evaluation commissioned by TGKVF |
 | July 28, 2026 | Harmony for Hope submitted its final grant report | Report submission documented by sender; acknowledged as late |
 | August 4, 2026 | Harmony for Hope followed up on closeout and shared its practitioner case study | Closeout confirmation requested; no further report required, according to Harmony for Hope's president's subsequent clarification |
@@ -35,7 +35,7 @@ The experience forms part of the history of institutional capacity preceding Com
 
 The 2025 assessment describes a five-year program serving 95 organizations and 128 individuals, drawing on program records, 35 survey responses and 30 interviews. The survey had a 34% response rate among contacted stakeholders; eight Group B participant respondents limit generalization. The evaluation reports benefits from tailored consulting, networking, grant support and strategic planning, alongside challenges involving consultant fit, founder-led and volunteer-operated organizational capacity, readiness, reporting and sustained support.
 
-Relevant sections (printed page numbers): assessment methodology pp. 5–6; Group B findings pp. 16–22; staff perspectives pp. 23–25; key findings pp. 26–27; recommendations pp. 28–29. The 2024–25 cohort model provided $10,000 mini-grants and 17 consulting hours per organization (Table 07, p. 17). These are program-level figures, not audited Harmony for Hope expenditures.
+Relevant sections (printed page numbers): assessment methodology pp. 5–6; Group B findings pp. 16–22; staff perspectives pp. 23–25; key findings pp. 26–27; recommendations pp. 28–29. The 2024–25 cohort model provided $10,000 mini-grants and 17 consulting hours per organization (Table 07, p. 17). These figures describe the cohort model.
 
 The assessment identifies the value of sustained relationships, clearer expectations, better readiness matching, and closer integration of consulting with grantmaking. The practitioner account can be compared with these themes without asserting that anonymized assessment responses refer to Harmony for Hope.
 
@@ -47,14 +47,9 @@ This is a potential longitudinal, practice-based case study within Polymathmatic
 
 Later predevelopment evidence includes the [documented letters of support and signed client agreement](../README.md), the [Mount Hope Community Investment Prospectus](../../prospectus/README.md), and the [2027 Community Investment Training Cohort](../../initiatives/federal-reserve-cohort/README.md). Their existence documents subsequent activity and institutional relationships, not causal attribution to BBLI, financial independence, or demonstrated community-wide impact.
 
-## Historical records for archival verification (not outstanding reporting obligations)
+## Historical reporting status
 
-- Original approved BBLI application, award agreement and any approved amendments.
-- July 28, 2026 final report and relevant expenditure reconciliation.
-- Retain any existing closeout correspondence in restricted organizational custody, if available. No additional report or closeout follow-up is currently required according to the president; a separate formal closeout determination has not been independently verified.
-- Verified version history of the published case study.
-
-Keep original financial records, nonpublic correspondence, and personal material in restricted organizational custody. No personal apology is part of this research or funding record. No renewed solicitation is authorized by this historical index.
+The final report was submitted July 28, 2026. Harmony for Hope's president confirmed that TGKVF required no further reporting. The grant is recorded as historical capacity-building support, with no outstanding reporting action. This index documents organizational development and research, not a grant compliance review. Nonpublic records remain outside this index.
 
 ## Institutional boundaries
 
