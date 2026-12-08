@@ -1,18 +1,18 @@
 # Fayette & Mercer Community Land Trust
 
-![Land and stewardship — property and preservation](../../../media-assets/section-land.svg)
+<img src="../../../media-assets/cue-land.svg" alt="" width="20" height="20"> **Land and stewardship**
 
 Formation, proposed local governance, property stewardship and organizational development.
 
-## Related organizations <img src="../../../media-assets/cue-institution.svg" alt="" width="16" height="16">
+## Related organizations
 
-- <img src="../../../media-assets/cue-institution.svg" alt="" width="16" height="16"> [Harmony for Hope, Inc.](../../organizations/harmony-for-hope/README.md)
-- <img src="../../../media-assets/cue-investment.svg" alt="" width="16" height="16"> [Beckley Area Foundation](../../organizations/beckley-area-foundation/README.md)
-- <img src="../../../media-assets/cue-land.svg" alt="" width="16" height="16"> [West Virginia Land Stewardship Corporation](../../organizations/wv-land-stewardship-corporation/README.md)
+- <img src="../../../media-assets/cue-institution.svg" alt="" width="20" height="20"> [Harmony for Hope, Inc.](../../organizations/harmony-for-hope/README.md)
+- <img src="../../../media-assets/cue-investment.svg" alt="" width="20" height="20"> [Beckley Area Foundation](../../organizations/beckley-area-foundation/README.md)
+- [West Virginia Land Stewardship Corporation](../../organizations/wv-land-stewardship-corporation/README.md)
 
 Links identify relevant institutional records, not confirmed commitments.
 
-## Documents <img src="../../../media-assets/cue-land.svg" alt="" width="16" height="16">
+## Documents
 
 Public project documents will be indexed here as they are added.
 

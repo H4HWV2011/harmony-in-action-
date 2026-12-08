@@ -1,6 +1,6 @@
 # Mount Hope Community Investment Prospectus
 
-![Investment & enterprise — Capital · local opportunity](../../media-assets/section-investment.svg)
+<img src="../../media-assets/cue-investment.svg" alt="" width="20" height="20"> **Investment and enterprise**
 
 ## November 16, 2026 edition
 

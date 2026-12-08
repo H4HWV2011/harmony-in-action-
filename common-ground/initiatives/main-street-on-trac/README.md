@@ -1,18 +1,18 @@
 # Main Street / ON TRAC
 
-![Investment and enterprise — capital and local opportunity](../../../media-assets/section-investment.svg)
+<img src="../../../media-assets/cue-investment.svg" alt="" width="20" height="20"> **Investment and enterprise**
 
 Main Street community development and related institutional coordination.
 
-## Related organizations <img src="../../../media-assets/cue-institution.svg" alt="" width="16" height="16">
+## Related organizations
 
-- <img src="../../../media-assets/cue-investment.svg" alt="" width="16" height="16"> [Main Street West Virginia](../../organizations/main-street-west-virginia/README.md)
-- <img src="../../../media-assets/cue-institution.svg" alt="" width="16" height="16"> [City of Mount Hope](../../organizations/city-of-mount-hope/README.md)
-- <img src="../../../media-assets/cue-investment.svg" alt="" width="16" height="16"> [New River Gorge Regional Development Authority](../../organizations/nrgrda/README.md)
+- [Main Street West Virginia](../../organizations/main-street-west-virginia/README.md)
+- <img src="../../../media-assets/cue-institution.svg" alt="" width="20" height="20"> [City of Mount Hope](../../organizations/city-of-mount-hope/README.md)
+- [New River Gorge Regional Development Authority](../../organizations/nrgrda/README.md)
 
 Links identify relevant institutional records, not confirmed commitments.
 
-## Documents <img src="../../../media-assets/cue-investment.svg" alt="" width="16" height="16">
+## Documents
 
 Public project documents will be indexed here as they are added.
 
