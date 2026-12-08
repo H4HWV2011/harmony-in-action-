@@ -1,13 +1,38 @@
 # Common Ground
 
-*Working project title — Harmony in Action*
+*Planting trees for generations whose shade we may never enjoy.*
 
-This section brings together the Mount Hope Community Investment Prospectus and associated community development initiatives, research and institutional relationships. It documents the physical and institutional foundations of the broader MountainShares vision. MountainShares is the planned DUNA; MountainShares Commons is its public-facing application. The community land trust is a distinct proposed institution.
+**An Appalachian living laboratory for interdisciplinary research, community development and institutional innovation.**
+
+Common Ground is the first place-based project of Harmony in Action, an initiative of Harmony for Hope, Inc. Grounded in Polymathmatic Geography, it brings together the Mount Hope Community Investment Prospectus and related initiatives to investigate how place, people, institutions, culture, economics and technology interact in existing Appalachian communities.
+
+Beginning with work in Mount Hope and extending to community development opportunities in Fayette and Mercer counties, the project brings together cultural preservation, community investment, local entrepreneurship, knowledge exchange and accountable property stewardship. The aim is to establish enduring community capacity rather than create a community around a predetermined technology.
+
+## Project components
+
+- [Mount Hope Community Investment Prospectus](prospectus/README.md) — the foundational investment document.
+- [Fayette County Community Arts Center](initiatives/fccac/README.md) — cultural activity, historic preservation and proposed adaptive reuse.
+- [Fayette & Mercer Community Land Trust](initiatives/community-land-trust/README.md) — development of a distinct, locally governed stewardship institution.
+- [Community Conversations on Main](initiatives/community-conversations-on-main/README.md) — public dialogue and knowledge exchange.
+- [Main Street / ON TRAC](initiatives/main-street-on-trac/README.md) — downtown development and institutional coordination.
+- [Community Champion Fellowship](initiatives/community-champion-fellowship/README.md) — community leadership development.
+- [Oakvale Area Outreach](initiatives/oakvale-area-outreach/README.md) — community outreach in Mercer County.
+- [Community Investment Training Cohort](initiatives/federal-reserve-cohort/README.md) — investment readiness and institutional capacity.
+
+## Relationship to longer-term development
+
+Common Ground establishes physical, social and institutional foundations while technology development proceeds in parallel. The proposed community land trust is intended to be incubated by Harmony for Hope and ultimately become independent, subject to appropriate legal and governance arrangements.
+
+As the land trust begins to demonstrate success, the intention is for MountainShares to be sufficiently developed to begin recruiting members for its planned decentralized unincorporated nonprofit association (DUNA). MountainShares is the intended member-governed institution; MountainShares Commons is its public-facing application. ALLIS is a distinct computational intelligence and governance development, not the land trust or the DUNA. These developments retain their respective purposes, responsibilities and governance.
+
+## Research and collaboration
+
+Common Ground offers a potential setting for interdisciplinary collaboration, including geography, community and regional economics, entrepreneurship, institutional governance, cultural preservation and computational systems. Community members are prospective participants in shaping the work, not simply its beneficiaries. Formal academic research, institutional commitments and human-participant studies are subject to the relevant approvals, consent and privacy safeguards; no such approvals or commitments are implied by inclusion here.
 
 ## Explore
 
 - [Investment prospectus](prospectus/README.md)
-- [Initiatives](initiatives/README.md)
+- [All initiatives](initiatives/README.md)
 - [Find your organization](organizations/README.md)
 - [Research](research/README.md)
 - [Progress reports](progress-reports/README.md)
