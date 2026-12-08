@@ -27,10 +27,6 @@ Beginning with work in Mount Hope and extending to community development opportu
 
 ## Relationship to longer-term development
 
-![Layered relationship between intellectual foundations, institutional implementation, community development and parallel technology work.](../media-assets/layered-institutional-atlas.svg)
-
-*Conceptual illustration; the separate technology work does not establish a dependency for community programs.*
-
 ![Community land trust success and parallel MountainShares readiness inform intended DUNA recruitment. Commons is the public-facing application.](../media-assets/development-relationships.svg)
 
 Common Ground establishes physical, social and institutional foundations while technology development proceeds in parallel. The proposed community land trust is intended to be incubated by Harmony for Hope and ultimately become independent, subject to appropriate legal and governance arrangements.
