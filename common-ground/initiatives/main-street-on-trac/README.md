@@ -10,6 +10,12 @@ Main Street community development and related institutional coordination.
 - <img src="../../../media-assets/cue-institution.svg" alt="" width="20" height="20"> [City of Mount Hope](../../organizations/city-of-mount-hope/README.md)
 - [New River Gorge Regional Development Authority](../../organizations/nrgrda/README.md)
 
+- <img src="../../../media-assets/cue-culture.svg" alt="" width="20" height="20"> [National Coal Heritage Area](../../organizations/national-coal-heritage-area/README.md) — prospective downtown heritage coordination
+
+## Related initiative
+
+- [Mount Hope Historic Walking Trail](../mount-hope-historic-walking-trail/README.md)
+
 Links identify relevant institutional records, not confirmed commitments.
 
 ## Documents

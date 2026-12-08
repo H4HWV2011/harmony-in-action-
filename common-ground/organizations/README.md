@@ -18,6 +18,7 @@ This directory includes the maintaining organization, institutional contacts, re
 
 ## <img src="../../media-assets/cue-culture.svg" alt="" width="20" height="20"> Culture and community
 
+- [National Coal Heritage Area (NCHA)](national-coal-heritage-area/README.md) — Existing heritage and signage-project relationship; further downtown collaboration proposed
 - [Starry Eyes Media](starry-eyes-media/README.md) — Prospective media and communications collaborator; no project commitment inferred
 
 ## <img src="../../media-assets/cue-investment.svg" alt="" width="20" height="20"> Investment and enterprise

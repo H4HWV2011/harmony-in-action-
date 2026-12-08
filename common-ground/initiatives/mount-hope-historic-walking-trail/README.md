@@ -1,0 +1,25 @@
+# Mount Hope Historic Walking Trail
+
+<img src="../../../media-assets/cue-culture.svg" alt="" width="20" height="20"> **Culture and community**
+
+Historic interpretation, heritage tourism and connections to Mount Hope's downtown Main Street corridor.
+
+[Explore the public walking trail website](https://harmonyforhopewv.org/mhhwt/)
+
+The Coal Heritage Discovery Center is a prominent feature of the trail. Harmony for Hope identifies the trail website as an outcome of the historic signage project that developed outside the project's reportable timeframe. The trail connects heritage interpretation with the broader Common Ground community development effort.
+
+## Related organizations
+
+- [Harmony for Hope, Inc.](../../organizations/harmony-for-hope/README.md)
+- [National Coal Heritage Area](../../organizations/national-coal-heritage-area/README.md)
+- [City of Mount Hope](../../organizations/city-of-mount-hope/README.md)
+
+## Related initiatives
+
+- [Fayette County Community Arts Center](../fccac/README.md)
+- [Main Street / ON TRAC](../main-street-on-trac/README.md)
+- [Mount Hope Community Investment Prospectus](../../prospectus/README.md)
+
+Further coordination with NCHA was proposed December 8, 2026. No new commitment is implied. The historical grant closeout is a separate administrative matter.
+
+[All initiatives](../README.md) · [Project overview](../../README.md)
