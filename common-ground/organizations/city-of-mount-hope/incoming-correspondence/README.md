@@ -1,6 +1,6 @@
 # Incoming correspondence
 
-![Incoming correspondence — contextual institution marker](../../../../media-assets/record-institution-incoming.svg)
+<img src="../../../../media-assets/cue-institution.svg" alt="" width="20" height="20"> **Institutional identity**
 
 City of Mount Hope
 

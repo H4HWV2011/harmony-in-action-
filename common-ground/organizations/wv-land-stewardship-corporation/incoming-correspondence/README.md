@@ -1,6 +1,6 @@
 # Incoming correspondence
 
-![Incoming correspondence — contextual land marker](../../../../media-assets/record-land-incoming.svg)
+<img src="../../../../media-assets/cue-land.svg" alt="" width="20" height="20"> **Land and stewardship**
 
 West Virginia Land Stewardship Corporation
 

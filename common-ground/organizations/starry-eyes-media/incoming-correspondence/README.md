@@ -1,6 +1,6 @@
 # Incoming correspondence
 
-![Incoming correspondence — contextual culture marker](../../../../media-assets/record-culture-incoming.svg)
+<img src="../../../../media-assets/cue-culture.svg" alt="" width="20" height="20"> **Culture and community**
 
 Starry Eyes Media
 
