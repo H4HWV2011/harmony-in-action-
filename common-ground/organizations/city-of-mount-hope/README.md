@@ -1,5 +1,7 @@
 # City of Mount Hope
 
+![Institutional identity — organizations and accountability](../../../media-assets/domain-institution.svg)
+
 **Relationship:** Local governmental stakeholder; no endorsement inferred.
 
 ## Related initiatives

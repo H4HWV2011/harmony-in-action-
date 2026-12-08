@@ -1,5 +1,7 @@
 # WV Hive
 
+![Investment and enterprise — capital and local opportunity](../../../media-assets/domain-investment.svg)
+
 **Relationship:** Entrepreneurship resource; no project commitment inferred.
 
 ## Related initiatives

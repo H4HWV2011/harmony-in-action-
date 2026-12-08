@@ -1,5 +1,7 @@
 # Beckley Area Foundation
 
+![Investment and enterprise — capital and local opportunity](../../../media-assets/domain-investment.svg)
+
 **Relationship:** Prospective participant; no commitment recorded here.
 
 ## Related initiatives

@@ -1,5 +1,7 @@
 # Starry Eyes Media
 
+![Culture and community — people, heritage and learning](../../../media-assets/domain-culture.svg)
+
 **Relationship:** Prospective media and communications collaborator; no project commitment inferred.
 
 ## Related initiatives

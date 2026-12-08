@@ -1,5 +1,7 @@
 # New River Gorge Regional Development Authority
 
+![Investment and enterprise — capital and local opportunity](../../../media-assets/domain-investment.svg)
+
 **Relationship:** Regional development resource; no commitment inferred.
 
 ## Related initiatives
