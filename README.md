@@ -24,6 +24,12 @@ The intellectual foundation of this effort is **Polymathmatic Geography**, an in
 
 > Planting trees for generations whose shade we may never enjoy.
 
+<p align="center"><img src="media-assets/927824011_122199067502913767_7945099906943585260_n.jpg" alt="Historic brick storefronts and the painted Aide's Department Store sign along Main Street in Mount Hope, West Virginia, beneath a warm evening sky." width="500"></p>
+
+<p align="center"><em>Historic downtown Mount Hope, West Virginia — the initial geographic setting for Common Ground.</em></p>
+
+[Explore Common Ground](common-ground/README.md) · [View original photograph and visual standards](media-assets/VISUAL-IDENTITY.md)
+
 Our purpose is to develop lasting community capacity and opportunities that extend beyond the tenure of the individuals who initiate this work. Community participation, independent inquiry and responsible stewardship are central to that purpose.
 
 The living laboratory is a developing research and collaboration framework, not a claim of established university partnerships or approved human-subjects research. Any formal research involving participants will require appropriate consent, privacy protections and applicable institutional review.

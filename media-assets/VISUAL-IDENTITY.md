@@ -15,6 +15,19 @@ Use each color consistently as a concept identifier, never as the only way to co
 
 Visuals are explanatory diagrams, not legal ownership charts, architectural renderings, surveyed maps, evidence of agreements or verified progress. Distinguish current activity from proposals. Keep original documents unchanged and link to source records. Use real project imagery only when appropriate for public release and with attribution where required.
 
+## Place-based photography
+
+The [Main Street photograph](927824011_122199067502913767_7945099906943585260_n.jpg) is the primary geographic image for Common Ground's initial work in Mount Hope. It complements the Tree of Life logo, which remains the institutional identifier for Harmony for Hope and Harmony in Action. The original photograph is retained unchanged. Its brick storefronts, gold road markings and warm sky complement the established conceptual palette without changing it.
+
+- **Institutional pages:** deep forest, original logo, clear typography and institutional relationship graphics.
+- **Common Ground:** documentary photographs of the actual community, cartographic context and dimensional graphics that clarify relationships.
+- **Community Conversations on Main:** rose for culture and community, authentic downtown photography and, when available and authorized, documentary images of actual gatherings.
+- **Research and progress:** accessible maps, charts, timelines and diagrams tied to evidence and source records.
+
+Use photographs with descriptive alternative text and accurate captions. Preserve the original aspect ratio in documentation; a future website may use responsive crops that retain the subject and do not alter the original file. Do not imply that a photographed building is owned by Harmony for Hope or that a proposed project is completed. Distinguish photographs, conceptual illustrations, surveyed maps and architectural proposals. Prefer genuine local imagery over generic or synthetic substitutes when documenting actual places.
+
+**Photo record:** Main Street, Mount Hope, West Virginia; original repository filename `927824011_122199067502913767_7945099906943585260_n.jpg`. Photographer, capture date and reuse/credit terms have not been supplied and must be confirmed before broader republication. Do not invent attribution or assume a license from repository inclusion.
+
 ## Reusable graphics
 
 - [Institutional framework](institutional-framework.svg)

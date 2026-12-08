@@ -4,6 +4,10 @@
 
 **An Appalachian living laboratory for interdisciplinary research, community development and institutional innovation.**
 
+<p align="center"><img src="../media-assets/927824011_122199067502913767_7945099906943585260_n.jpg" alt="Historic brick storefronts and the painted Aide's Department Store sign along Main Street in Mount Hope, West Virginia, beneath a warm evening sky." width="620"></p>
+
+<p align="center"><em>Main Street, Mount Hope, West Virginia. Documentary photograph of the existing downtown streetscape; not a proposed redevelopment rendering.</em></p>
+
 Common Ground is the first place-based project of Harmony in Action, an initiative of Harmony for Hope, Inc. Grounded in Polymathmatic Geography, it brings together the Mount Hope Community Investment Prospectus and related initiatives to investigate how place, people, institutions, culture, economics and technology interact in existing Appalachian communities.
 
 Beginning with work in Mount Hope and extending to community development opportunities in Fayette and Mercer counties, the project brings together cultural preservation, community investment, local entrepreneurship, knowledge exchange and accountable property stewardship. The aim is to establish enduring community capacity rather than create a community around a predetermined technology.
