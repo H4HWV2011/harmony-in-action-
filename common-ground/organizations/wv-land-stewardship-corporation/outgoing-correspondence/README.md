@@ -1,5 +1,7 @@
 # Outgoing correspondence
 
+![Outgoing correspondence — contextual land marker](../../../../media-assets/record-land-outgoing.svg)
+
 West Virginia Land Stewardship Corporation
 
 ## December 8, 2026 — Technical Guidance for a Proposed Fayette–Mercer Community Land Trust
