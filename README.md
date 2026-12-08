@@ -11,3 +11,13 @@ We recognize that sustainable community development requires the participation o
 The inclusion of an organization within this repository does not necessarily indicate a formal partnership, endorsement or financial commitment. Institutional relationships are documented according to their respective stages of development.
 
 **Uniting communities with music, art and Appalachian heritage through technology.**
+
+## Explore Harmony in Action
+
+- [Common Ground — initial community development project](common-ground/README.md)
+- [Community investment prospectus](common-ground/prospectus/README.md)
+- [Project initiatives](common-ground/initiatives/README.md)
+- [Find your organization](common-ground/organizations/README.md)
+- [Research](common-ground/research/README.md)
+- [Progress reports](common-ground/progress-reports/README.md)
+- [Copyright and public use](COPYRIGHT.md)
