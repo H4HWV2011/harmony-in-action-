@@ -1,5 +1,7 @@
 # Harmony in Action
 
+<p align="center"><img src="media-assets/Untitled%20%28Logo%29.png" alt="Harmony for Hope Tree of Life logo" width="160"></p>
+
 *An initiative of Harmony for Hope, Inc.*
 
 Harmony in Action is Harmony for Hope's institutional approach to putting interdisciplinary research and community development into practice. This repository is intended to provide a publicly accessible record of our community development efforts, bringing together research, project documentation, institutional correspondence and opportunities for collaboration.
@@ -13,6 +15,8 @@ The inclusion of an organization within this repository does not necessarily ind
 **Uniting communities with music, art and Appalachian heritage through technology.**
 
 ## Intellectual foundation and first project
+
+![Polymathmatic Geography informs Harmony in Action, with Common Ground as its first place-based living laboratory.](media-assets/institutional-framework.svg)
 
 The intellectual foundation of this effort is **Polymathmatic Geography**, an interdisciplinary approach to understanding the relationships between people, place, culture, economics, institutions and technology. It precedes the development of the individual projects documented here.
 
@@ -33,3 +37,4 @@ The living laboratory is a developing research and collaboration framework, not 
 - [Research](common-ground/research/README.md)
 - [Progress reports](common-ground/progress-reports/README.md)
 - [Copyright and public use](COPYRIGHT.md)
+- [Visual identity and information design](media-assets/VISUAL-IDENTITY.md)

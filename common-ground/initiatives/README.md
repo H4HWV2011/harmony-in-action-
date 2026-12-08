@@ -1,5 +1,7 @@
 # Initiatives
 
+![Common Ground domains of work: research, stewardship, community participation and investment.](../../media-assets/common-ground-domains.svg)
+
 - [Fayette & Mercer Community Land Trust](community-land-trust/README.md) — Formation, proposed local governance, property stewardship and organizational development.
 - [Community Conversations on Main](community-conversations-on-main/README.md) — Public programming, guest invitations, educational conversations and related cultural production.
 - [Fayette County Community Arts Center](fccac/README.md) — Preservation, stabilization and redevelopment documentation.

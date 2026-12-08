@@ -1,5 +1,7 @@
 # Find your organization
 
+![Locate your organization, explore related initiatives, and review public institutional records.](../../media-assets/institutional-directory.svg)
+
 This directory includes the maintaining organization, institutional contacts, resources and prospective collaborators. Entries are navigation aids, not a declaration of formal partnership, endorsement, financial commitment or participation. Status descriptions are preliminary until supported by publishable records.
 
 - [Harmony for Hope, Inc.](harmony-for-hope/README.md) — Maintaining organization

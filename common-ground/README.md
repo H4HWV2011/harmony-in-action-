@@ -10,6 +10,8 @@ Beginning with work in Mount Hope and extending to community development opportu
 
 ## Project components
 
+![Four overlapping domains: research and geography, land and stewardship, culture and community, and investment and enterprise; technology proceeds in parallel.](../media-assets/common-ground-domains.svg)
+
 - [Mount Hope Community Investment Prospectus](prospectus/README.md) — the foundational investment document.
 - [Fayette County Community Arts Center](initiatives/fccac/README.md) — cultural activity, historic preservation and proposed adaptive reuse.
 - [Fayette & Mercer Community Land Trust](initiatives/community-land-trust/README.md) — development of a distinct, locally governed stewardship institution.
@@ -20,6 +22,8 @@ Beginning with work in Mount Hope and extending to community development opportu
 - [Community Investment Training Cohort](initiatives/federal-reserve-cohort/README.md) — investment readiness and institutional capacity.
 
 ## Relationship to longer-term development
+
+![Community land trust success and parallel MountainShares readiness inform intended DUNA recruitment. Commons is the public-facing application.](../media-assets/development-relationships.svg)
 
 Common Ground establishes physical, social and institutional foundations while technology development proceeds in parallel. The proposed community land trust is intended to be incubated by Harmony for Hope and ultimately become independent, subject to appropriate legal and governance arrangements.
 
