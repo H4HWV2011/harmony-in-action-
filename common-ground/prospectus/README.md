@@ -1,5 +1,7 @@
 # Mount Hope Community Investment Prospectus
 
+![Investment & enterprise — Capital · local opportunity](../../media-assets/domain-investment.svg)
+
 ## November 16, 2026 edition
 
 **Culture, Commerce and a Main Street Worth Reinvesting In**

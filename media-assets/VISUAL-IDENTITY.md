@@ -15,6 +15,23 @@ Use each color consistently as a concept identifier, never as the only way to co
 
 Visuals are explanatory diagrams, not legal ownership charts, architectural renderings, surveyed maps, evidence of agreements or verified progress. Distinguish current activity from proposals. Keep original documents unchanged and link to source records. Use real project imagery only when appropriate for public release and with attribution where required.
 
+## Dimensional navigation system
+
+Use these reusable domain markers on landing pages, initiative pages and organization profiles. Each uses an extruded visual form, a domain symbol and a readable label. Dimensionality is for visual grouping and navigation, not a claim about hierarchy, maturity or legal control. Preserve the original logo, documentary photographs and project artwork; do not recolor them to match a section.
+
+| Domain marker | Base color | Meaning |
+| --- | --- | --- |
+| ![Institutional identity](domain-institution.svg) | #183D39 | Organizations · accountability |
+| ![Research & geography](domain-research.svg) | #235E8A | Place · evidence · knowledge |
+| ![Land & stewardship](domain-land.svg) | #28694F | Property · preservation |
+| ![Culture & community](domain-culture.svg) | #9A415C | People · heritage · learning |
+| ![Investment & enterprise](domain-investment.svg) | #916415 | Capital · local opportunity |
+| ![Technology & governance](domain-technology.svg) | #65468C | Parallel systems development |
+
+Assign one primary domain per page for navigation. Cross-domain relationships remain explicit in the text and existing explanatory diagrams. Organization markers classify the context of an entry, not the organization's own branding, governance, endorsement or relationship status. Use the institutional marker for the overall repository, organization directory and progress records. Use violet for the parallel technology and governance context rather than treating it as a fifth Common Ground work requirement.
+
+Use actual text headings and descriptive alternative text; never rely on color alone. Each navigation tile on the landing pages links to a relevant existing record. Static SVG markers use GitHub-compatible markup. Keep institutional status in plain words and preserve underlying source records.
+
 ## Place-based photography
 
 The [Main Street photograph](927824011_122199067502913767_7945099906943585260_n.jpg) is the primary geographic image for Common Ground's initial work in Mount Hope. It complements the Tree of Life logo, which remains the institutional identifier for Harmony for Hope and Harmony in Action. The original photograph is retained unchanged. Its brick storefronts, gold road markings and warm sky complement the established conceptual palette without changing it.

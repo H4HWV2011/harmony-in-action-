@@ -36,6 +36,14 @@ The living laboratory is a developing research and collaboration framework, not 
 
 ## Explore Harmony in Action
 
+| Explore the work | Explore the work |
+| --- | --- |
+| [![Research & geography: Place · evidence · knowledge](media-assets/domain-research.svg)](common-ground/research/README.md) | [![Land & stewardship: Property · preservation](media-assets/domain-land.svg)](common-ground/initiatives/community-land-trust/README.md) |
+| [![Culture & community: People · heritage · learning](media-assets/domain-culture.svg)](common-ground/initiatives/README.md#culture-and-community) | [![Investment & enterprise: Capital · local opportunity](media-assets/domain-investment.svg)](common-ground/prospectus/README.md) |
+| [![Institutional identity: Organizations · accountability](media-assets/domain-institution.svg)](common-ground/organizations/README.md) | [![Technology & governance: Parallel systems development](media-assets/domain-technology.svg)](common-ground/README.md#relationship-to-longer-term-development) |
+
+*Select a domain to explore its records. Violet identifies parallel technology development, not a prerequisite for public community programs. Colors describe subjects, not status, ownership or partnership.*
+
 - [Common Ground — first place-based project](common-ground/README.md)
 - [Community investment prospectus](common-ground/prospectus/README.md)
 - [Project initiatives](common-ground/initiatives/README.md)

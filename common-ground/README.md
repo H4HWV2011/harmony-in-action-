@@ -39,6 +39,14 @@ Common Ground offers a potential setting for interdisciplinary collaboration, in
 
 ## Explore
 
+| Explore the work | Explore the work |
+| --- | --- |
+| [![Research & geography: Place · evidence · knowledge](../media-assets/domain-research.svg)](research/README.md) | [![Land & stewardship: Property · preservation](../media-assets/domain-land.svg)](initiatives/community-land-trust/README.md) |
+| [![Culture & community: People · heritage · learning](../media-assets/domain-culture.svg)](initiatives/README.md#culture-and-community) | [![Investment & enterprise: Capital · local opportunity](../media-assets/domain-investment.svg)](prospectus/README.md) |
+| [![Institutional identity: Organizations · accountability](../media-assets/domain-institution.svg)](organizations/README.md) | [![Technology & governance: Parallel systems development](../media-assets/domain-technology.svg)](README.md#relationship-to-longer-term-development) |
+
+*Select a domain to explore its records. Violet identifies parallel technology development, not a prerequisite for public community programs. Colors describe subjects, not status, ownership or partnership.*
+
 - [Investment prospectus](prospectus/README.md)
 - [All initiatives](initiatives/README.md)
 - [Find your organization](organizations/README.md)
