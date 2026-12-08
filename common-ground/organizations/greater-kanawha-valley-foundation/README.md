@@ -24,6 +24,6 @@ The grant experience and ensuing organizational learning are part of Common Grou
 
 This organizational record pertains to Harmony for Hope, Inc., not the separate intended MountainShares DUNA, its application, the proposed independent land trust or ALLIS. No prospective financial stewardship arrangement is represented as established.
 
-This is a limited historical index in a private repository. Do not publish nonpublic correspondence, financial records, personal reflections or internal strategy without separate review and authorization.
+This public historical record documents TGKVF's capacity-building relationship with Harmony for Hope and its place in Common Ground's predevelopment history.
 
 [Organization directory](../README.md) · [Predevelopment](../../predevelopment/README.md)

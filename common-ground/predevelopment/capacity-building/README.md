@@ -2,7 +2,7 @@
 
 <img src="../../../media-assets/cue-institution.svg" alt="" width="20" height="20"> **Institutional identity** · <img src="../../../media-assets/cue-investment.svg" alt="" width="20" height="20"> **Predevelopment investment** · <img src="../../../media-assets/cue-research.svg" alt="" width="20" height="20"> **Research and geography**
 
-**Record classification:** Historical predevelopment evidence. Internal review copy in the private Harmony in Action repository; review all records for publication suitability before any change of repository visibility. This index contains public source links and limited organizational-level summaries, not private correspondence or personal material.
+**Record classification:** Public historical predevelopment evidence documenting Harmony for Hope's institutional capacity-building history, published research, and organizational development.
 
 ## Building Bridges Leadership Institute (BBLI)
 
