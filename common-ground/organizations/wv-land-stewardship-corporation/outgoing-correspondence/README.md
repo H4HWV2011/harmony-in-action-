@@ -13,6 +13,6 @@ West Virginia Land Stewardship Corporation
 
 **Correspondence status:** Sent by email on December 8, 2026, as confirmed by Harmony for Hope's president. Receipt has not been confirmed; no response has been recorded.
 
-The original signed PDF is designated for this directory and is pending upload. The document link will become active when the file is added.
+The original signed PDF is available in this directory through the document link above.
 
 [Organization overview](../README.md) · [Community land trust](../../../initiatives/community-land-trust/README.md)
