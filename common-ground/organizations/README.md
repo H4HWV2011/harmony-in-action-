@@ -26,6 +26,7 @@ This directory includes the maintaining organization, institutional contacts, re
 - [Federal Reserve Bank of Richmond](federal-reserve-bank-of-richmond/README.md) — Training cohort relationship; no funding or endorsement implied
 - [Main Street West Virginia](main-street-west-virginia/README.md) — Program and coordination resource; no commitment inferred
 - [New River Gorge Regional Development Authority](nrgrda/README.md) — Regional development resource; no commitment inferred
+- [USDA Rural Development — Rural Partners Network](usda-rural-development/README.md) — Prospective funding and technical assistance resource; no funding or commitment inferred
 - [WV Hive](wv-hive/README.md) — Entrepreneurship resource; no project commitment inferred
 
 [Project overview](../README.md) · [Initiatives](../initiatives/README.md)
