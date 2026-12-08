@@ -2,7 +2,7 @@
 
 *An initiative of Harmony for Hope, Inc.*
 
-Harmony in Action provides a publicly accessible record of our community development efforts, bringing together research, project documentation, institutional correspondence and opportunities for collaboration.
+Harmony in Action is Harmony for Hope's institutional approach to putting interdisciplinary research and community development into practice. This repository is intended to provide a publicly accessible record of our community development efforts, bringing together research, project documentation, institutional correspondence and opportunities for collaboration.
 
 Through this repository, participating organizations, prospective collaborators and members of the public can explore our initiatives, understand the relationships between them and follow their development over time.
 
@@ -12,9 +12,21 @@ The inclusion of an organization within this repository does not necessarily ind
 
 **Uniting communities with music, art and Appalachian heritage through technology.**
 
+## Intellectual foundation and first project
+
+The intellectual foundation of this effort is **Polymathmatic Geography**, an interdisciplinary approach to understanding the relationships between people, place, culture, economics, institutions and technology. It precedes the development of the individual projects documented here.
+
+**Harmony in Action** is the institutional framework through which Harmony for Hope undertakes its community development work. Its first place-based project is **[Common Ground](common-ground/README.md)**, an emerging Appalachian living laboratory for interdisciplinary research, community development and institutional innovation.
+
+> Planting trees for generations whose shade we may never enjoy.
+
+Our purpose is to develop lasting community capacity and opportunities that extend beyond the tenure of the individuals who initiate this work. Community participation, independent inquiry and responsible stewardship are central to that purpose.
+
+The living laboratory is a developing research and collaboration framework, not a claim of established university partnerships or approved human-subjects research. Any formal research involving participants will require appropriate consent, privacy protections and applicable institutional review.
+
 ## Explore Harmony in Action
 
-- [Common Ground — initial community development project](common-ground/README.md)
+- [Common Ground — first place-based project](common-ground/README.md)
 - [Community investment prospectus](common-ground/prospectus/README.md)
 - [Project initiatives](common-ground/initiatives/README.md)
 - [Find your organization](common-ground/organizations/README.md)
