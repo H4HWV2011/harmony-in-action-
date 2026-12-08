@@ -1,6 +1,6 @@
 # Outgoing correspondence
 
-![Outgoing correspondence — contextual research marker](../../../../media-assets/record-research-outgoing.svg)
+<img src="../../../../media-assets/cue-research.svg" alt="" width="20" height="20"> **Research and geography**
 
 Marshall University
 

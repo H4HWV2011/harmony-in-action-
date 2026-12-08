@@ -1,6 +1,6 @@
 # Outgoing correspondence
 
-![Outgoing correspondence — contextual investment marker](../../../../media-assets/record-investment-outgoing.svg)
+<img src="../../../../media-assets/cue-investment.svg" alt="" width="20" height="20"> **Investment and enterprise**
 
 Main Street West Virginia
 

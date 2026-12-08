@@ -1,6 +1,6 @@
 # Outgoing correspondence
 
-![Outgoing correspondence — contextual institution marker](../../../../media-assets/record-institution-outgoing.svg)
+<img src="../../../../media-assets/cue-institution.svg" alt="" width="20" height="20"> **Institutional identity**
 
 Harmony for Hope, Inc.
 
