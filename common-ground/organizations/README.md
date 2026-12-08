@@ -27,6 +27,7 @@ This directory includes the maintaining organization, institutional contacts, re
 ## <img src="../../media-assets/cue-investment.svg" alt="" width="20" height="20"> Investment and enterprise
 
 - [Beckley Area Foundation](beckley-area-foundation/README.md) — Prospective participant; no commitment recorded here
+- [The Greater Kanawha Valley Foundation (TGKVF)](greater-kanawha-valley-foundation/README.md) — Historical capacity-building funder of Harmony for Hope through BBLI; no new funding or partnership commitment
 - [Federal Reserve Bank of Richmond](federal-reserve-bank-of-richmond/README.md) — Training cohort relationship; no funding or endorsement implied
 - [Main Street West Virginia](main-street-west-virginia/README.md) — Program and coordination resource; no commitment inferred
 - [New River Gorge Regional Development Authority](nrgrda/README.md) — Historical letter of support on file; precise scope pending review

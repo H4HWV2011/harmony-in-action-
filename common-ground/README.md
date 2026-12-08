@@ -30,6 +30,8 @@ Beginning with work in Mount Hope and extending to community development opportu
 
 [Historical predevelopment and partnership evidence](predevelopment/README.md) connects this repository to the earlier New River Gorge Safety & Heritage Mesh Pilot work and its original letters of support and signed client agreement. These documents establish the earlier relationship-building record; they do not expand the original scope of support to later initiatives.
 
+The [institutional capacity-building history](predevelopment/capacity-building/README.md) also records Harmony for Hope's earlier Building Bridges Leadership Institute experience, including the historical TGKVF grant, practitioner case study and independent program assessment. This is part of Common Ground's predevelopment foundation, not a new funding request.
+
 ## Relationship to longer-term development
 
 ![Community land trust success and parallel MountainShares readiness inform intended DUNA recruitment. Commons is the public-facing application.](../media-assets/development-relationships.svg)

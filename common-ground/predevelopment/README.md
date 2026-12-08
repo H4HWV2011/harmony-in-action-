@@ -4,6 +4,10 @@
 
 The earlier New River Gorge heritage and visitor-connectivity planning work provides a documented foundation for Harmony for Hope's community-development relationships. This index links that historical work into Common Ground without rewriting the original records or treating the earlier pilot as the same scope as the November 2026 investment prospectus.
 
+## Institutional capacity-building foundation
+
+[Building Bridges Leadership Institute — institutional capacity-building history](capacity-building/README.md) documents the earlier philanthropic investment in Harmony for Hope, the subsequent organizational learning, and relevant research sources. It precedes and contextualizes the partnership-readiness evidence below. Historical capacity-building support is a separate evidence category from letters of support and new project commitments.
+
 ## Original source repositories
 
 - [New River Gorge Safety & Heritage Mesh Pilot — partnerships and readiness](https://github.com/H4HWV2011/New-River-Gorge-Safety-Heritage-Mesh-Pilot/blob/7230a5e5c9b96b7a2d1f64a7bcc21a9f74b5884e/04_partnerships/README.md)
