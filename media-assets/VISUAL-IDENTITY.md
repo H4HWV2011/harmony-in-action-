@@ -32,6 +32,21 @@ Assign one primary domain per page for navigation. Cross-domain relationships re
 
 Use actual text headings and descriptive alternative text; never rely on color alone. Each navigation tile on the landing pages links to a relevant existing record. Static SVG markers use GitHub-compatible markup. Keep institutional status in plain words and preserve underlying source records.
 
+## Visual hierarchy and color continuity
+
+The six base colors remain stable. Use pale, domain-specific paper tones with dark ink and a restrained dimensional symbol, rather than filling every section with saturated color. Deep forest identifies institutional records; research blue, stewardship green, cultural rose, investment ochre and technology violet identify subject matter. Use colors consistently from the navigation index down to the individual document index.
+
+| Domain | Base | Light surface | Dark ink |
+| --- | --- | --- | --- |
+| Institutional identity | `#183D39` | `#E5EFEB` | `#102925` |
+| Research & geography | `#235E8A` | `#E7F0F7` | `#153E60` |
+| Land & stewardship | `#28694F` | `#E6F1E9` | `#194735` |
+| Culture & community | `#9A415C` | `#F7E9ED` | `#68293D` |
+| Investment & enterprise | `#916415` | `#F8EFD9` | `#654409` |
+| Technology & governance | `#65468C` | `#F0EAF7` | `#453063` |
+
+Three visual scales are provided: `domain-*.svg` for landing-page navigation, `section-*.svg` for compact section markers and `record-<domain>-<type>.svg` for correspondence and agreement indexes. The record marker inherits the parent organization's contextual color while its distinct symbol and text identify the record type; it never indicates approval or execution. Use actual headings and text links alongside images. Do not repeat a full conceptual diagram on a directory where a compact section marker is sufficient. The layered institutional atlas is the principal overview, not a generic banner.
+
 ## Place-based photography
 
 The [Main Street photograph](927824011_122199067502913767_7945099906943585260_n.jpg) is the primary geographic image for Common Ground's initial work in Mount Hope. It complements the Tree of Life logo, which remains the institutional identifier for Harmony for Hope and Harmony in Action. The original photograph is retained unchanged. Its brick storefronts, gold road markings and warm sky complement the established conceptual palette without changing it.
