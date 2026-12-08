@@ -1,6 +1,6 @@
 # Community Champion Fellowship
 
-![Culture and community — people, heritage and learning](../../../media-assets/domain-culture.svg)
+![Culture and community — people, heritage and learning](../../../media-assets/section-culture.svg)
 
 Fellowship planning and community leadership development.
 

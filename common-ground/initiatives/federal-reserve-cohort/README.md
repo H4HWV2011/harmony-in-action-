@@ -1,6 +1,6 @@
 # Community Investment Training Cohort
 
-![Investment and enterprise — capital and local opportunity](../../../media-assets/domain-investment.svg)
+![Investment and enterprise — capital and local opportunity](../../../media-assets/section-investment.svg)
 
 Training participation and related community investment planning.
 

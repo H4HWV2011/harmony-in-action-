@@ -1,6 +1,6 @@
 # Oakvale Area Outreach
 
-![Culture and community — people, heritage and learning](../../../media-assets/domain-culture.svg)
+![Culture and community — people, heritage and learning](../../../media-assets/section-culture.svg)
 
 Mercer County community outreach and related development activities.
 

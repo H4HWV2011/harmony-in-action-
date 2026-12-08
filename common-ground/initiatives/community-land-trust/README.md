@@ -1,6 +1,6 @@
 # Fayette & Mercer Community Land Trust
 
-![Land and stewardship — property and preservation](../../../media-assets/domain-land.svg)
+![Land and stewardship — property and preservation](../../../media-assets/section-land.svg)
 
 Formation, proposed local governance, property stewardship and organizational development.
 
