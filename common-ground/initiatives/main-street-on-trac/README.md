@@ -1,5 +1,7 @@
 # Main Street / ON TRAC
 
+![Investment and enterprise — capital and local opportunity](../../../media-assets/domain-investment.svg)
+
 Main Street community development and related institutional coordination.
 
 ## Related organizations

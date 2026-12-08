@@ -1,5 +1,7 @@
 # Community Conversations on Main
 
+![Culture and community — people, heritage and learning](../../../media-assets/domain-culture.svg)
+
 *Interesting people. Meaningful conversations. Appalachian possibilities.*
 
 <p align="center"><img src="../../../media-assets/927824011_122199067502913767_7945099906943585260_n.jpg" alt="Historic brick storefronts and the painted Aide's Department Store sign along Main Street in Mount Hope, West Virginia, beneath a warm evening sky." width="520"></p>

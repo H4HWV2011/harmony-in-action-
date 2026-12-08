@@ -1,5 +1,7 @@
 # Fayette County Community Arts Center
 
+![Culture and community — people, heritage and learning](../../../media-assets/domain-culture.svg)
+
 Preservation, stabilization and redevelopment documentation.
 
 ## Conceptual art and proposed improvements
