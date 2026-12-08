@@ -31,7 +31,7 @@ Beginning with work in Mount Hope and extending to community development opportu
 
 Common Ground establishes physical, social and institutional foundations while technology development proceeds in parallel. The proposed **community land trust** is intended to be incubated by Harmony for Hope and ultimately become independent, subject to appropriate legal and governance arrangements.
 
-As the land trust begins to demonstrate success, the intention is for MountainShares to be sufficiently developed to begin recruiting members for its planned decentralized unincorporated nonprofit association (DUNA). **MountainShares** is the intended member-governed institution; **MountainShares Commons** is its public-facing application. **ALLIS** is a distinct computational intelligence and governance development, not the land trust or the DUNA. These developments retain their respective purposes, responsibilities and governance.
+As the land trust begins to demonstrate success, the intention is for MountainShares to be sufficiently developed to begin recruiting members for its planned decentralized unincorporated nonprofit association (DUNA). **MountainShares** is the intended member-governed institution; **MountainShares Commons** is its public-facing application. **ALLIS** (Administrative Learning and Location Intelligence System) is a distinct computational intelligence and governance development owned and developed by **[Kidds Technical Services (KTS)](organizations/kidds-technical-services/README.md)**, not the land trust or the DUNA. Kidds Technical Services originated through collaboration with Harmony for Hope to develop MountainShares; ALLIS subsequently emerged as a separate KTS product. These developments retain their respective purposes, responsibilities and governance.
 
 ### Separate technical development context
 
@@ -45,7 +45,8 @@ As of December 8, 2026, the reported current ALLIS engineering focus is completi
 | <img src="../media-assets/cue-culture.svg" alt="" width="20" height="20"> **Cultural participation** | heritage, public dialogue and learning |
 | <img src="../media-assets/cue-investment.svg" alt="" width="20" height="20"> **MountainShares** | intended member-governed economic institution |
 | <img src="../media-assets/cue-technology.svg" alt="" width="20" height="20"> **MountainShares Commons** | public-facing application |
-| <img src="../media-assets/cue-technology.svg" alt="" width="20" height="20"> **ALLIS** | separate computational research and development |
+| <img src="../media-assets/cue-technology.svg" alt="" width="20" height="20"> **ALLIS** | separate computational intelligence and governance development owned by Kidds Technical Services |
+| <img src="../media-assets/cue-technology.svg" alt="" width="20" height="20"> **[Kidds Technical Services](organizations/kidds-technical-services/README.md)** | distinct technical development organization; owner and developer of ALLIS |
 
 ## Research and collaboration
 

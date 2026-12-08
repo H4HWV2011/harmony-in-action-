@@ -17,7 +17,7 @@ Visuals are explanatory diagrams, not legal ownership charts, architectural rend
 
 ## Tree of Life and editorial hierarchy
 
-The [Tree of Life framework](tree-of-life-framework.svg) is the principal overview on the repository home page. Its roots represent Polymathmatic Geography, its trunk represents institutional continuity through Harmony in Action and Common Ground, and its branches represent the interconnected areas of community work. Violet technology development is shown separately; it is not a prerequisite or a legal ownership relationship. The original logo is not replaced.
+The [Tree of Life framework](tree-of-life-framework.svg) is the principal overview on the repository home page. Its roots represent Polymathmatic Geography, its trunk represents institutional continuity through Harmony in Action and Common Ground, and its branches represent the interconnected areas of community work. Violet technology development is shown separately; it is not a prerequisite or a legal ownership relationship. ALLIS is a separate computational intelligence and governance development owned by Kidds Technical Services (KTS). Label it accordingly where named; violet does not imply that KTS owns or governs the community land trust or MountainShares DUNA. The original logo is not replaced.
 
 | Domain | Base color | Light surface | Dark ink |
 | --- | --- | --- | --- |

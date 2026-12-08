@@ -29,4 +29,8 @@ This directory includes the maintaining organization, institutional contacts, re
 - [USDA Rural Development — Rural Partners Network](usda-rural-development/README.md) — Prospective funding and technical assistance resource; no funding or commitment inferred
 - [WV Hive](wv-hive/README.md) — Entrepreneurship resource; no project commitment inferred
 
+## <img src="../../media-assets/cue-technology.svg" alt="" width="20" height="20"> Technology and governance
+
+- [Kidds Technical Services (KTS)](kidds-technical-services/README.md) — Technical development organization; owner and developer of ALLIS, distinct from Harmony for Hope, the proposed land trust and the intended MountainShares DUNA
+
 [Project overview](../README.md) · [Initiatives](../initiatives/README.md)

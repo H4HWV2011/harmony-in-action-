@@ -39,6 +39,8 @@ The living laboratory is a developing research and collaboration framework, not 
 | <img src="media-assets/cue-research.svg" alt="" width="20" height="20"> **Polymathmatic Geography** | intellectual and methodological foundation |
 | <img src="media-assets/cue-institution.svg" alt="" width="20" height="20"> **Harmony in Action** | institutional framework of Harmony for Hope |
 | <img src="media-assets/cue-institution.svg" alt="" width="20" height="20"> **Common Ground** | first place-based living laboratory |
+| <img src="media-assets/cue-technology.svg" alt="" width="20" height="20"> **[Kidds Technical Services](common-ground/organizations/kidds-technical-services/README.md)** | distinct technical development organization; owner and developer of ALLIS |
+| <img src="media-assets/cue-technology.svg" alt="" width="20" height="20"> **ALLIS** | separate computational intelligence and governance development; not the community land trust or MountainShares DUNA |
 
 ## Explore Harmony in Action
 
