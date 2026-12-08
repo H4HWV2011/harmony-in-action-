@@ -47,6 +47,10 @@ The six base colors remain stable. Use pale, domain-specific paper tones with da
 
 Three visual scales are provided: `domain-*.svg` for landing-page navigation, `section-*.svg` for compact section markers and `record-<domain>-<type>.svg` for correspondence and agreement indexes. The record marker inherits the parent organization's contextual color while its distinct symbol and text identify the record type; it never indicates approval or execution. Use actual headings and text links alongside images. Do not repeat a full conceptual diagram on a directory where a compact section marker is sufficient. The layered institutional atlas is the principal overview, not a generic banner.
 
+## Reading cues and colored vocabulary
+
+Small dimensional markers (`cue-*.svg`) precede selected real headings, key terms and navigation links. Domain-colored wordmarks (`term-*.svg`) are reserved for vocabulary guides; use the corresponding term as image alternative text and repeat the real text in the definition so search, copy and accessibility remain available. Avoid coloring entire paragraphs or every occurrence. GitHub's Markdown renderer does not reliably support custom CSS or inline text colors; these local SVG cues preserve visual meaning without relying on stripped HTML styling. Full control over selectable colored typography belongs to a future styled website.
+
 ## Place-based photography
 
 The [Main Street photograph](927824011_122199067502913767_7945099906943585260_n.jpg) is the primary geographic image for Common Ground's initial work in Mount Hope. It complements the Tree of Life logo, which remains the institutional identifier for Harmony for Hope and Harmony in Action. The original photograph is retained unchanged. Its brick storefronts, gold road markings and warm sky complement the established conceptual palette without changing it.

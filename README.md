@@ -20,9 +20,9 @@ The inclusion of an organization within this repository does not necessarily ind
 
 *Conceptual relationships, not a legal ownership or technology deployment diagram.*
 
-The intellectual foundation of this effort is **Polymathmatic Geography**, an interdisciplinary approach to understanding the relationships between people, place, culture, economics, institutions and technology. It precedes the development of the individual projects documented here.
+The intellectual foundation of this effort is <img src="media-assets/cue-research.svg" alt="" width="16" height="16"> **Polymathmatic Geography**, an interdisciplinary approach to understanding the relationships between people, place, culture, economics, institutions and technology. It precedes the development of the individual projects documented here.
 
-**Harmony in Action** is the institutional framework through which Harmony for Hope undertakes its community development work. Its first place-based project is **[Common Ground](common-ground/README.md)**, an emerging Appalachian living laboratory for interdisciplinary research, community development and institutional innovation.
+<img src="media-assets/cue-institution.svg" alt="" width="16" height="16"> **Harmony in Action** is the institutional framework through which Harmony for Hope undertakes its community development work. Its first place-based project is **[Common Ground](common-ground/README.md)**, an emerging Appalachian living laboratory for interdisciplinary research, community development and institutional innovation.
 
 > Planting trees for generations whose shade we may never enjoy.
 
@@ -36,6 +36,14 @@ Our purpose is to develop lasting community capacity and opportunities that exte
 
 The living laboratory is a developing research and collaboration framework, not a claim of established university partnerships or approved human-subjects research. Any formal research involving participants will require appropriate consent, privacy protections and applicable institutional review.
 
+## Read the key concepts
+
+| Concept | Role |
+| --- | --- |
+| <img src="media-assets/term-polymathmatic-geography.svg" alt="Polymathmatic Geography" height="26"> | **Polymathmatic Geography** — intellectual and methodological foundation |
+| <img src="media-assets/term-harmony-in-action.svg" alt="Harmony in Action" height="26"> | **Harmony in Action** — institutional framework of Harmony for Hope |
+| <img src="media-assets/term-common-ground.svg" alt="Common Ground" height="26"> | **Common Ground** — first place-based living laboratory |
+
 ## Explore Harmony in Action
 
 | Explore the work | Explore the work |
@@ -46,11 +54,11 @@ The living laboratory is a developing research and collaboration framework, not 
 
 *Select a domain to explore its records. Violet identifies parallel technology development, not a prerequisite for public community programs. Colors describe subjects, not status, ownership or partnership.*
 
-- [Common Ground — first place-based project](common-ground/README.md)
-- [Community investment prospectus](common-ground/prospectus/README.md)
-- [Project initiatives](common-ground/initiatives/README.md)
-- [Find your organization](common-ground/organizations/README.md)
-- [Research](common-ground/research/README.md)
-- [Progress reports](common-ground/progress-reports/README.md)
-- [Copyright and public use](COPYRIGHT.md)
-- [Visual identity and information design](media-assets/VISUAL-IDENTITY.md)
+- <img src="media-assets/cue-institution.svg" alt="" width="16" height="16"> [Common Ground — first place-based project](common-ground/README.md)
+- <img src="media-assets/cue-investment.svg" alt="" width="16" height="16"> [Community investment prospectus](common-ground/prospectus/README.md)
+- <img src="media-assets/cue-institution.svg" alt="" width="16" height="16"> [Project initiatives](common-ground/initiatives/README.md)
+- <img src="media-assets/cue-institution.svg" alt="" width="16" height="16"> [Find your organization](common-ground/organizations/README.md)
+- <img src="media-assets/cue-research.svg" alt="" width="16" height="16"> [Research](common-ground/research/README.md)
+- <img src="media-assets/cue-institution.svg" alt="" width="16" height="16"> [Progress reports](common-ground/progress-reports/README.md)
+- <img src="media-assets/cue-institution.svg" alt="" width="16" height="16"> [Copyright and public use](COPYRIGHT.md)
+- <img src="media-assets/cue-institution.svg" alt="" width="16" height="16"> [Visual identity and information design](media-assets/VISUAL-IDENTITY.md)
