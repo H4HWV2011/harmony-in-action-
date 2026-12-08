@@ -16,21 +16,17 @@ The inclusion of an organization within this repository does not necessarily ind
 
 ## Intellectual foundation and first project
 
-![Layered institutional atlas: Polymathmatic Geography informs Harmony in Action and Common Ground; community development and separate parallel technology development.](media-assets/layered-institutional-atlas.svg)
+![Tree of Life: intellectual roots, institutional trunk, four branches of community development and separate parallel technology work.](media-assets/tree-of-life-framework.svg)
 
-*Conceptual relationships, not a legal ownership or technology deployment diagram.*
+*The roots represent knowledge, the trunk represents institutional continuity, and the branches represent interconnected areas of community development. Conceptual relationships, not legal ownership or technology deployment.*
 
-The intellectual foundation of this effort is <img src="media-assets/cue-research.svg" alt="" width="16" height="16"> **Polymathmatic Geography**, an interdisciplinary approach to understanding the relationships between people, place, culture, economics, institutions and technology. It precedes the development of the individual projects documented here.
+The intellectual foundation of this effort is **Polymathmatic Geography**, an interdisciplinary approach to understanding the relationships between people, place, culture, economics, institutions and technology. It precedes the development of the individual projects documented here.
 
-<img src="media-assets/cue-institution.svg" alt="" width="16" height="16"> **Harmony in Action** is the institutional framework through which Harmony for Hope undertakes its community development work. Its first place-based project is **[Common Ground](common-ground/README.md)**, an emerging Appalachian living laboratory for interdisciplinary research, community development and institutional innovation.
+**Harmony in Action** is the institutional framework through which Harmony for Hope undertakes its community development work. Its first place-based project is **[Common Ground](common-ground/README.md)**, an emerging Appalachian living laboratory for interdisciplinary research, community development and institutional innovation.
 
 > Planting trees for generations whose shade we may never enjoy.
 
-<p align="center"><img src="media-assets/927824011_122199067502913767_7945099906943585260_n.jpg" alt="Historic brick storefronts and the painted Aide's Department Store sign along Main Street in Mount Hope, West Virginia, beneath a warm evening sky." width="500"></p>
-
-<p align="center"><em>Historic downtown Mount Hope, West Virginia — the initial geographic setting for Common Ground.</em></p>
-
-[Explore Common Ground](common-ground/README.md) · [View original photograph and visual standards](media-assets/VISUAL-IDENTITY.md)
+[Explore Common Ground and its Mount Hope setting](common-ground/README.md) · [Visual identity](media-assets/VISUAL-IDENTITY.md)
 
 Our purpose is to develop lasting community capacity and opportunities that extend beyond the tenure of the individuals who initiate this work. Community participation, independent inquiry and responsible stewardship are central to that purpose.
 
@@ -40,9 +36,9 @@ The living laboratory is a developing research and collaboration framework, not 
 
 | Concept | Role |
 | --- | --- |
-| <img src="media-assets/term-polymathmatic-geography.svg" alt="Polymathmatic Geography" height="26"> | **Polymathmatic Geography** — intellectual and methodological foundation |
-| <img src="media-assets/term-harmony-in-action.svg" alt="Harmony in Action" height="26"> | **Harmony in Action** — institutional framework of Harmony for Hope |
-| <img src="media-assets/term-common-ground.svg" alt="Common Ground" height="26"> | **Common Ground** — first place-based living laboratory |
+| <img src="media-assets/cue-research.svg" alt="" width="20" height="20"> **Polymathmatic Geography** | intellectual and methodological foundation |
+| <img src="media-assets/cue-institution.svg" alt="" width="20" height="20"> **Harmony in Action** | institutional framework of Harmony for Hope |
+| <img src="media-assets/cue-institution.svg" alt="" width="20" height="20"> **Common Ground** | first place-based living laboratory |
 
 ## Explore Harmony in Action
 
@@ -54,11 +50,11 @@ The living laboratory is a developing research and collaboration framework, not 
 
 *Select a domain to explore its records. Violet identifies parallel technology development, not a prerequisite for public community programs. Colors describe subjects, not status, ownership or partnership.*
 
-- <img src="media-assets/cue-institution.svg" alt="" width="16" height="16"> [Common Ground — first place-based project](common-ground/README.md)
-- <img src="media-assets/cue-investment.svg" alt="" width="16" height="16"> [Community investment prospectus](common-ground/prospectus/README.md)
-- <img src="media-assets/cue-institution.svg" alt="" width="16" height="16"> [Project initiatives](common-ground/initiatives/README.md)
-- <img src="media-assets/cue-institution.svg" alt="" width="16" height="16"> [Find your organization](common-ground/organizations/README.md)
-- <img src="media-assets/cue-research.svg" alt="" width="16" height="16"> [Research](common-ground/research/README.md)
-- <img src="media-assets/cue-institution.svg" alt="" width="16" height="16"> [Progress reports](common-ground/progress-reports/README.md)
-- <img src="media-assets/cue-institution.svg" alt="" width="16" height="16"> [Copyright and public use](COPYRIGHT.md)
-- <img src="media-assets/cue-institution.svg" alt="" width="16" height="16"> [Visual identity and information design](media-assets/VISUAL-IDENTITY.md)
+- [Common Ground — first place-based project](common-ground/README.md)
+- <img src="media-assets/cue-investment.svg" alt="" width="20" height="20"> [Community investment prospectus](common-ground/prospectus/README.md)
+- [Project initiatives](common-ground/initiatives/README.md)
+- [Find your organization](common-ground/organizations/README.md)
+- <img src="media-assets/cue-research.svg" alt="" width="20" height="20"> [Research](common-ground/research/README.md)
+- [Progress reports](common-ground/progress-reports/README.md)
+- [Copyright and public use](COPYRIGHT.md)
+- [Visual identity and information design](media-assets/VISUAL-IDENTITY.md)

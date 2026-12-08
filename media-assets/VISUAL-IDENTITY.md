@@ -15,41 +15,27 @@ Use each color consistently as a concept identifier, never as the only way to co
 
 Visuals are explanatory diagrams, not legal ownership charts, architectural renderings, surveyed maps, evidence of agreements or verified progress. Distinguish current activity from proposals. Keep original documents unchanged and link to source records. Use real project imagery only when appropriate for public release and with attribution where required.
 
-## Dimensional navigation system
+## Tree of Life and editorial hierarchy
 
-Use these reusable domain markers on landing pages, initiative pages and organization profiles. Each uses an extruded visual form, a domain symbol and a readable label. Dimensionality is for visual grouping and navigation, not a claim about hierarchy, maturity or legal control. Preserve the original logo, documentary photographs and project artwork; do not recolor them to match a section.
+The [Tree of Life framework](tree-of-life-framework.svg) is the principal overview on the repository home page. Its roots represent Polymathmatic Geography, its trunk represents institutional continuity through Harmony in Action and Common Ground, and its branches represent the interconnected areas of community work. Violet technology development is shown separately; it is not a prerequisite or a legal ownership relationship. The original logo is not replaced.
 
-| Domain marker | Base color | Meaning |
-| --- | --- | --- |
-| ![Institutional identity](domain-institution.svg) | #183D39 | Organizations · accountability |
-| ![Research & geography](domain-research.svg) | #235E8A | Place · evidence · knowledge |
-| ![Land & stewardship](domain-land.svg) | #28694F | Property · preservation |
-| ![Culture & community](domain-culture.svg) | #9A415C | People · heritage · learning |
-| ![Investment & enterprise](domain-investment.svg) | #916415 | Capital · local opportunity |
-| ![Technology & governance](domain-technology.svg) | #65468C | Parallel systems development |
-
-Assign one primary domain per page for navigation. Cross-domain relationships remain explicit in the text and existing explanatory diagrams. Organization markers classify the context of an entry, not the organization's own branding, governance, endorsement or relationship status. Use the institutional marker for the overall repository, organization directory and progress records. Use violet for the parallel technology and governance context rather than treating it as a fifth Common Ground work requirement.
-
-Use actual text headings and descriptive alternative text; never rely on color alone. Each navigation tile on the landing pages links to a relevant existing record. Static SVG markers use GitHub-compatible markup. Keep institutional status in plain words and preserve underlying source records.
-
-## Visual hierarchy and color continuity
-
-The six base colors remain stable. Use pale, domain-specific paper tones with dark ink and a restrained dimensional symbol, rather than filling every section with saturated color. Deep forest identifies institutional records; research blue, stewardship green, cultural rose, investment ochre and technology violet identify subject matter. Use colors consistently from the navigation index down to the individual document index.
-
-| Domain | Base | Light surface | Dark ink |
+| Domain | Base color | Light surface | Dark ink |
 | --- | --- | --- | --- |
-| Institutional identity | `#183D39` | `#E5EFEB` | `#102925` |
-| Research & geography | `#235E8A` | `#E7F0F7` | `#153E60` |
-| Land & stewardship | `#28694F` | `#E6F1E9` | `#194735` |
-| Culture & community | `#9A415C` | `#F7E9ED` | `#68293D` |
-| Investment & enterprise | `#916415` | `#F8EFD9` | `#654409` |
-| Technology & governance | `#65468C` | `#F0EAF7` | `#453063` |
+| <img src="cue-institution.svg" alt="" width="20" height="20"> **Institutional identity** | `#183D39` | `#E5EFEB` | `#102925` |
+| <img src="cue-research.svg" alt="" width="20" height="20"> **Research & geography** | `#235E8A` | `#E7F0F7` | `#153E60` |
+| <img src="cue-land.svg" alt="" width="20" height="20"> **Land & stewardship** | `#28694F` | `#E6F1E9` | `#194735` |
+| <img src="cue-culture.svg" alt="" width="20" height="20"> **Culture & community** | `#9A415C` | `#F7E9ED` | `#68293D` |
+| <img src="cue-investment.svg" alt="" width="20" height="20"> **Investment & enterprise** | `#916415` | `#F8EFD9` | `#654409` |
+| <img src="cue-technology.svg" alt="" width="20" height="20"> **Technology & governance** | `#65468C` | `#F0EAF7` | `#453063` |
 
-Three visual scales are provided: `domain-*.svg` for landing-page navigation, `section-*.svg` for compact section markers and `record-<domain>-<type>.svg` for correspondence and agreement indexes. The record marker inherits the parent organization's contextual color while its distinct symbol and text identify the record type; it never indicates approval or execution. Use actual headings and text links alongside images. Do not repeat a full conceptual diagram on a directory where a compact section marker is sufficient. The layered institutional atlas is the principal overview, not a generic banner.
+Use these colors consistently for subjects, not status, ownership, authority, funding or partnership. Organization colors reflect the context of a record, not its own brand. Keep actual headings, vocabulary and links as selectable text.
 
-## Reading cues and colored vocabulary
-
-Small dimensional markers (`cue-*.svg`) precede selected real headings, key terms and navigation links. Domain-colored wordmarks (`term-*.svg`) are reserved for vocabulary guides; use the corresponding term as image alternative text and repeat the real text in the definition so search, copy and accessibility remain available. Avoid coloring entire paragraphs or every occurrence. GitHub's Markdown renderer does not reliably support custom CSS or inline text colors; these local SVG cues preserve visual meaning without relying on stripped HTML styling. Full control over selectable colored typography belongs to a future styled website.
+- Use a single dimensional overview on the homepage and specialized diagrams only where they add information.
+- Use the six dimensional `domain-*.svg` cards for major navigation, not on every subpage.
+- Use a small color-coded leaf (`cue-*.svg`) with a real heading, a vocabulary entry or a meaningful cross-domain reference. Do not repeat a leaf on every item in an already color-coded group.
+- Use compact record labels on correspondence and agreement indexes; do not imply that a record is signed or approved by its color.
+- Retain previous visual assets for reference. The larger `section-*.svg`, `record-*.svg` and `term-*.svg` variants need not appear on every page; avoid repeating words as both image and prose.
+- GitHub does not reliably support arbitrary text colors in Markdown. Use local SVG color cues and actual text, without unsupported CSS. A future styled website can color selectable typography directly.
 
 ## Place-based photography
 
@@ -72,7 +58,8 @@ Keep conceptual art clearly captioned wherever it appears. Preserve the source i
 
 ## Reusable graphics
 
-- [Layered institutional atlas](layered-institutional-atlas.svg) — dimensional conceptual illustration of the intellectual foundation, institutional implementation, community work and separate parallel technology development. The blue foundation denotes research, deep forest denotes institutional identity, and violet denotes technology; depth does not indicate ownership or data access.
+- [Tree of Life framework](tree-of-life-framework.svg) — principal institutional overview.
+- [Layered institutional atlas](layered-institutional-atlas.svg) — alternative dimensional conceptual illustration of the intellectual foundation, institutional implementation, community work and separate parallel technology development. The blue foundation denotes research, deep forest denotes institutional identity, and violet denotes technology; depth does not indicate ownership or data access.
 - [Institutional framework](institutional-framework.svg)
 - [Common Ground domains](common-ground-domains.svg)
 - [Development relationships](development-relationships.svg)
