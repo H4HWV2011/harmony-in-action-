@@ -17,10 +17,10 @@ The experience forms part of the history of institutional capacity preceding Com
 | 2024–2025 | BBLI capacity-building program period and historical grant relationship | Program context; exact award terms require original documentation |
 | Summer 2025 | Independent BBLI program assessment conducted by Red Spruce Collective | Program-level evaluation commissioned by TGKVF |
 | July 28, 2026 | Harmony for Hope submitted its final grant report | Report submission documented by sender; acknowledged as late |
-| August 4, 2026 | Harmony for Hope followed up on closeout and shared its practitioner case study | Closeout confirmation requested; no final written confirmation in the reviewed record |
+| August 4, 2026 | Harmony for Hope followed up on closeout and shared its practitioner case study | Closeout confirmation requested; no further report required, according to Harmony for Hope's president's subsequent clarification |
 | August 5, 2026 | Independent assessment shared with Harmony for Hope | Subsequent evidence-informed review |
 | August 18, 2026 | Harmony for Hope reported revising its case study after reviewing the assessment | Documented reflective practice; revision reported by author |
-| December 8, 2026 | Historical evidence indexed in Common Ground | Institutional continuity; no new funding solicitation or grant award |
+| December 8, 2026 | Historical evidence indexed in Common Ground; president clarified that TGKVF thanked the organization, wished it well and required no further report | Historical grant reporting complete according to the president; no outstanding reporting action or new funding solicitation recorded |
 
 ## Public research and documentary sources
 
@@ -47,11 +47,11 @@ This is a potential longitudinal, practice-based case study within Polymathmatic
 
 Later predevelopment evidence includes the [documented letters of support and signed client agreement](../README.md), the [Mount Hope Community Investment Prospectus](../../prospectus/README.md), and the [2027 Community Investment Training Cohort](../../initiatives/federal-reserve-cohort/README.md). Their existence documents subsequent activity and institutional relationships, not causal attribution to BBLI, financial independence, or demonstrated community-wide impact.
 
-## Records still needed for complete verification
+## Historical records for archival verification (not outstanding reporting obligations)
 
 - Original approved BBLI application, award agreement and any approved amendments.
 - July 28, 2026 final report and relevant expenditure reconciliation.
-- Written grant closeout determination, if issued.
+- Retain any existing closeout correspondence in restricted organizational custody, if available. No additional report or closeout follow-up is currently required according to the president; a separate formal closeout determination has not been independently verified.
 - Verified version history of the published case study.
 
 Keep original financial records, nonpublic correspondence, and personal material in restricted organizational custody. No personal apology is part of this research or funding record. No renewed solicitation is authorized by this historical index.
