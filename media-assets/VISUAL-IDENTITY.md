@@ -53,6 +53,7 @@ Keep conceptual art clearly captioned wherever it appears. Preserve the source i
 
 ## Reusable graphics
 
+- [Layered institutional atlas](layered-institutional-atlas.svg) — dimensional conceptual illustration of the intellectual foundation, institutional implementation, community work and separate parallel technology development. The blue foundation denotes research, deep forest denotes institutional identity, and violet denotes technology; depth does not indicate ownership or data access.
 - [Institutional framework](institutional-framework.svg)
 - [Common Ground domains](common-ground-domains.svg)
 - [Development relationships](development-relationships.svg)

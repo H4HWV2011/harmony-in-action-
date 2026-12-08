@@ -27,11 +27,19 @@ Beginning with work in Mount Hope and extending to community development opportu
 
 ## Relationship to longer-term development
 
+![Layered relationship between intellectual foundations, institutional implementation, community development and parallel technology work.](../media-assets/layered-institutional-atlas.svg)
+
+*Conceptual illustration; the separate technology work does not establish a dependency for community programs.*
+
 ![Community land trust success and parallel MountainShares readiness inform intended DUNA recruitment. Commons is the public-facing application.](../media-assets/development-relationships.svg)
 
 Common Ground establishes physical, social and institutional foundations while technology development proceeds in parallel. The proposed community land trust is intended to be incubated by Harmony for Hope and ultimately become independent, subject to appropriate legal and governance arrangements.
 
 As the land trust begins to demonstrate success, the intention is for MountainShares to be sufficiently developed to begin recruiting members for its planned decentralized unincorporated nonprofit association (DUNA). MountainShares is the intended member-governed institution; MountainShares Commons is its public-facing application. ALLIS is a distinct computational intelligence and governance development, not the land trust or the DUNA. These developments retain their respective purposes, responsibilities and governance.
+
+### Separate technical development context
+
+As of December 8, 2026, the reported current ALLIS engineering focus is completion of `h_people` and the Blood-Brain Barrier (BBB) safeguard and governed-promotion boundary. This is a development status report, not evidence of production qualification or authority to integrate with Common Ground. The next planned technical phase includes GIS data alignment, normalization and validation for subsequent research. Protected people-space remains outside Common Ground and public research integration; no direct access, deployment or surveillance authority is implied. Community programming continues independently of this technical sequence.
 
 ## Research and collaboration
 

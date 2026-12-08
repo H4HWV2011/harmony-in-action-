@@ -16,7 +16,9 @@ The inclusion of an organization within this repository does not necessarily ind
 
 ## Intellectual foundation and first project
 
-![Polymathmatic Geography informs Harmony in Action, with Common Ground as its first place-based living laboratory.](media-assets/institutional-framework.svg)
+![Layered institutional atlas: Polymathmatic Geography informs Harmony in Action and Common Ground; community development and separate parallel technology development.](media-assets/layered-institutional-atlas.svg)
+
+*Conceptual relationships, not a legal ownership or technology deployment diagram.* [Additional institutional framework diagram](media-assets/institutional-framework.svg).
 
 The intellectual foundation of this effort is **Polymathmatic Geography**, an interdisciplinary approach to understanding the relationships between people, place, culture, economics, institutions and technology. It precedes the development of the individual projects documented here.
 
