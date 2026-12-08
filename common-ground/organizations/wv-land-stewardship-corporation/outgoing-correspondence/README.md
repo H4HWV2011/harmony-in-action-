@@ -9,6 +9,8 @@ West Virginia Land Stewardship Corporation
 - **Purpose:** Request for technical guidance on establishing a locally governed community land trust, including governance, property acquisition and transfer, stewardship, and professional referrals. No funding or acquisition commitment is requested.
 - **Document:** [Signed letter (PDF)](Harmony-for-Hope-Taylor-Bennett-Signed-Letter%282%29.pdf)
 
-The signed PDF is designated for this directory. Delivery and any response are recorded separately when confirmed.
+**Correspondence status:** Sent by email on December 8, 2026, as confirmed by Harmony for Hope's president. Receipt has not been confirmed; no response has been recorded.
+
+The original signed PDF is designated for this directory and is pending upload. The document link will become active when the file is added.
 
 [Organization overview](../README.md) · [Community land trust](../../../initiatives/community-land-trust/README.md)
