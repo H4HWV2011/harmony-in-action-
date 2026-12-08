@@ -4,13 +4,13 @@
 
 Mercer County community outreach and related development activities.
 
-## Related organizations
+## Related organizations <img src="../../../media-assets/cue-institution.svg" alt="" width="16" height="16">
 
 No organization entries linked yet.
 
 Links identify relevant institutional records, not confirmed commitments.
 
-## Documents
+## Documents <img src="../../../media-assets/cue-culture.svg" alt="" width="16" height="16">
 
 Public project documents will be indexed here as they are added.
 
