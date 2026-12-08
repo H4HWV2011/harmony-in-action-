@@ -22,4 +22,4 @@ The Coal Heritage Discovery Center is a prominent feature of the trail. Harmony 
 
 Further coordination with NCHA was proposed December 8, 2026. No new commitment is implied. The historical grant closeout is a separate administrative matter.
 
-[All initiatives](../README.md) · [Project overview](../../README.md)
+[Historical predevelopment and partnership evidence](../../predevelopment/README.md) · [All initiatives](../README.md) · [Project overview](../../README.md)

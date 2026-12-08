@@ -2,11 +2,19 @@
 
 <img src="../../../media-assets/cue-investment.svg" alt="" width="20" height="20"> **Investment and enterprise**
 
-**Relationship:** Entrepreneurship resource; no project commitment inferred.
+**Relationship:** Signed client relationship with Harmony for Hope, Inc., as a program of the New River Gorge Regional Development Authority (NRGRDA).
 
 ## Related initiatives
 
-Specific initiative links will be added when documented.
+- [Historical predevelopment and partnership evidence](../../predevelopment/README.md)
+- [NRGRDA](../nrgrda/README.md)
+
+## Historical predevelopment evidence
+
+- [Signed WV Hive client agreement (PDF)](https://github.com/H4HWV2011/New-River-Gorge-Safety-Heritage-Mesh-Pilot/blob/7230a5e5c9b96b7a2d1f64a7bcc21a9f74b5884e/04_partnerships/agreements/WV_Hive_Client_Agreement_Signed.pdf)
+- [Earlier archival copy (PDF)](https://github.com/H4HWV2011/msjarvis-public-docs/blob/2e6127327a753d41e38587084d9d5aee8dd8c9fc/docs/contract/H4H/MS/NPS/C%20Kidd%20WV%20Hive%20Client%20Agreement%20-%20signed.pdf) — identical Git blob.
+
+The agreement documents an entrepreneurial-support relationship within its terms, not an award, project funding, or authorization for physical or technical deployment.
 
 ## Institutional records
 
@@ -14,6 +22,6 @@ Specific initiative links will be added when documented.
 - [Incoming correspondence](incoming-correspondence/README.md)
 - [Agreements](agreements/README.md)
 
-Only records authorized for public release belong here. No agreement or commitment is established by this directory.
+Only records authorized for public release belong here. The linked signed client agreement is the evidence of the existing relationship; no additional agreement or commitment is implied.
 
 [Organization directory](../README.md) · [Project overview](../../README.md)

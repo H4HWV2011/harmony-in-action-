@@ -26,6 +26,10 @@ Beginning with work in Mount Hope and extending to community development opportu
 - <img src="../media-assets/cue-culture.svg" alt="" width="20" height="20"> [Oakvale Area Outreach](initiatives/oakvale-area-outreach/README.md) — community outreach in Mercer County.
 - <img src="../media-assets/cue-investment.svg" alt="" width="20" height="20"> [Community Investment Training Cohort](initiatives/federal-reserve-cohort/README.md) — investment readiness and institutional capacity.
 
+## Predevelopment foundation
+
+[Historical predevelopment and partnership evidence](predevelopment/README.md) connects this repository to the earlier New River Gorge Safety & Heritage Mesh Pilot work and its original letters of support and signed client agreement. These documents establish the earlier relationship-building record; they do not expand the original scope of support to later initiatives.
+
 ## Relationship to longer-term development
 
 ![Community land trust success and parallel MountainShares readiness inform intended DUNA recruitment. Commons is the public-facing application.](../media-assets/development-relationships.svg)

@@ -2,12 +2,22 @@
 
 <img src="../../../media-assets/cue-institution.svg" alt="" width="20" height="20"> **Institutional identity**
 
-**Relationship:** Local governmental stakeholder; no endorsement inferred.
+**Relationship:** Municipal stakeholder; documented historical support for the Mount Hope connectivity and heritage pilot.
 
 ## Related initiatives
 
+- [Historical predevelopment and partnership evidence](../../predevelopment/README.md)
+
 - <img src="../../../media-assets/cue-culture.svg" alt="" width="20" height="20"> [Fayette County Community Arts Center](../../initiatives/fccac/README.md)
 - <img src="../../../media-assets/cue-investment.svg" alt="" width="20" height="20"> [Main Street / ON TRAC](../../initiatives/main-street-on-trac/README.md)
+
+## Historical predevelopment evidence
+
+- [Original letter of support (PDF)](https://github.com/H4HWV2011/New-River-Gorge-Safety-Heritage-Mesh-Pilot/blob/7230a5e5c9b96b7a2d1f64a7bcc21a9f74b5884e/04_partnerships/letters_of_support/City_of_Mount_Hope%20_%20LOS.pdf) — Written support for the earlier Mount Hope community implementation path.
+- [Earlier archival copy (PDF)](https://github.com/H4HWV2011/msjarvis-public-docs/blob/2e6127327a753d41e38587084d9d5aee8dd8c9fc/docs/contract/H4H/MS/NPS/Mount%20Hope%20_%20LOS.pdf) — identical Git blob in the older repository.
+- [Predevelopment partnership record](https://github.com/H4HWV2011/New-River-Gorge-Safety-Heritage-Mesh-Pilot/blob/7230a5e5c9b96b7a2d1f64a7bcc21a9f74b5884e/04_partnerships/README.md)
+
+This evidence concerns the earlier New River Gorge heritage and connectivity pilot. It is preserved as historical predevelopment evidence, not as a blanket endorsement or authorization of the current Common Ground prospectus, proposed land trust, DUNA or ALLIS. Read the original letter for its actual scope.
 
 ## Institutional records
 

@@ -2,11 +2,15 @@
 
 <img src="../../../media-assets/cue-research.svg" alt="" width="20" height="20"> **Research and geography**
 
-**Relationship:** Research and educational coordination; project commitments not documented here.
+**Relationship:** Developing research and educational relationship, described in the earlier predevelopment partnership record. No separate letter of support or executed institutional agreement was located in the reviewed repositories.
 
 ## Related initiatives
 
 - <img src="../../../media-assets/cue-culture.svg" alt="" width="20" height="20"> [Community Conversations on Main](../../initiatives/community-conversations-on-main/README.md)
+
+## Historical context
+
+- [Predevelopment partnership record](https://github.com/H4HWV2011/New-River-Gorge-Safety-Heritage-Mesh-Pilot/blob/7230a5e5c9b96b7a2d1f64a7bcc21a9f74b5884e/04_partnerships/README.md) — developing higher-education relationship, not an executed commitment.
 
 ## Institutional records
 

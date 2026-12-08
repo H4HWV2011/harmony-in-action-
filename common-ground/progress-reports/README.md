@@ -6,6 +6,8 @@ Dated public updates and documented milestones will be indexed here. Distinguish
 
 ## December 8, 2026
 
+- [Historical predevelopment records](../predevelopment/README.md) — original support letters and signed client agreement indexed from earlier project repositories; no new commitments inferred.
+
 - [National Coal Heritage Area relationship](../organizations/national-coal-heritage-area/README.md) — renewed outreach concerning heritage interpretation and downtown collaboration; proposed meeting, not yet confirmed.
 
 [Project overview](../README.md)

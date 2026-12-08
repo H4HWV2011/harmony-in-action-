@@ -12,6 +12,10 @@ Harmony for Hope, Inc. | Mount Hope, Fayette County, West Virginia | 16 pages
 
 The prospectus documents the proposed rehabilitation of 704 and 708 Main Street, existing cultural activity, essential predevelopment work, community investment opportunities and a distinct broader community land stewardship framework. It is a dated discussion document, subject to documentary, engineering, legal and funding verification. Subsequent developments should be documented separately rather than silently altering this edition.
 
+## Historical predevelopment foundation
+
+- [Earlier partnership evidence](../predevelopment/README.md) — original support documents associated with heritage and connectivity planning. These are not letters specifically endorsing the November 2026 investment prospectus unless their terms establish that.
+
 ## Related institutional outreach
 
 - [National Coal Heritage Area](../organizations/national-coal-heritage-area/README.md) — the prospectus was shared in December 2026 in connection with a proposed downtown heritage collaboration; no investment commitment is implied.
