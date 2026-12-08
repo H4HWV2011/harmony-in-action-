@@ -1,6 +1,6 @@
 # Agreements
 
-![Agreements — contextual investment marker](../../../../media-assets/record-investment-agreements.svg)
+<img src="../../../../media-assets/cue-investment.svg" alt="" width="20" height="20"> **Investment and enterprise**
 
 Federal Reserve Bank of Richmond
 

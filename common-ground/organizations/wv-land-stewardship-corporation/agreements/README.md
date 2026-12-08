@@ -1,6 +1,6 @@
 # Agreements
 
-![Agreements — contextual land marker](../../../../media-assets/record-land-agreements.svg)
+<img src="../../../../media-assets/cue-land.svg" alt="" width="20" height="20"> **Land and stewardship**
 
 West Virginia Land Stewardship Corporation
 
