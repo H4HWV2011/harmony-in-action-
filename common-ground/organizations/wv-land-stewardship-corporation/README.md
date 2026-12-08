@@ -1,18 +1,18 @@
 # West Virginia Land Stewardship Corporation
 
-![Land and stewardship — property and preservation](../../../media-assets/section-land.svg)
+<img src="../../../media-assets/cue-land.svg" alt="" width="20" height="20"> **Land and stewardship**
 
 **Relationship:** Prospective technical assistance resource; no commitment recorded here.
 
-## Related initiatives <img src="../../../media-assets/cue-land.svg" alt="" width="16" height="16">
+## Related initiatives
 
-- <img src="../../../media-assets/cue-land.svg" alt="" width="16" height="16"> [Fayette & Mercer Community Land Trust](../../initiatives/community-land-trust/README.md)
+- [Fayette & Mercer Community Land Trust](../../initiatives/community-land-trust/README.md)
 
-## Institutional records <img src="../../../media-assets/cue-institution.svg" alt="" width="16" height="16">
+## Institutional records
 
-- <img src="../../../media-assets/cue-land.svg" alt="" width="16" height="16"> [Outgoing correspondence](outgoing-correspondence/README.md)
-- <img src="../../../media-assets/cue-land.svg" alt="" width="16" height="16"> [Incoming correspondence](incoming-correspondence/README.md)
-- <img src="../../../media-assets/cue-land.svg" alt="" width="16" height="16"> [Agreements](agreements/README.md)
+- [Outgoing correspondence](outgoing-correspondence/README.md)
+- [Incoming correspondence](incoming-correspondence/README.md)
+- [Agreements](agreements/README.md)
 
 Only records authorized for public release belong here. No agreement or commitment is established by this directory.
 

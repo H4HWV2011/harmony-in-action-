@@ -1,18 +1,18 @@
 # Starry Eyes Media
 
-![Culture and community — people, heritage and learning](../../../media-assets/section-culture.svg)
+<img src="../../../media-assets/cue-culture.svg" alt="" width="20" height="20"> **Culture and community**
 
 **Relationship:** Prospective media and communications collaborator; no project commitment inferred.
 
-## Related initiatives <img src="../../../media-assets/cue-culture.svg" alt="" width="16" height="16">
+## Related initiatives
 
-- <img src="../../../media-assets/cue-culture.svg" alt="" width="16" height="16"> [Community Conversations on Main](../../initiatives/community-conversations-on-main/README.md)
+- [Community Conversations on Main](../../initiatives/community-conversations-on-main/README.md)
 
-## Institutional records <img src="../../../media-assets/cue-institution.svg" alt="" width="16" height="16">
+## Institutional records
 
-- <img src="../../../media-assets/cue-culture.svg" alt="" width="16" height="16"> [Outgoing correspondence](outgoing-correspondence/README.md)
-- <img src="../../../media-assets/cue-culture.svg" alt="" width="16" height="16"> [Incoming correspondence](incoming-correspondence/README.md)
-- <img src="../../../media-assets/cue-culture.svg" alt="" width="16" height="16"> [Agreements](agreements/README.md)
+- [Outgoing correspondence](outgoing-correspondence/README.md)
+- [Incoming correspondence](incoming-correspondence/README.md)
+- [Agreements](agreements/README.md)
 
 Only records authorized for public release belong here. No agreement or commitment is established by this directory.
 
