@@ -1,6 +1,6 @@
 # Harmony for Hope, Inc.
 
-![Institutional identity — organizations and accountability](../../../media-assets/domain-institution.svg)
+![Institutional identity — organizations and accountability](../../../media-assets/section-institution.svg)
 
 **Relationship:** Maintaining organization.
 

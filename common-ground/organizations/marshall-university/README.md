@@ -1,6 +1,6 @@
 # Marshall University
 
-![Research and geography — place, evidence and knowledge](../../../media-assets/domain-research.svg)
+![Research and geography — place, evidence and knowledge](../../../media-assets/section-research.svg)
 
 **Relationship:** Research and educational coordination; project commitments not documented here.
 

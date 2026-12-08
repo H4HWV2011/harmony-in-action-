@@ -1,6 +1,6 @@
 # Main Street West Virginia
 
-![Investment and enterprise — capital and local opportunity](../../../media-assets/domain-investment.svg)
+![Investment and enterprise — capital and local opportunity](../../../media-assets/section-investment.svg)
 
 **Relationship:** Program and coordination resource; no commitment inferred.
 

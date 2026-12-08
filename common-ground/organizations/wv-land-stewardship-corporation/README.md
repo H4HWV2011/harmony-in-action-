@@ -1,6 +1,6 @@
 # West Virginia Land Stewardship Corporation
 
-![Land and stewardship — property and preservation](../../../media-assets/domain-land.svg)
+![Land and stewardship — property and preservation](../../../media-assets/section-land.svg)
 
 **Relationship:** Prospective technical assistance resource; no commitment recorded here.
 

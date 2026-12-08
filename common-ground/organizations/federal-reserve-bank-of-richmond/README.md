@@ -1,6 +1,6 @@
 # Federal Reserve Bank of Richmond
 
-![Investment and enterprise — capital and local opportunity](../../../media-assets/domain-investment.svg)
+![Investment and enterprise — capital and local opportunity](../../../media-assets/section-investment.svg)
 
 **Relationship:** Training cohort relationship; no funding or endorsement implied.
 
