@@ -29,7 +29,7 @@ Participation in this volunteer fellowship does not by itself establish employme
 
 ## Application
 
-The existing application is a six-section form. Its questions and response options are documented in the [application reference](APPLICATION.md). The live form URL has not yet been supplied for this repository. This page is an informational record, not a submission form. Please do not post personal contact information, résumés or application responses in GitHub.
+The existing application is a six-section form. Its questions and response options are documented in the [application reference](APPLICATION.md). **[Apply for the FCCAC Champion Fellowship](https://docs.google.com/forms/d/e/1FAIpQLSeZeLqfGbeN2wkJL-AFo2tLQ7HPjZj30jIovsWUpOkx4vwJ_A/viewform?usp=sharing&ouid=108883464378682385427)** using the official application form. This repository page is informational, not a submission form. Please do not post personal contact information, résumés or application responses in GitHub.
 
 For fellowship inquiries, contact [Harmony for Hope](mailto:ckidd@harmonyforhopewv.org).
 

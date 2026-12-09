@@ -1,6 +1,6 @@
 # FCCAC Champion Fellowship — application reference
 
-This record transcribes the application supplied for repository documentation. The introduction and applicant questions are retained; interface controls are omitted. No applicant responses or personal records belong in this public repository. The live application URL has not been supplied.
+This record transcribes the application supplied for repository documentation. The introduction and applicant questions are retained; interface controls are omitted. No applicant responses or personal records belong in this public repository. Submit applications through the [official FCCAC Champion Fellowship application form](https://docs.google.com/forms/d/e/1FAIpQLSeZeLqfGbeN2wkJL-AFo2tLQ7HPjZj30jIovsWUpOkx4vwJ_A/viewform?usp=sharing&ouid=108883464378682385427).
 
 ## Section 1 of 6 — Fayette County Community Arts Center (FCCAC) – Champion Fellowship Application
 

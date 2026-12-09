@@ -8,7 +8,7 @@ Preservation, stabilization and redevelopment documentation.
 
 Harmony for Hope is seeking a motivated volunteer to help represent and promote the arts center, with mentorship and practical experience in communications, community engagement, historic preservation, nonprofit operations and leadership. This is an unpaid opportunity; a future paid management or leadership role is contingent on resources and is not guaranteed.
 
-[Explore the FCCAC Champion Fellowship and application information](../community-champion-fellowship/fccac/README.md).
+**[Apply for the FCCAC Champion Fellowship](https://docs.google.com/forms/d/e/1FAIpQLSeZeLqfGbeN2wkJL-AFo2tLQ7HPjZj30jIovsWUpOkx4vwJ_A/viewform?usp=sharing&ouid=108883464378682385427)** · [Learn more about the fellowship](../community-champion-fellowship/fccac/README.md).
 
 ## Conceptual art and proposed improvements
 

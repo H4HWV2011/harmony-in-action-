@@ -8,6 +8,8 @@ The Community Champion Fellowship provides a framework for individualized commun
 
 - [FCCAC Champion Fellowship](fccac/README.md) — volunteer representation, public communications, preservation, nonprofit operations and leadership development at the Fayette County Community Arts Center. A potential future paid role is contingent on funding and is not guaranteed.
 
+**[Apply for the FCCAC Champion Fellowship](https://docs.google.com/forms/d/e/1FAIpQLSeZeLqfGbeN2wkJL-AFo2tLQ7HPjZj30jIovsWUpOkx4vwJ_A/viewform?usp=sharing&ouid=108883464378682385427).**
+
 The FCCAC opportunity is distinct from public attendance at Community Conversations on Main and from any separately governed technical testing or MountainShares participation.
 
 ## Related organizations
