@@ -4,6 +4,12 @@
 
 Preservation, stabilization and redevelopment documentation.
 
+## FCCAC Champion Fellowship
+
+Harmony for Hope is seeking a motivated volunteer to help represent and promote the arts center, with mentorship and practical experience in communications, community engagement, historic preservation, nonprofit operations and leadership. This is an unpaid opportunity; a future paid management or leadership role is contingent on resources and is not guaranteed.
+
+[Explore the FCCAC Champion Fellowship and application information](../community-champion-fellowship/fccac/README.md).
+
 ## Conceptual art and proposed improvements
 
 ### Mount Hope’s Cheerful Train Mural

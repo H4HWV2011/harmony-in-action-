@@ -10,7 +10,7 @@ Explore the current Common Ground initiatives by their primary area of work. Cro
 
 - [Community Conversations on Main](community-conversations-on-main/README.md) — Public programming, guest invitations, educational conversations and related cultural production.
 - [Fayette County Community Arts Center](fccac/README.md) — Preservation, stabilization and redevelopment documentation.
-- [Community Champion Fellowship](community-champion-fellowship/README.md) — Fellowship planning and community leadership development.
+- [Community Champion Fellowship](community-champion-fellowship/README.md) — Individualized volunteer leadership development, including the [FCCAC Champion Fellowship](community-champion-fellowship/fccac/README.md).
 - [Mount Hope Historic Walking Trail](mount-hope-historic-walking-trail/README.md) — Historic interpretation, signage and public heritage engagement.
 - [Oakvale Area Outreach](oakvale-area-outreach/README.md) — Mercer County community outreach and related development activities.
 
