@@ -34,7 +34,7 @@ The current KTS FTIS-001 records **6,067.5 hours** of founder technical investme
 
 ## Historical development instruments
 
-The earlier H4H/MountainShares documents describe the trade-name contractor posture prior to LLC formation. Preserve their original dates and draft status rather than rewriting them as current LLC agreements.
+The earlier H4H/MountainShares documents describe the trade-name contractor posture prior to LLC formation.
 
 - [Historical H4H agreement index](../../organizations/harmony-for-hope/agreements/README.md) — MSA, SOWs, fee amendment, scope request, status memorandum and older FTIS.
 - [Historical H4H COI-001](https://github.com/H4HWV2011/msjarvis-public-docs/blob/2e6127327a753d41e38587084d9d5aee8dd8c9fc/docs/contract/H4H/Conflict-of-Interest%20and%20Recusal%20Policy.md) — June 19, 2026 draft with proposed DUNA mirror provisions.
