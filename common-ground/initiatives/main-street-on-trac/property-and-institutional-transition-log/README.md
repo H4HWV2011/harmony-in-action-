@@ -16,7 +16,7 @@ This is a chronological observation register, not a parcel inventory, title opin
 
 | Observation date | Record ID | Property or institutional development | Evidence status |
 | --- | --- | --- | --- |
-| December 8, 2026 | [MS-20261208-01](2026-12-08.md#ms-20261208-01) | Coal Heritage Discovery Center — reported discussion of municipal takeover | Reported by viewer of council recording; primary record pending |
+| December 8, 2026 | [MS-20261208-01](2026-12-08.md#ms-20261208-01) | Coal Heritage Discovery Center — reported discussion of municipal takeover | Council recording link supplied December 8; reported discussion not independently reviewed; terms and transfer status pending |
 | December 8, 2026 | [MS-20261208-02](2026-12-08.md#ms-20261208-02) | DuBois on Main — advertised asking price $129,900 (MLS 95962) | Broker listing text supplied December 8; advertised active status and property details recorded from supplied text; live page not independently retrieved |
 
 ## <img src="../../../../media-assets/header-accent-main-street-on-trac.svg" alt="" width="6" height="22"> Evidence and update rules
