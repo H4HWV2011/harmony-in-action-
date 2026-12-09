@@ -1,6 +1,6 @@
 # Fayette & Mercer Community Land Trust
 
-<img src="../../../media-assets/cue-land.svg" alt="" width="20" height="20"> **Land and stewardship**
+<img src="../../../media-assets/leaf-community-land-trust.svg" alt="Land Trust" width="20" height="20"> **Land and stewardship**
 
 Formation, proposed local governance, property stewardship and organizational development.
 

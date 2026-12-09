@@ -1,6 +1,6 @@
 # Main Street / ON TRAC
 
-<img src="../../../media-assets/cue-investment.svg" alt="" width="20" height="20"> **Investment and enterprise**
+<img src="../../../media-assets/leaf-main-street-on-trac.svg" alt="Main Street / ON TRAC" width="20" height="20"> **Investment and enterprise**
 
 Main Street community development and related institutional coordination.
 

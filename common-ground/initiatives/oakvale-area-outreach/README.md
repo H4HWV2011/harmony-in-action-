@@ -1,6 +1,6 @@
 # Oakvale Area Outreach
 
-<img src="../../../media-assets/cue-culture.svg" alt="" width="20" height="20"> **Culture and community**
+<img src="../../../media-assets/leaf-oakvale-area-outreach.svg" alt="Oakvale Outreach" width="20" height="20"> **Culture and community**
 
 Mercer County community outreach and related development activities.
 

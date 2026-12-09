@@ -1,6 +1,6 @@
 # Community Conversations on Main
 
-<img src="../../../media-assets/cue-culture.svg" alt="" width="20" height="20"> **Culture and community**
+<img src="../../../media-assets/leaf-community-conversations-on-main.svg" alt="Conversations on Main" width="20" height="20"> **Culture and community**
 
 *Interesting people. Meaningful conversations. Appalachian possibilities.*
 

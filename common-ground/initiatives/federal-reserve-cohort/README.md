@@ -1,6 +1,6 @@
 # Community Investment Training Cohort
 
-<img src="../../../media-assets/cue-investment.svg" alt="" width="20" height="20"> **Investment and enterprise**
+<img src="../../../media-assets/leaf-federal-reserve-cohort.svg" alt="Investment Training Cohort" width="20" height="20"> **Investment and enterprise**
 
 Training participation and related community investment planning.
 

@@ -1,6 +1,6 @@
 # Mount Hope Historic Walking Trail
 
-<img src="../../../media-assets/cue-culture.svg" alt="" width="20" height="20"> **Culture and community**
+<img src="../../../media-assets/leaf-mount-hope-historic-walking-trail.svg" alt="Historic Walking Trail" width="20" height="20"> **Culture and community**
 
 Historic interpretation, heritage tourism and connections to Mount Hope's downtown Main Street corridor.
 
