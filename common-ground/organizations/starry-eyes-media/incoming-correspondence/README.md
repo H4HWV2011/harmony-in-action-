@@ -1,4 +1,4 @@
-# Incoming correspondence
+# <img src="../../../../media-assets/header-accent-community-conversations-on-main.svg" alt="" width="9" height="34"> Incoming correspondence
 
 <img src="../../../../media-assets/cue-culture.svg" alt="" width="20" height="20"> **Culture and community**
 
