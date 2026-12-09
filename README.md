@@ -1,4 +1,4 @@
-# Harmony in Action
+# <img src="media-assets/header-accent-institution.svg" alt="" width="9" height="34"> Harmony in Action
 
 <p align="center"><img src="media-assets/Untitled%20%28Logo%29.png" alt="Harmony for Hope Tree of Life logo" width="160"></p>
 

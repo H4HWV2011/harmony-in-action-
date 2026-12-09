@@ -1,4 +1,4 @@
-# H4H–KTS relationship and technical predevelopment evidence
+# <img src="../../../media-assets/header-accent-technical.svg" alt="" width="9" height="34"> H4H–KTS relationship and technical predevelopment evidence
 
 <img src="../../../media-assets/cue-institution.svg" alt="" width="20" height="20"> **Institutional identity** · <img src="../../../media-assets/cue-technology.svg" alt="" width="20" height="20"> **Technology and governance**
 

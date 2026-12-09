@@ -1,4 +1,4 @@
-# Initiatives
+# <img src="../../media-assets/header-accent-institution.svg" alt="" width="9" height="34"> Initiatives
 
 Explore the current Common Ground initiatives by their primary area of work. Each initiative has its own leaf, reused in the organization directory; related initiatives retain the same conceptual color family. Cross-domain relationships are documented on each project page. Planning records are maintained with the relevant initiative and classified by development stage. See the [documentation standard](../../DOCUMENTATION.md).
 

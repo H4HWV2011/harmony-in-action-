@@ -1,4 +1,4 @@
-# Mount Hope Community Investment Prospectus
+# <img src="../../media-assets/header-accent-prospectus.svg" alt="" width="9" height="34"> Mount Hope Community Investment Prospectus
 
 <img src="../../media-assets/cue-investment.svg" alt="" width="20" height="20"> **Investment and enterprise**
 

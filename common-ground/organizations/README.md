@@ -1,4 +1,4 @@
-# Find your organization
+# <img src="../../media-assets/header-accent-institution.svg" alt="" width="9" height="34"> Find your organization
 
 This directory includes the maintaining organization, institutional contacts, resources and prospective collaborators. Each organization appears once. The leaves identify specific initiative connections and separately identified historical or technical context, not the organization's own industry, legal status or brand.
 

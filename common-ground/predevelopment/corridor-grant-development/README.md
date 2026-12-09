@@ -1,4 +1,4 @@
-# Earlier corridor and grant-development archive
+# <img src="../../../media-assets/header-accent-mesh.svg" alt="" width="9" height="34"> Earlier corridor and grant-development archive
 
 <img src="../../../media-assets/leaf-mesh.svg" alt="" width="20" height="20"> **Historical Mesh Pilot planning** · <img src="../../../media-assets/cue-investment.svg" alt="" width="20" height="20"> **Funding development**
 

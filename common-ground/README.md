@@ -1,4 +1,4 @@
-# Common Ground
+# <img src="../media-assets/header-accent-institution.svg" alt="" width="9" height="34"> Common Ground
 
 *Planting trees for generations whose shade we may never enjoy.*
 

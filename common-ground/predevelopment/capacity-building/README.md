@@ -1,4 +1,4 @@
-# Institutional development and capacity-building history
+# <img src="../../../media-assets/header-accent-capacity.svg" alt="" width="9" height="34"> Institutional development and capacity-building history
 
 <img src="../../../media-assets/cue-institution.svg" alt="" width="20" height="20"> **Institutional identity** · <img src="../../../media-assets/cue-investment.svg" alt="" width="20" height="20"> **Predevelopment investment** · <img src="../../../media-assets/cue-research.svg" alt="" width="20" height="20"> **Research and geography**
 

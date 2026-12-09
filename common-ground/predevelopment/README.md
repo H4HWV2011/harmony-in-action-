@@ -1,4 +1,4 @@
-# Historical predevelopment and partnership evidence
+# <img src="../../media-assets/header-accent-mesh.svg" alt="" width="9" height="34"> Historical predevelopment and partnership evidence
 
 <img src="../../media-assets/cue-institution.svg" alt="" width="20" height="20"> **Institutional continuity** · <img src="../../media-assets/cue-investment.svg" alt="" width="20" height="20"> **Predevelopment readiness**
 
