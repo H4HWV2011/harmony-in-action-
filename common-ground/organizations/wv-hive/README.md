@@ -4,6 +4,10 @@
 
 **Relationship:** Signed client relationship with Harmony for Hope, Inc., as a program of the New River Gorge Regional Development Authority (NRGRDA).
 
+**Initiative and development connections:** <img src="../../../media-assets/leaf-mesh.svg" alt="Mesh Pilot (historical)" width="20" height="20"> [Mesh Pilot (historical)](../../predevelopment/README.md)
+
+*The leaves identify subject connections; see the relationship and source records below for their status.*
+
 ## Related initiatives
 
 - [Historical predevelopment and partnership evidence](../../predevelopment/README.md)

@@ -4,6 +4,10 @@
 
 **Relationship:** Historical faculty-connected technical and research support for the earlier pilot; no university-wide or new project commitment inferred.
 
+**Initiative and development connections:** <img src="../../../media-assets/leaf-mesh.svg" alt="Mesh Pilot (historical)" width="20" height="20"> [Mesh Pilot (historical)](../../predevelopment/README.md) · <img src="../../../media-assets/leaf-research.svg" alt="Research" width="20" height="20"> [Research](../../research/README.md)
+
+*The leaves identify subject connections; see the relationship and source records below for their status.*
+
 ## Related initiatives
 
 - [Historical predevelopment and partnership evidence](../../predevelopment/README.md)

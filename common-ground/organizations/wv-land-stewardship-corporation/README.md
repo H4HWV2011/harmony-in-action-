@@ -4,6 +4,10 @@
 
 **Relationship:** Prospective technical assistance resource; no commitment recorded here.
 
+**Initiative and development connections:** <img src="../../../media-assets/leaf-community-land-trust.svg" alt="Land Trust" width="20" height="20"> [Land Trust](../../initiatives/community-land-trust/README.md)
+
+*The leaves identify subject connections; see the relationship and source records below for their status.*
+
 ## Related initiatives
 
 - [Fayette & Mercer Community Land Trust](../../initiatives/community-land-trust/README.md)

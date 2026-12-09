@@ -4,6 +4,10 @@
 
 **Relationship:** Historical capacity-building funder of Harmony for Hope, Inc. through the Building Bridges Leadership Institute (BBLI). No new funding request, agreement, endorsement or commitment is recorded.
 
+**Initiative and development connections:** <img src="../../../media-assets/leaf-capacity.svg" alt="BBLI (historical)" width="20" height="20"> [BBLI (historical)](../../predevelopment/capacity-building/README.md)
+
+*The leaves identify subject connections; see the relationship and source records below for their status.*
+
 ## Historical grant
 
 **Bridging the Gap: Volunteer Orientation and Coalfields Chronicles Initiative.** $10,000 capacity-building grant for 2024–2025. Award letter received December 2023; funding received approximately spring 2024. The final report was due in 2025 and submitted July 28, 2026; closeout confirmation requested August 4, 2026. Harmony for Hope's president clarified on December 8, 2026 that TGKVF thanked the organization, wished it well and required no further report. Historical reporting is complete according to the president; no outstanding reporting action is recorded.

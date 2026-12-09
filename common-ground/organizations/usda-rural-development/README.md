@@ -4,6 +4,10 @@
 
 **Relationship:** Prospective funding and technical assistance resource; outreach prepared following Jenn's recommendation. No funding award, formal partnership or commitment recorded.
 
+**Initiative and development connections:** <img src="../../../media-assets/leaf-fccac.svg" alt="FCCAC" width="20" height="20"> [FCCAC](../../initiatives/fccac/README.md) · <img src="../../../media-assets/leaf-community-land-trust.svg" alt="Land Trust" width="20" height="20"> [Land Trust](../../initiatives/community-land-trust/README.md) · <img src="../../../media-assets/leaf-federal-reserve-cohort.svg" alt="Investment Training Cohort" width="20" height="20"> [Investment Training Cohort](../../initiatives/federal-reserve-cohort/README.md) · <img src="../../../media-assets/leaf-prospectus.svg" alt="Investment Prospectus" width="20" height="20"> [Investment Prospectus](../../prospectus/README.md)
+
+*The leaves identify subject connections; see the relationship and source records below for their status.*
+
 ## Contacts
 
 - Kent Walker — Community Liaison; kent.walker@usda.gov

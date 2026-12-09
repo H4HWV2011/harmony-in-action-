@@ -4,6 +4,10 @@
 
 **Relationship:** Documented historical media and communications support; future Common Ground collaboration remains to be defined.
 
+**Initiative and development connections:** <img src="../../../media-assets/leaf-community-conversations-on-main.svg" alt="Conversations on Main" width="20" height="20"> [Conversations on Main](../../initiatives/community-conversations-on-main/README.md) · <img src="../../../media-assets/leaf-mesh.svg" alt="Mesh Pilot (historical)" width="20" height="20"> [Mesh Pilot (historical)](../../predevelopment/README.md)
+
+*The leaves identify subject connections; see the relationship and source records below for their status.*
+
 ## Related initiatives
 
 - [Historical predevelopment and partnership evidence](../../predevelopment/README.md)

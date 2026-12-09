@@ -4,6 +4,10 @@
 
 **Relationship:** Documented historical local support for the earlier heritage and connectivity pilot's future Thurmond planning.
 
+**Initiative and development connections:** <img src="../../../media-assets/leaf-mesh.svg" alt="Mesh Pilot (historical)" width="20" height="20"> [Mesh Pilot (historical)](../../predevelopment/README.md) · <img src="../../../media-assets/leaf-mount-hope-historic-walking-trail.svg" alt="Historic Walking Trail" width="20" height="20"> [Historic Walking Trail](../../initiatives/mount-hope-historic-walking-trail/README.md)
+
+*The leaves identify subject connections; see the relationship and source records below for their status.*
+
 ## Historical predevelopment evidence
 
 - [Original letter of support (PDF)](https://github.com/H4HWV2011/New-River-Gorge-Safety-Heritage-Mesh-Pilot/blob/7230a5e5c9b96b7a2d1f64a7bcc21a9f74b5884e/04_partnerships/letters_of_support/Town_of_Thurmond_LOS.pdf) — Local support for developing Thurmond as a future federal-phase opportunity.
