@@ -16,6 +16,10 @@ The earlier New River Gorge heritage and visitor-connectivity planning work prov
 
 The [Leadership Cohort planning records](../initiatives/community-champion-leadership-cohort/README.md) and [technical participation and testing plans](technical-development/participation-planning.md) preserve the program and grant-development lineage without duplicating the original source archive.
 
+## Earlier corridor and grant-development archive
+
+<img src="../../media-assets/leaf-mesh.svg" alt="" width="20" height="20"> [Earlier NPS-directory grant and corridor planning records](corridor-grant-development/README.md) — application drafts, earlier project design, proposed installation workflows and a historical agreement template. These establish predevelopment history, not grant awards or completed deployment.
+
 ## Original source repositories
 
 - [New River Gorge Safety & Heritage Mesh Pilot — partnerships and readiness](https://github.com/H4HWV2011/New-River-Gorge-Safety-Heritage-Mesh-Pilot/blob/7230a5e5c9b96b7a2d1f64a7bcc21a9f74b5884e/04_partnerships/README.md)
