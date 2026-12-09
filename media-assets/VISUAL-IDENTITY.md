@@ -60,6 +60,10 @@ Domain colors establish the conceptual families. Initiative leaves use related s
 
 The organization directory uses a single alphabetical listing with the full set of linked leaves. Organization profiles repeat their association set. Each initiative uses its own leaf at the top of its overview. Use explicit names beside leaves for accessibility and to distinguish similar shades. Keep the original relationship wording and distinguish prospective, historical and current relationships. Add a leaf only when an appropriate documented relationship exists. Individual correspondence and agreement records retain their own contextual domain marker rather than implying that every document applies to every initiative.
 
+## Matching header colors
+
+Page and section headings use a restrained color accent drawn from the exact primary leaf color, not a new palette. Primary initiative and organization overview titles may use a compact colored title graphic with an equivalent accessible title in the Markdown heading; supporting document headers use the matching inline accent beside selectable heading text. Multi-initiative organization profiles keep all their association leaves. The first listed association supplies the editorial header color, except Harmony for Hope retains its institutional forest identity; this choice is visual only and does not rank relationships or establish obligations. Supporting institutional records inherit the profile accent while retaining their own record scope and status. Section headings remain real Markdown text so navigation and links are preserved.
+
 ## Place-based photography
 
 The [Main Street photograph](927824011_122199067502913767_7945099906943585260_n.jpg) is the primary geographic image for Common Ground's initial work in Mount Hope. It complements the Tree of Life logo, which remains the institutional identifier for Harmony for Hope and Harmony in Action. The original photograph is retained unchanged. Its brick storefronts, gold road markings and warm sky complement the established conceptual palette without changing it.
