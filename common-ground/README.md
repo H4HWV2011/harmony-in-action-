@@ -16,16 +16,16 @@ Beginning with work in Mount Hope and extending to community development opportu
 
 ![Four overlapping domains: research and geography, land and stewardship, culture and community, and investment and enterprise; technology proceeds in parallel.](../media-assets/common-ground-domains.svg)
 
-- <img src="../media-assets/cue-investment.svg" alt="" width="20" height="20"> [Mount Hope Community Investment Prospectus](prospectus/README.md) — the foundational investment document.
-- <img src="../media-assets/cue-culture.svg" alt="" width="20" height="20"> [Fayette County Community Arts Center](initiatives/fccac/README.md) — cultural activity, historic preservation and proposed adaptive reuse.
-- <img src="../media-assets/cue-land.svg" alt="" width="20" height="20"> [Fayette & Mercer Community Land Trust](initiatives/community-land-trust/README.md) — development of a distinct, locally governed stewardship institution.
-- <img src="../media-assets/cue-culture.svg" alt="" width="20" height="20"> [Mount Hope Historic Walking Trail](initiatives/mount-hope-historic-walking-trail/README.md) — historic interpretation, heritage tourism and downtown connections.
-- <img src="../media-assets/cue-culture.svg" alt="" width="20" height="20"> [Community Conversations on Main](initiatives/community-conversations-on-main/README.md) — public dialogue and knowledge exchange.
-- <img src="../media-assets/cue-investment.svg" alt="" width="20" height="20"> [Main Street / ON TRAC](initiatives/main-street-on-trac/README.md) — downtown development and institutional coordination.
-- <img src="../media-assets/cue-culture.svg" alt="" width="20" height="20"> [Community Champion Fellowship](initiatives/community-champion-fellowship/README.md) — community leadership development.
-- <img src="../media-assets/cue-culture.svg" alt="" width="20" height="20"> [Community Champion Leadership Cohort](initiatives/community-champion-leadership-cohort/README.md) — planned structured training and field stewardship.
-- <img src="../media-assets/cue-culture.svg" alt="" width="20" height="20"> [Oakvale Area Outreach](initiatives/oakvale-area-outreach/README.md) — community outreach in Mercer County.
-- <img src="../media-assets/cue-investment.svg" alt="" width="20" height="20"> [Community Investment Training Cohort](initiatives/federal-reserve-cohort/README.md) — investment readiness and institutional capacity.
+- <img src="../media-assets/leaf-prospectus.svg" alt="" width="20" height="20"> [Mount Hope Community Investment Prospectus](prospectus/README.md) — the foundational investment document.
+- <img src="../media-assets/leaf-fccac.svg" alt="" width="20" height="20"> [Fayette County Community Arts Center](initiatives/fccac/README.md) — cultural activity, historic preservation and proposed adaptive reuse.
+- <img src="../media-assets/leaf-community-land-trust.svg" alt="" width="20" height="20"> [Fayette & Mercer Community Land Trust](initiatives/community-land-trust/README.md) — development of a distinct, locally governed stewardship institution.
+- <img src="../media-assets/leaf-mount-hope-historic-walking-trail.svg" alt="" width="20" height="20"> [Mount Hope Historic Walking Trail](initiatives/mount-hope-historic-walking-trail/README.md) — historic interpretation, heritage tourism and downtown connections.
+- <img src="../media-assets/leaf-community-conversations-on-main.svg" alt="" width="20" height="20"> [Community Conversations on Main](initiatives/community-conversations-on-main/README.md) — public dialogue and knowledge exchange.
+- <img src="../media-assets/leaf-main-street-on-trac.svg" alt="" width="20" height="20"> [Main Street / ON TRAC](initiatives/main-street-on-trac/README.md) — downtown development and institutional coordination.
+- <img src="../media-assets/leaf-community-champion-fellowship.svg" alt="" width="20" height="20"> [Community Champion Fellowship](initiatives/community-champion-fellowship/README.md) — community leadership development.
+- <img src="../media-assets/leaf-community-champion-leadership-cohort.svg" alt="" width="20" height="20"> [Community Champion Leadership Cohort](initiatives/community-champion-leadership-cohort/README.md) — planned structured training and field stewardship.
+- <img src="../media-assets/leaf-oakvale-area-outreach.svg" alt="" width="20" height="20"> [Oakvale Area Outreach](initiatives/oakvale-area-outreach/README.md) — community outreach in Mercer County.
+- <img src="../media-assets/leaf-federal-reserve-cohort.svg" alt="" width="20" height="20"> [Community Investment Training Cohort](initiatives/federal-reserve-cohort/README.md) — investment readiness and institutional capacity.
 
 ## Predevelopment foundation
 
