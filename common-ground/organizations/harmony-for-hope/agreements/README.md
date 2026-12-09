@@ -1,4 +1,4 @@
-# Agreements and historical contractual records
+# <img src="../../../../media-assets/header-accent-institution.svg" alt="" width="9" height="34"> Agreements and historical contractual records
 
 <img src="../../../../media-assets/cue-institution.svg" alt="" width="20" height="20"> **Institutional identity**
 

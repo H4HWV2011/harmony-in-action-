@@ -1,4 +1,4 @@
-# Incoming correspondence
+# <img src="../../../../media-assets/header-accent-capacity.svg" alt="" width="9" height="34"> Incoming correspondence
 
 <img src="../../../../media-assets/cue-investment.svg" alt="" width="20" height="20"> **Investment and enterprise**
 
