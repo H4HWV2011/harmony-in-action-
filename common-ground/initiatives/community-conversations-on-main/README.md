@@ -22,7 +22,11 @@ The public program has value independent of technology deployment, formal resear
 
 ## Upcoming conversations
 
-**Planned for 2027.** Dates, guests, venues and production details will be announced once confirmed.
+**Planned for 2027.** The series is being developed as a recurring monthly gathering in downtown Mount Hope. Dates, guests, venues and production details will be announced once confirmed.
+
+### Development progress
+
+**December 8, 2026 — Venue outreach initiated.** Harmony for Hope contacted a prospective downtown venue contact to explore a possible space arrangement for the recurring series. Venue arrangements and scheduling remain unconfirmed. This is an outreach milestone, not a venue reservation, partnership, sponsorship or commitment.
 
 ## Related organizations
 
