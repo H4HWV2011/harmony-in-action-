@@ -1,4 +1,4 @@
-# Kidd's Technical Services — governance and related-party boundaries
+# <img src="../../../../media-assets/header-accent-technical.svg" alt="" width="9" height="34"> Kidd's Technical Services — governance and related-party boundaries
 
 <img src="../../../../media-assets/cue-technology.svg" alt="" width="20" height="20"> **Technology and governance**
 

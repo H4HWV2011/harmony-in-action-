@@ -1,4 +1,4 @@
-# Agreements and grant records
+# <img src="../../../../media-assets/header-accent-mount-hope-historic-walking-trail.svg" alt="" width="9" height="34"> Agreements and grant records
 
 <img src="../../../../media-assets/cue-investment.svg" alt="" width="20" height="20"> **Investment and enterprise**
 

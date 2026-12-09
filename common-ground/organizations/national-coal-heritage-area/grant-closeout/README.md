@@ -1,4 +1,4 @@
-# Historical grant closeout — 2022-4 NCH19
+# <img src="../../../../media-assets/header-accent-mount-hope-historic-walking-trail.svg" alt="" width="9" height="34"> Historical grant closeout — 2022-4 NCH19
 
 <img src="../../../../media-assets/cue-investment.svg" alt="" width="20" height="20"> **Grant administration and accountability**
 
