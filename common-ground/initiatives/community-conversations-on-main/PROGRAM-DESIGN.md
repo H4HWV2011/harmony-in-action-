@@ -1,4 +1,4 @@
-# Community Conversations on Main — program design
+# <img src="../../../media-assets/header-accent-community-conversations-on-main.svg" alt="" width="9" height="34"> Community Conversations on Main — program design
 
 <img src="../../../media-assets/cue-culture.svg" alt="" width="20" height="20"> **Culture and community**
 
@@ -6,24 +6,24 @@
 
 Community Conversations on Main is a recurring, informal moderated public-learning program. It invites people with lived experience in entrepreneurship, arts, civic life and Appalachian community development to share what they have learned. The format encourages questions and meaningful exchanges rather than requiring a classroom or technical platform.
 
-## Design principles
+## <img src="../../../media-assets/header-accent-community-conversations-on-main.svg" alt="" width="6" height="22"> Design principles
 
 - Accessible, small-scale gatherings in a suitable downtown setting, with indoor and outdoor options as circumstances permit.
 - Featured conversationalists whose experiences help shape each discussion.
 - Community benefit independent of technology deployment, formal training or academic research.
 - Voluntary follow-up for people interested in further learning or community service.
 
-## Schedule and preparation
+## <img src="../../../media-assets/header-accent-community-conversations-on-main.svg" alt="" width="6" height="22"> Schedule and preparation
 
 The proposed schedule is the first Monday of each month in 2027, beginning once initial conversationalists and venue arrangements are confirmed. Dates, featured guests and event-specific details will be announced as finalized. Venue outreach began December 8, 2026; no venue commitment is inferred.
 
-## Learning and reflection
+## <img src="../../../media-assets/header-accent-community-conversations-on-main.svg" alt="" width="6" height="22"> Learning and reflection
 
 The November 17, 2026 working research report, *Place / Participation / Opportunity*, Part II, page 13, frames the question of whether listening to lived experience helps residents recognize opportunities, relationships and usable resources. It proposes learning from access barriers, participant feedback and voluntary next steps rather than treating attendance alone as community benefit. Formal research requires separate consent and applicable review. Recording and publication require appropriate authorization.
 
 This summary does not publish internal venue negotiations, private correspondence, draft budgets, personal information or unvalidated GIS research. The full working report is not republished here.
 
-## Related programs
+## <img src="../../../media-assets/header-accent-community-conversations-on-main.svg" alt="" width="6" height="22"> Related programs
 
 [Community Champion Fellowship](../community-champion-fellowship/README.md) and [Leadership Cohort](../community-champion-leadership-cohort/README.md) are distinct, optional pathways. Attendance does not enroll a person in MountainShares, confer technical access, or constitute research participation.
 

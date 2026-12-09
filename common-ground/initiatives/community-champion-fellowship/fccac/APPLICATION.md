@@ -1,8 +1,8 @@
-# FCCAC Champion Fellowship — application reference
+# <img src="../../../../media-assets/header-accent-fccac.svg" alt="" width="9" height="34"> FCCAC Champion Fellowship — application reference
 
 This record transcribes the application supplied for repository documentation. The introduction and applicant questions are retained; interface controls are omitted. No applicant responses or personal records belong in this public repository. Submit applications through the [official FCCAC Champion Fellowship application form](https://docs.google.com/forms/d/e/1FAIpQLSeZeLqfGbeN2wkJL-AFo2tLQ7HPjZj30jIovsWUpOkx4vwJ_A/viewform?usp=sharing&ouid=108883464378682385427).
 
-## Section 1 of 6 — Fayette County Community Arts Center (FCCAC) – Champion Fellowship Application
+## <img src="../../../../media-assets/header-accent-fccac.svg" alt="" width="6" height="22"> Section 1 of 6 — Fayette County Community Arts Center (FCCAC) – Champion Fellowship Application
 
 Harmony for Hope, Inc. is seeking a motivated individual to serve as an FCCAC Champion Fellow, helping represent and promote the Fayette County Community Arts Center in Mount Hope, West Virginia.
 
@@ -16,18 +16,18 @@ No previous nonprofit experience is required. We're looking for someone dependab
 
 The form automatically collects respondents' email addresses.
 
-## Section 2 of 6 — About You
+## <img src="../../../../media-assets/header-accent-fccac.svg" alt="" width="6" height="22"> Section 2 of 6 — About You
 
 - Name (required)
 - Phone Number (optional)
 
-## Section 3 of 6 — Your Interest
+## <img src="../../../../media-assets/header-accent-fccac.svg" alt="" width="6" height="22"> Section 3 of 6 — Your Interest
 
 **Why does the FCCAC and Community Revitalization interest you?** (required)
 
 Optional — Upload a Statement of Interest.
 
-## Section 4 of 6 — Communication
+## <img src="../../../../media-assets/header-accent-fccac.svg" alt="" width="6" height="22"> Section 4 of 6 — Communication
 
 **How comfortable are you with public speaking, content creation on social media, and community outreach?** (required)
 
@@ -38,7 +38,7 @@ Optional — Upload a Statement of Interest.
 
 Optional — Include links to your content.
 
-## Section 5 of 6 — Learning & Growth
+## <img src="../../../../media-assets/header-accent-fccac.svg" alt="" width="6" height="22"> Section 5 of 6 — Learning & Growth
 
 **Do you have a willingness to learn nonprofit operations and eventually take on leadership?** (required)
 
@@ -49,7 +49,7 @@ Optional — Include links to your content.
 
 Optional — Send Us Your Resume.
 
-## Section 6 of 6 — Commitment & Future Opportunities
+## <img src="../../../../media-assets/header-accent-fccac.svg" alt="" width="6" height="22"> Section 6 of 6 — Commitment & Future Opportunities
 
 We understand that everyone has responsibilities outside of volunteering. Harmony for Hope values your time and encourages a commitment that fits your circumstances.
 

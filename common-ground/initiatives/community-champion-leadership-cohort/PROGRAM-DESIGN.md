@@ -1,14 +1,14 @@
-# Founding cohort — program design and curriculum
+# <img src="../../../media-assets/header-accent-community-champion-leadership-cohort.svg" alt="" width="9" height="34"> Founding cohort — program design and curriculum
 
 <img src="../../../media-assets/cue-research.svg" alt="" width="20" height="20"> **Learning and evidence**
 
 **Status:** Proposed curriculum summarized from the original cohort series and field implementation framework. Not a published registration offer.
 
-## Learning objectives
+## <img src="../../../media-assets/header-accent-community-champion-leadership-cohort.svg" alt="" width="6" height="22"> Learning objectives
 
 Participants practice place-based observation, local knowledge, information provenance, digital stewardship, accessibility, privacy and consent, community engagement, and responsible reporting of weaknesses or inaccuracies. Training distinguishes observation, inference, verified information and institutional authority. Participants report issues through proper review channels rather than independently overwriting authoritative records.
 
-## Example four-hour agenda
+## <img src="../../../media-assets/header-accent-community-champion-leadership-cohort.svg" alt="" width="6" height="22"> Example four-hour agenda
 
 | Elapsed time | Learning activity |
 | --- | --- |
@@ -21,7 +21,7 @@ Participants practice place-based observation, local knowledge, information prov
 | 2:50–3:35 | Guided field exercise or structured reporting simulation |
 | 3:35–4:00 | Onboarding, feedback, readiness and next steps |
 
-## Participation and access
+## <img src="../../../media-assets/header-accent-community-champion-leadership-cohort.svg" alt="" width="6" height="22"> Participation and access
 
 Free in-person learning is the proposed delivery model. Travel-access support is conditional on funding. Remote delivery is a future possibility, not an available service.
 
@@ -29,7 +29,7 @@ Registration, attendance, training completion, MountainShares onboarding, readin
 
 Potential adaptation in other West Virginia communities, including a future Thurmond setting, requires local evaluation and the relevant institutional permissions. It is not evidence of replication or federal site authorization.
 
-## Original development sources
+## <img src="../../../media-assets/header-accent-community-champion-leadership-cohort.svg" alt="" width="6" height="22"> Original development sources
 
 - [Cohort series and example agenda](https://github.com/H4HWV2011/New-River-Gorge-Safety-Heritage-Mesh-Pilot/blob/7230a5e5c9b96b7a2d1f64a7bcc21a9f74b5884e/06_evidence/grants/development/WV_Community_Champion_Leadership_Cohort_Series.md)
 - [Field implementation framework](https://github.com/H4HWV2011/New-River-Gorge-Safety-Heritage-Mesh-Pilot/blob/7230a5e5c9b96b7a2d1f64a7bcc21a9f74b5884e/06_evidence/grants/development/Community_Champion_Field_Implementation_Framework.md)

@@ -1,4 +1,4 @@
-# Community Champion Fellowship — individualized leadership development
+# <img src="../../../media-assets/header-accent-community-champion-fellowship.svg" alt="" width="9" height="34"> Community Champion Fellowship — individualized leadership development
 
 <img src="../../../media-assets/cue-culture.svg" alt="" width="20" height="20"> **Mentorship and service**
 
@@ -6,7 +6,7 @@
 
 The fellowship supports individualized learning through meaningful community service, practical responsibility and mentorship. The documented FCCAC opportunity focuses on communications, outreach, preservation, nonprofit operations and leadership.
 
-## Participation pathway
+## <img src="../../../media-assets/header-accent-community-champion-fellowship.svg" alt="" width="6" height="22"> Participation pathway
 
 - Express interest through the opportunity's approved application.
 - Discuss availability, skills, learning interests and the agreed volunteer responsibilities.
@@ -17,7 +17,7 @@ The steps above describe an intended approach, not a promise of placement, train
 
 The fellowship is distinct from the structured [Community Champion Leadership Cohort](../community-champion-leadership-cohort/README.md), attendance at [Community Conversations on Main](../community-conversations-on-main/README.md), and separately authorized technical testing.
 
-## Documented opportunity
+## <img src="../../../media-assets/header-accent-community-champion-fellowship.svg" alt="" width="6" height="22"> Documented opportunity
 
 - [FCCAC Champion Fellowship](fccac/README.md)
 - [Application questions and official application link](fccac/APPLICATION.md)
