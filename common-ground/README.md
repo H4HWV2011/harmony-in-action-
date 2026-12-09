@@ -32,6 +32,8 @@ Beginning with work in Mount Hope and extending to community development opportu
 
 The [institutional capacity-building history](predevelopment/capacity-building/README.md) also records Harmony for Hope's earlier Building Bridges Leadership Institute experience, including the historical TGKVF grant, practitioner case study and independent program assessment. This is part of Common Ground's predevelopment foundation, not a new funding request.
 
+[Technical development and related-party history](predevelopment/technical-development/README.md) documents the H4H–KTS relationship using the current KTS corporate source records and historical MountainShares planning instruments.
+
 ## Relationship to longer-term development
 
 ![Community land trust success and parallel MountainShares readiness inform intended DUNA recruitment. Commons is the public-facing application.](../media-assets/development-relationships.svg)

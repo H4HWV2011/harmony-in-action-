@@ -36,6 +36,6 @@ This directory includes the maintaining organization, institutional contacts, re
 
 ## <img src="../../media-assets/cue-technology.svg" alt="" width="20" height="20"> Technology and governance
 
-- [Kidds Technical Services (KTS)](kidds-technical-services/README.md) — Technical development organization; owner and developer of ALLIS, distinct from Harmony for Hope, the proposed land trust and the intended MountainShares DUNA
+- [Kidds Technical Services (KTS)](kidds-technical-services/README.md) — Independent commercial technical-services business; owner and developer of ALLIS, distinct from Harmony for Hope, the proposed land trust and the intended MountainShares DUNA
 
 [Historical predevelopment and partnership evidence](../predevelopment/README.md) · [Project overview](../README.md) · [Initiatives](../initiatives/README.md)

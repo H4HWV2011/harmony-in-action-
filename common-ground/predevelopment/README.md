@@ -8,6 +8,10 @@ The earlier New River Gorge heritage and visitor-connectivity planning work prov
 
 [Building Bridges Leadership Institute — institutional capacity-building history](capacity-building/README.md) documents the earlier philanthropic investment in Harmony for Hope, the subsequent organizational learning, and relevant research sources. It precedes and contextualizes the partnership-readiness evidence below. Historical capacity-building support is a separate evidence category from letters of support and new project commitments.
 
+## Technical development and related-party history
+
+[H4H–KTS relationship and technical predevelopment evidence](technical-development/README.md) documents the earlier MountainShares collaboration, the emergence of ALLIS as a separate KTS product, historical governance and agreement drafts, and the current KTS corporate boundaries and founder technical-investment evidence. These records distinguish charitable capacity from commercial intellectual property and founder-contributed labor.
+
 ## Original source repositories
 
 - [New River Gorge Safety & Heritage Mesh Pilot — partnerships and readiness](https://github.com/H4HWV2011/New-River-Gorge-Safety-Heritage-Mesh-Pilot/blob/7230a5e5c9b96b7a2d1f64a7bcc21a9f74b5884e/04_partnerships/README.md)
