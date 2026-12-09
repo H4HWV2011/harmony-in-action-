@@ -18,6 +18,8 @@ Small, accessible gatherings with opportunities to listen, ask questions and exc
 
 Community members may express interest, recommend guests or suggest conversation topics by contacting [Harmony for Hope](mailto:ckidd@harmonyforhopewv.org). Selected conversations may be shared through authorized recordings and digital storytelling. Participation does not automatically authorize recording, publication, identification or academic research.
 
+**For prospective guest conversationalists:** [Community Conversations — Guest Information (PDF)](../../../media-assets/Community-Conversations-Guest-Information.pdf).
+
 The public program has value independent of technology deployment, formal research or Community Champion training. Attendance does not require membership in MountainShares or use of MountainShares Commons.
 
 ## <img src="../../../media-assets/header-accent-community-conversations-on-main.svg" alt="" width="6" height="22"> Upcoming conversations
@@ -38,6 +40,7 @@ Links identify relevant institutional records, not confirmed commitments.
 
 ## <img src="../../../media-assets/header-accent-community-conversations-on-main.svg" alt="" width="6" height="22"> Documents
 
+- [Community Conversations — Guest Information (PDF)](../../../media-assets/Community-Conversations-Guest-Information.pdf)
 - [Program design and planning record](PROGRAM-DESIGN.md)
 
 Additional public project documents will be indexed here as they are added.

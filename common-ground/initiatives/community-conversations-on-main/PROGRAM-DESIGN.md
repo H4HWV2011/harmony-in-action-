@@ -17,6 +17,10 @@ Community Conversations on Main is a recurring, informal moderated public-learni
 
 The proposed schedule is the first Monday of each month, beginning in spring or summer 2027 once initial conversationalists and venue arrangements are confirmed. Dates, featured guests and event-specific details will be announced as finalized.
 
+### Guest information
+
+[Community Conversations — Guest Information (PDF)](../../../media-assets/Community-Conversations-Guest-Information.pdf) is available as a program reference for prospective guest conversationalists. Guest participation and individual dates remain subject to confirmation.
+
 ### December 8, 2026 — Venue development
 
 Harmony for Hope initiated inquiries concerning a recurring Main Street rental, including The Table and potential space through Cat and Ryan. The Table inquiry sought the appropriate reservation contact and included the program flyer. The Veterans Memorial and adjacent public seating and historic walking trail kiosk are being considered as an outdoor alternative, subject to suitability and any required permissions. No reservation, rental agreement or venue commitment has been confirmed.
