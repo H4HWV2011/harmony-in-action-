@@ -1,4 +1,4 @@
-# The Greater Kanawha Valley Foundation (TGKVF)
+# <img src="../../../media-assets/header-title-org-greater-kanawha-valley-foundation.svg" alt="The Greater Kanawha Valley Foundation (TGKVF)" width="712">
 
 <img src="../../../media-assets/cue-investment.svg" alt="" width="20" height="20"> **Investment and enterprise**
 
@@ -8,19 +8,19 @@
 
 *The leaves identify subject connections; see the relationship and source records below for their status.*
 
-## Historical grant
+## <img src="../../../media-assets/header-accent-capacity.svg" alt="" width="6" height="22"> Historical grant
 
 **Bridging the Gap: Volunteer Orientation and Coalfields Chronicles Initiative.** $10,000 capacity-building grant for 2024–2025. Award letter received December 2023; funding received approximately spring 2024. The final report was due in 2025 and submitted July 28, 2026; closeout confirmation requested August 4, 2026. Harmony for Hope's president clarified on December 8, 2026 that TGKVF thanked the organization, wished it well and required no further report. Historical reporting is complete according to the president; no outstanding reporting action is recorded.
 
 The grant experience and ensuing organizational learning are part of Common Ground's predevelopment history. See [institutional capacity-building history and research sources](../../predevelopment/capacity-building/README.md).
 
-## Institutional records
+## <img src="../../../media-assets/header-accent-capacity.svg" alt="" width="6" height="22"> Institutional records
 
 - [Incoming correspondence index](incoming-correspondence/README.md)
 - [Outgoing correspondence index](outgoing-correspondence/README.md)
 - [Historical grant and agreements index](agreements/README.md)
 
-## Public sources
+## <img src="../../../media-assets/header-accent-capacity.svg" alt="" width="6" height="22"> Public sources
 
 - [Independent BBLI Assessment Book 2025](https://tgkvf.org/building-bridges-leadership-institute-assessment-book-2025/)
 - [Harmony for Hope practitioner case study — revised edition](https://mammakidd.substack.com/p/building-capacity-in-the-new-river-4cf)

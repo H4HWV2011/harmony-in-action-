@@ -1,4 +1,4 @@
-# West Virginia Land Stewardship Corporation
+# <img src="../../../media-assets/header-title-org-wv-land-stewardship-corporation.svg" alt="West Virginia Land Stewardship Corporation" width="760">
 
 <img src="../../../media-assets/cue-land.svg" alt="" width="20" height="20"> **Land and stewardship**
 
@@ -8,11 +8,11 @@
 
 *The leaves identify subject connections; see the relationship and source records below for their status.*
 
-## Related initiatives
+## <img src="../../../media-assets/header-accent-community-land-trust.svg" alt="" width="6" height="22"> Related initiatives
 
 - [Fayette & Mercer Community Land Trust](../../initiatives/community-land-trust/README.md)
 
-## Institutional records
+## <img src="../../../media-assets/header-accent-community-land-trust.svg" alt="" width="6" height="22"> Institutional records
 
 - [Outgoing correspondence](outgoing-correspondence/README.md)
 - [Incoming correspondence](incoming-correspondence/README.md)

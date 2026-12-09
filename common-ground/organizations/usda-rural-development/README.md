@@ -1,4 +1,4 @@
-# USDA Rural Development — Rural Partners Network
+# <img src="../../../media-assets/header-title-org-usda-rural-development.svg" alt="USDA Rural Development — Rural Partners Network" width="748">
 
 <img src="../../../media-assets/cue-investment.svg" alt="" width="20" height="20"> **Investment and enterprise**
 
@@ -8,21 +8,21 @@
 
 *The leaves identify subject connections; see the relationship and source records below for their status.*
 
-## Contacts
+## <img src="../../../media-assets/header-accent-fccac.svg" alt="" width="6" height="22"> Contacts
 
 - Kent Walker — Community Liaison; kent.walker@usda.gov
 - Adam Stollings — Community Liaison; adam.stollings@usda.gov
 
 Previously published contact details; current assignments and delivery have not been confirmed.
 
-## Related initiatives
+## <img src="../../../media-assets/header-accent-fccac.svg" alt="" width="6" height="22"> Related initiatives
 
 - [Fayette County Community Arts Center](../../initiatives/fccac/README.md)
 - [Fayette & Mercer Community Land Trust](../../initiatives/community-land-trust/README.md)
 - [Federal Reserve cohort](../../initiatives/federal-reserve-cohort/README.md)
 - [Mount Hope Community Investment Prospectus](../../prospectus/README.md)
 
-## Institutional records
+## <img src="../../../media-assets/header-accent-fccac.svg" alt="" width="6" height="22"> Institutional records
 
 - [Outgoing correspondence](outgoing-correspondence/README.md)
 - [Incoming correspondence](incoming-correspondence/README.md)
