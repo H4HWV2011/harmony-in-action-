@@ -22,11 +22,11 @@ The public program has value independent of technology deployment, formal resear
 
 ## <img src="../../../media-assets/header-accent-community-conversations-on-main.svg" alt="" width="6" height="22"> Upcoming conversations
 
-**Planned schedule: the first Monday of each month in 2027.** The series will begin once the initial guest conversationalists and venue arrangements are confirmed. Individual dates, featured conversationalists, locations and production details will be announced as arrangements are finalized.
+**Planned schedule: the first Monday of each month, beginning in spring or summer 2027.** The series will begin once the initial guest conversationalists and venue arrangements are confirmed. Individual dates, featured conversationalists, locations and production details will be announced as arrangements are finalized.
 
 ### Development progress
 
-**December 8, 2026 — Venue outreach initiated.** Harmony for Hope contacted a prospective downtown venue contact to explore a possible space arrangement for the recurring series. Venue arrangements and scheduling remain unconfirmed. This is an outreach milestone, not a venue reservation, partnership, sponsorship or commitment.
+**December 8, 2026 — Venue outreach and scheduling.** Harmony for Hope contacted Cat and Ryan to explore a recurring downtown venue arrangement. A separate inquiry requested the appropriate reservation contact for The Table and included the Community Conversations on Main flyer. The proposed schedule is the first Monday of each month, beginning in spring or summer 2027. An outdoor gathering near the Veterans Memorial, public seating and historic walking trail kiosk remains an alternative. Venue availability, rental terms, applicable permissions and initial conversationalists remain to be confirmed.
 
 ## <img src="../../../media-assets/header-accent-community-conversations-on-main.svg" alt="" width="6" height="22"> Related organizations
 

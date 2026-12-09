@@ -14,4 +14,6 @@ Dated public updates and documented milestones will be indexed here. Distinguish
 
 - [Main Street Property and Institutional Transition Log](../initiatives/main-street-on-trac/property-and-institutional-transition-log/README.md) — established December 8, 2026; initial reported CHDC transition discussion and DuBois on Main listing recorded as observations pending primary-source verification.
 
+- [Community Conversations on Main](../initiatives/community-conversations-on-main/README.md) — venue inquiries initiated, including The Table and potential space through Cat and Ryan; outdoor alternative under consideration. Proposed monthly first-Monday series beginning spring or summer 2027, subject to venue and conversationalist confirmation.
+
 [Project overview](../README.md)
