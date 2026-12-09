@@ -19,6 +19,8 @@
 
 The Coal Heritage Discovery Center is a prominent feature of the Mount Hope Historic Walking Trail. Harmony for Hope shared the public trail website and investment prospectus with NCHA and invited a conversation about shared interests in the downtown Main Street corridor.
 
+See the [December 8, 2026 property and institutional transition observation](../../initiatives/main-street-on-trac/property-and-institutional-transition-log/2026-12-08.md#ms-20261208-01) for the separately reported council discussion concerning the CHDC. No transfer or new agreement is established by that observation.
+
 ## <img src="../../../media-assets/header-accent-mount-hope-historic-walking-trail.svg" alt="" width="6" height="22"> Related initiatives
 
 - [Mount Hope Historic Walking Trail](../../initiatives/mount-hope-historic-walking-trail/README.md)

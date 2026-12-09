@@ -20,6 +20,8 @@ Links identify relevant institutional records, not confirmed commitments.
 
 ## <img src="../../../media-assets/header-accent-main-street-on-trac.svg" alt="" width="6" height="22"> Documents
 
-Public project documents will be indexed here as they are added.
+- [Main Street Property and Institutional Transition Log](property-and-institutional-transition-log/README.md) — dated observations of property and institutional changes, with source and verification status.
+
+Additional public project documents will be indexed here as they are added.
 
 [All initiatives](../README.md) · [Project overview](../../README.md)

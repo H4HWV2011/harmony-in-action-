@@ -27,6 +27,8 @@ Beginning with work in Mount Hope and extending to community development opportu
 - <img src="../media-assets/leaf-oakvale-area-outreach.svg" alt="" width="20" height="20"> [Oakvale Area Outreach](initiatives/oakvale-area-outreach/README.md) — community outreach in Mercer County.
 - <img src="../media-assets/leaf-federal-reserve-cohort.svg" alt="" width="20" height="20"> [Community Investment Training Cohort](initiatives/federal-reserve-cohort/README.md) — investment readiness and institutional capacity.
 
+<img src="../media-assets/leaf-main-street-on-trac.svg" alt="" width="20" height="20"> [Main Street Property and Institutional Transition Log](initiatives/main-street-on-trac/property-and-institutional-transition-log/README.md) tracks dated changes in the downtown landscape, distinguishing reported developments from verified transactions.
+
 ## Predevelopment foundation
 
 [Historical predevelopment and partnership evidence](predevelopment/README.md) connects this repository to the earlier New River Gorge Safety & Heritage Mesh Pilot work and its original letters of support and signed client agreement. These documents establish the earlier relationship-building record; they do not expand the original scope of support to later initiatives.

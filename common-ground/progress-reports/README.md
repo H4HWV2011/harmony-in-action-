@@ -12,4 +12,6 @@ Dated public updates and documented milestones will be indexed here. Distinguish
 
 - [National Coal Heritage Area relationship](../organizations/national-coal-heritage-area/README.md) — renewed outreach concerning heritage interpretation and downtown collaboration; proposed meeting, not yet confirmed.
 
+- [Main Street Property and Institutional Transition Log](../initiatives/main-street-on-trac/property-and-institutional-transition-log/README.md) — established December 8, 2026; initial reported CHDC transition discussion and DuBois on Main listing recorded as observations pending primary-source verification.
+
 [Project overview](../README.md)
