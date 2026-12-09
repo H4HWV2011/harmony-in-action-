@@ -4,6 +4,10 @@
 
 **Relationship:** Municipal stakeholder; documented historical support for the Mount Hope connectivity and heritage pilot.
 
+**Initiative and development connections:** <img src="../../../media-assets/leaf-fccac.svg" alt="FCCAC" width="20" height="20"> [FCCAC](../../initiatives/fccac/README.md) · <img src="../../../media-assets/leaf-main-street-on-trac.svg" alt="Main Street / ON TRAC" width="20" height="20"> [Main Street / ON TRAC](../../initiatives/main-street-on-trac/README.md) · <img src="../../../media-assets/leaf-mount-hope-historic-walking-trail.svg" alt="Historic Walking Trail" width="20" height="20"> [Historic Walking Trail](../../initiatives/mount-hope-historic-walking-trail/README.md) · <img src="../../../media-assets/leaf-mesh.svg" alt="Mesh Pilot (historical)" width="20" height="20"> [Mesh Pilot (historical)](../../predevelopment/README.md)
+
+*The leaves identify subject connections; see the relationship and source records below for their status.*
+
 ## Related initiatives
 
 - [Historical predevelopment and partnership evidence](../../predevelopment/README.md)

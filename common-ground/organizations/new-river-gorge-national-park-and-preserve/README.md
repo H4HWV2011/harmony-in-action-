@@ -4,6 +4,10 @@
 
 **Relationship:** Documented historical support relevant to heritage and visitor-information development; no site or federal deployment authorization inferred.
 
+**Initiative and development connections:** <img src="../../../media-assets/leaf-mesh.svg" alt="Mesh Pilot (historical)" width="20" height="20"> [Mesh Pilot (historical)](../../predevelopment/README.md) · <img src="../../../media-assets/leaf-mount-hope-historic-walking-trail.svg" alt="Historic Walking Trail" width="20" height="20"> [Historic Walking Trail](../../initiatives/mount-hope-historic-walking-trail/README.md)
+
+*The leaves identify subject connections; see the relationship and source records below for their status.*
+
 ## Historical predevelopment evidence
 
 - [Original letter of support (PDF)](https://github.com/H4HWV2011/New-River-Gorge-Safety-Heritage-Mesh-Pilot/blob/7230a5e5c9b96b7a2d1f64a7bcc21a9f74b5884e/04_partnerships/letters_of_support/New_River_Gorge_National_Park_and_Preserve_LOS.pdf) — Support relevant to continued heritage and visitor-information development, including future Thurmond planning; not federal authorization.

@@ -4,6 +4,10 @@
 
 **Relationship:** Developing research and educational relationship, described in the earlier predevelopment partnership record. No separate letter of support or executed institutional agreement was located in the reviewed repositories.
 
+**Initiative and development connections:** <img src="../../../media-assets/leaf-community-conversations-on-main.svg" alt="Conversations on Main" width="20" height="20"> [Conversations on Main](../../initiatives/community-conversations-on-main/README.md) · <img src="../../../media-assets/leaf-research.svg" alt="Research" width="20" height="20"> [Research](../../research/README.md)
+
+*The leaves identify subject connections; see the relationship and source records below for their status.*
+
 ## Related initiatives
 
 - <img src="../../../media-assets/cue-culture.svg" alt="" width="20" height="20"> [Community Conversations on Main](../../initiatives/community-conversations-on-main/README.md)

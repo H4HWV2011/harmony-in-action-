@@ -4,6 +4,10 @@
 
 **Relationship:** Program and coordination resource; no commitment inferred.
 
+**Initiative and development connections:** <img src="../../../media-assets/leaf-main-street-on-trac.svg" alt="Main Street / ON TRAC" width="20" height="20"> [Main Street / ON TRAC](../../initiatives/main-street-on-trac/README.md)
+
+*The leaves identify subject connections; see the relationship and source records below for their status.*
+
 ## Related initiatives
 
 - [Main Street / ON TRAC](../../initiatives/main-street-on-trac/README.md)

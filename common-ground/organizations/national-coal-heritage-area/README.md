@@ -4,6 +4,10 @@
 
 **Relationship:** Existing historic-signage and heritage-interpretation relationship with Harmony for Hope; potential renewed collaboration on the downtown Mount Hope corridor. NCHA is housed under the West Virginia Department of Tourism, according to the December 2026 correspondence.
 
+**Initiative and development connections:** <img src="../../../media-assets/leaf-mount-hope-historic-walking-trail.svg" alt="Historic Walking Trail" width="20" height="20"> [Historic Walking Trail](../../initiatives/mount-hope-historic-walking-trail/README.md) · <img src="../../../media-assets/leaf-main-street-on-trac.svg" alt="Main Street / ON TRAC" width="20" height="20"> [Main Street / ON TRAC](../../initiatives/main-street-on-trac/README.md) · <img src="../../../media-assets/leaf-fccac.svg" alt="FCCAC" width="20" height="20"> [FCCAC](../../initiatives/fccac/README.md) · <img src="../../../media-assets/leaf-prospectus.svg" alt="Investment Prospectus" width="20" height="20"> [Investment Prospectus](../../prospectus/README.md)
+
+*The leaves identify subject connections; see the relationship and source records below for their status.*
+
 **Institutional contact:** Jess Toon, Executive Director.
 
 ## Two separate areas of work

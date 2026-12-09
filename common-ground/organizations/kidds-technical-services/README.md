@@ -4,6 +4,10 @@
 
 **Relationship:** Independent commercial technical-services business owned and directed by Carrie Kidd, as described in its current corporate documentation. Kidds Technical Services originated through collaboration with Harmony for Hope, Inc. to develop MountainShares. ALLIS subsequently emerged as a separate product owned and developed by KTS.
 
+**Initiative and development connections:** <img src="../../../media-assets/leaf-technical.svg" alt="Technical development" width="20" height="20"> [Technical development](../../predevelopment/technical-development/README.md) · <img src="../../../media-assets/leaf-research.svg" alt="Research" width="20" height="20"> [Research](../../research/README.md)
+
+*The leaves identify subject connections; see the relationship and source records below for their status.*
+
 [KTS corporate repository](https://github.com/kiddstechnical/Kidds-Technical-Services) · [KTS governance and related-party boundaries](governance/README.md)
 
 KTS is not a program, department, subsidiary or automatic vendor of Harmony for Hope. H4H is not an owner of KTS or ALLIS. Each organization maintains its own financial accounts, records, assets, contracts and decision-making authority. Any purchase, sponsorship, license or collaboration is governed by its applicable written agreement and independent approval process.
