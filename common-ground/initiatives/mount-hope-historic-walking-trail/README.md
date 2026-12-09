@@ -12,7 +12,7 @@ The Coal Heritage Discovery Center is a prominent feature of the trail. Harmony 
 
 - [Harmony for Hope, Inc.](../../organizations/harmony-for-hope/README.md)
 - [National Coal Heritage Area](../../organizations/national-coal-heritage-area/README.md)
-- [City of Mount Hope](../../organizations/city-of-mount-hope/README.md)
+- [City of Mount Hope](../../organizations/city-of-mount-hope/README.md) — municipal context; no current partnership established
 
 ## <img src="../../../media-assets/header-accent-mount-hope-historic-walking-trail.svg" alt="" width="6" height="22"> Related initiatives
 

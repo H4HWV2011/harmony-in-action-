@@ -23,8 +23,6 @@ This concept illustrates a possible public-art treatment associated with the art
 ## <img src="../../../media-assets/header-accent-fccac.svg" alt="" width="6" height="22"> Related organizations
 
 - <img src="../../../media-assets/cue-institution.svg" alt="" width="20" height="20"> [Harmony for Hope, Inc.](../../organizations/harmony-for-hope/README.md)
-- <img src="../../../media-assets/cue-institution.svg" alt="" width="20" height="20"> [City of Mount Hope](../../organizations/city-of-mount-hope/README.md)
-
 - <img src="../../../media-assets/cue-culture.svg" alt="" width="20" height="20"> [National Coal Heritage Area](../../organizations/national-coal-heritage-area/README.md) — prospective downtown heritage coordination
 
 ## <img src="../../../media-assets/header-accent-fccac.svg" alt="" width="6" height="22"> Related initiative
