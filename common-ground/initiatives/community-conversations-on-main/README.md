@@ -1,4 +1,4 @@
-# Community Conversations on Main
+# <img src="../../../media-assets/header-title-community-conversations-on-main.svg" alt="Community Conversations on Main" width="604">
 
 <img src="../../../media-assets/leaf-community-conversations-on-main.svg" alt="Conversations on Main" width="20" height="20"> **Culture and community**
 
@@ -10,17 +10,17 @@
 
 Community Conversations on Main is a planned public cultural and educational program of Harmony for Hope, Inc., beginning in 2027. It brings together people whose experiences offer insight into Appalachian life, leadership, creativity, entrepreneurship and opportunity through informal, moderated conversations.
 
-## What to expect
+## <img src="../../../media-assets/header-accent-community-conversations-on-main.svg" alt="" width="6" height="22"> What to expect
 
 Small, accessible gatherings with opportunities to listen, ask questions and exchange ideas. Subjects may include Appalachian heritage, entrepreneurship, education, historic preservation, cultural production, community development and innovation. The guest's own experiences help shape each conversation.
 
-## Participation and cultural production
+## <img src="../../../media-assets/header-accent-community-conversations-on-main.svg" alt="" width="6" height="22"> Participation and cultural production
 
 Community members may express interest, recommend guests or suggest conversation topics by contacting [Harmony for Hope](mailto:ckidd@harmonyforhopewv.org). Selected conversations may be shared through authorized recordings and digital storytelling. Participation does not automatically authorize recording, publication, identification or academic research.
 
 The public program has value independent of technology deployment, formal research or Community Champion training. Attendance does not require membership in MountainShares or use of MountainShares Commons.
 
-## Upcoming conversations
+## <img src="../../../media-assets/header-accent-community-conversations-on-main.svg" alt="" width="6" height="22"> Upcoming conversations
 
 **Planned schedule: the first Monday of each month in 2027.** The series will begin once the initial guest conversationalists and venue arrangements are confirmed. Individual dates, featured conversationalists, locations and production details will be announced as arrangements are finalized.
 
@@ -28,7 +28,7 @@ The public program has value independent of technology deployment, formal resear
 
 **December 8, 2026 — Venue outreach initiated.** Harmony for Hope contacted a prospective downtown venue contact to explore a possible space arrangement for the recurring series. Venue arrangements and scheduling remain unconfirmed. This is an outreach milestone, not a venue reservation, partnership, sponsorship or commitment.
 
-## Related organizations
+## <img src="../../../media-assets/header-accent-community-conversations-on-main.svg" alt="" width="6" height="22"> Related organizations
 
 - <img src="../../../media-assets/cue-institution.svg" alt="" width="20" height="20"> [Harmony for Hope, Inc.](../../organizations/harmony-for-hope/README.md)
 - <img src="../../../media-assets/cue-research.svg" alt="" width="20" height="20"> [Marshall University](../../organizations/marshall-university/README.md)
@@ -36,7 +36,7 @@ The public program has value independent of technology deployment, formal resear
 
 Links identify relevant institutional records, not confirmed commitments.
 
-## Documents
+## <img src="../../../media-assets/header-accent-community-conversations-on-main.svg" alt="" width="6" height="22"> Documents
 
 - [Program design and planning record](PROGRAM-DESIGN.md)
 

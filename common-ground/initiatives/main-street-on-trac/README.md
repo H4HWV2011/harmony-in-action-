@@ -1,10 +1,10 @@
-# Main Street / ON TRAC
+# <img src="../../../media-assets/header-title-main-street-on-trac.svg" alt="Main Street / ON TRAC" width="424">
 
 <img src="../../../media-assets/leaf-main-street-on-trac.svg" alt="Main Street / ON TRAC" width="20" height="20"> **Investment and enterprise**
 
 Main Street community development and related institutional coordination.
 
-## Related organizations
+## <img src="../../../media-assets/header-accent-main-street-on-trac.svg" alt="" width="6" height="22"> Related organizations
 
 - [Main Street West Virginia](../../organizations/main-street-west-virginia/README.md)
 - <img src="../../../media-assets/cue-institution.svg" alt="" width="20" height="20"> [City of Mount Hope](../../organizations/city-of-mount-hope/README.md)
@@ -12,13 +12,13 @@ Main Street community development and related institutional coordination.
 
 - <img src="../../../media-assets/cue-culture.svg" alt="" width="20" height="20"> [National Coal Heritage Area](../../organizations/national-coal-heritage-area/README.md) — prospective downtown heritage coordination
 
-## Related initiative
+## <img src="../../../media-assets/header-accent-main-street-on-trac.svg" alt="" width="6" height="22"> Related initiative
 
 - [Mount Hope Historic Walking Trail](../mount-hope-historic-walking-trail/README.md)
 
 Links identify relevant institutional records, not confirmed commitments.
 
-## Documents
+## <img src="../../../media-assets/header-accent-main-street-on-trac.svg" alt="" width="6" height="22"> Documents
 
 Public project documents will be indexed here as they are added.
 

@@ -1,10 +1,10 @@
-# Community Champion Fellowship
+# <img src="../../../media-assets/header-title-community-champion-fellowship.svg" alt="Community Champion Fellowship" width="568">
 
 <img src="../../../media-assets/leaf-community-champion-fellowship.svg" alt="Champion Fellowship" width="20" height="20"> **Culture and community**
 
 The Community Champion Fellowship provides a framework for individualized community leadership development through meaningful volunteer participation, mentorship and practical learning. Individual opportunities have their own responsibilities, expectations and participation arrangements.
 
-## Fellowship opportunities
+## <img src="../../../media-assets/header-accent-community-champion-fellowship.svg" alt="" width="6" height="22"> Fellowship opportunities
 
 - [FCCAC Champion Fellowship](fccac/README.md) — volunteer representation, public communications, preservation, nonprofit operations and leadership development at the Fayette County Community Arts Center. A potential future paid role is contingent on funding and is not guaranteed.
 
@@ -12,18 +12,18 @@ The Community Champion Fellowship provides a framework for individualized commun
 
 The FCCAC opportunity is distinct from public attendance at Community Conversations on Main and from any separately governed technical testing or MountainShares participation.
 
-## Related organizations
+## <img src="../../../media-assets/header-accent-community-champion-fellowship.svg" alt="" width="6" height="22"> Related organizations
 
 - [Harmony for Hope, Inc.](../../organizations/harmony-for-hope/README.md)
 
 Links identify relevant institutional records, not confirmed commitments.
 
-## Planning records
+## <img src="../../../media-assets/header-accent-community-champion-fellowship.svg" alt="" width="6" height="22"> Planning records
 
 - [Fellowship program design](PROGRAM-DESIGN.md)
 - [Community Champion Leadership Cohort](../community-champion-leadership-cohort/README.md) — distinct structured training and field stewardship.
 
-## Documents
+## <img src="../../../media-assets/header-accent-community-champion-fellowship.svg" alt="" width="6" height="22"> Documents
 
 - [FCCAC Champion Fellowship application reference](fccac/APPLICATION.md)
 
