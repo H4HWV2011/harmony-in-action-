@@ -37,6 +37,29 @@ Use these colors consistently for subjects, not status, ownership, authority, fu
 - Retain previous visual assets for reference. The larger `section-*.svg`, `record-*.svg` and `term-*.svg` variants need not appear on every page; avoid repeating words as both image and prose.
 - GitHub does not reliably support arbitrary text colors in Markdown. Use local SVG color cues and actual text, without unsupported CSS. A future styled website can color selectable typography directly.
 
+## Initiative-specific leaves and organization connections
+
+Domain colors establish the conceptual families. Initiative leaves use related shades within those families, while named labels remain the authoritative identifier. An organization can relate to more than one initiative: use one leaf per documented connection, not one leaf per organization type or one leaf per domain. Historical, research and technical context use separately labeled leaves; do not treat them as current project commitments.
+
+| Leaf | Initiative or context | Color |
+| --- | --- | --- |
+| <img src="leaf-community-land-trust.svg" alt="" width="20" height="20"> | [Land Trust](../common-ground/initiatives/community-land-trust/README.md) | `#28694F` |
+| <img src="leaf-fccac.svg" alt="" width="20" height="20"> | [FCCAC](../common-ground/initiatives/fccac/README.md) | `#9A415C` |
+| <img src="leaf-community-conversations-on-main.svg" alt="" width="20" height="20"> | [Conversations on Main](../common-ground/initiatives/community-conversations-on-main/README.md) | `#B34C76` |
+| <img src="leaf-community-champion-fellowship.svg" alt="" width="20" height="20"> | [Champion Fellowship](../common-ground/initiatives/community-champion-fellowship/README.md) | `#864665` |
+| <img src="leaf-community-champion-leadership-cohort.svg" alt="" width="20" height="20"> | [Leadership Cohort](../common-ground/initiatives/community-champion-leadership-cohort/README.md) | `#AD6354` |
+| <img src="leaf-mount-hope-historic-walking-trail.svg" alt="" width="20" height="20"> | [Historic Walking Trail](../common-ground/initiatives/mount-hope-historic-walking-trail/README.md) | `#B45D35` |
+| <img src="leaf-oakvale-area-outreach.svg" alt="" width="20" height="20"> | [Oakvale Outreach](../common-ground/initiatives/oakvale-area-outreach/README.md) | `#A94348` |
+| <img src="leaf-main-street-on-trac.svg" alt="" width="20" height="20"> | [Main Street / ON TRAC](../common-ground/initiatives/main-street-on-trac/README.md) | `#916415` |
+| <img src="leaf-federal-reserve-cohort.svg" alt="" width="20" height="20"> | [Investment Training Cohort](../common-ground/initiatives/federal-reserve-cohort/README.md) | `#B17C20` |
+| <img src="leaf-prospectus.svg" alt="" width="20" height="20"> | [Investment Prospectus](../common-ground/prospectus/README.md) | `#755619` |
+| <img src="leaf-mesh.svg" alt="" width="20" height="20"> | [Mesh Pilot (historical)](../common-ground/predevelopment/README.md) | `#526D7A` |
+| <img src="leaf-capacity.svg" alt="" width="20" height="20"> | [BBLI (historical)](../common-ground/predevelopment/capacity-building/README.md) | `#786B47` |
+| <img src="leaf-research.svg" alt="" width="20" height="20"> | [Research](../common-ground/research/README.md) | `#235E8A` |
+| <img src="leaf-technical.svg" alt="" width="20" height="20"> | [Technical development](../common-ground/predevelopment/technical-development/README.md) | `#65468C` |
+
+The organization directory uses a single alphabetical listing with the full set of linked leaves. Organization profiles repeat their association set. Each initiative uses its own leaf at the top of its overview. Use explicit names beside leaves for accessibility and to distinguish similar shades. Keep the original relationship wording and distinguish prospective, historical and current relationships. Add a leaf only when an appropriate documented relationship exists. Individual correspondence and agreement records retain their own contextual domain marker rather than implying that every document applies to every initiative.
+
 ## Place-based photography
 
 The [Main Street photograph](927824011_122199067502913767_7945099906943585260_n.jpg) is the primary geographic image for Common Ground's initial work in Mount Hope. It complements the Tree of Life logo, which remains the institutional identifier for Harmony for Hope and Harmony in Action. The original photograph is retained unchanged. Its brick storefronts, gold road markings and warm sky complement the established conceptual palette without changing it.
