@@ -22,7 +22,7 @@ The public program has value independent of technology deployment, formal resear
 
 ## Upcoming conversations
 
-**Planned for 2027.** The series is being developed as a recurring monthly gathering in downtown Mount Hope. Dates, guests, venues and production details will be announced once confirmed.
+**Planned schedule: the first Monday of each month in 2027.** The series will begin once the initial guest conversationalists and venue arrangements are confirmed. Individual dates, featured conversationalists, locations and production details will be announced as arrangements are finalized.
 
 ### Development progress
 
