@@ -1,4 +1,4 @@
-# Marshall University
+# <img src="../../../media-assets/header-title-org-marshall-university.svg" alt="Marshall University" width="388">
 
 <img src="../../../media-assets/cue-research.svg" alt="" width="20" height="20"> **Research and geography**
 
@@ -8,15 +8,15 @@
 
 *The leaves identify subject connections; see the relationship and source records below for their status.*
 
-## Related initiatives
+## <img src="../../../media-assets/header-accent-community-conversations-on-main.svg" alt="" width="6" height="22"> Related initiatives
 
 - <img src="../../../media-assets/cue-culture.svg" alt="" width="20" height="20"> [Community Conversations on Main](../../initiatives/community-conversations-on-main/README.md)
 
-## Historical context
+## <img src="../../../media-assets/header-accent-community-conversations-on-main.svg" alt="" width="6" height="22"> Historical context
 
 - [Predevelopment partnership record](https://github.com/H4HWV2011/New-River-Gorge-Safety-Heritage-Mesh-Pilot/blob/7230a5e5c9b96b7a2d1f64a7bcc21a9f74b5884e/04_partnerships/README.md) — developing higher-education relationship, not an executed commitment.
 
-## Institutional records
+## <img src="../../../media-assets/header-accent-community-conversations-on-main.svg" alt="" width="6" height="22"> Institutional records
 
 - [Outgoing correspondence](outgoing-correspondence/README.md)
 - [Incoming correspondence](incoming-correspondence/README.md)

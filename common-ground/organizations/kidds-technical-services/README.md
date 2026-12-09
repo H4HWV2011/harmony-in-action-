@@ -1,4 +1,4 @@
-# Kidd's Technical Services, LLC (KTS)
+# <img src="../../../media-assets/header-title-org-kidds-technical-services.svg" alt="Kidd's Technical Services, LLC (KTS)" width="694">
 
 <img src="../../../media-assets/cue-technology.svg" alt="" width="20" height="20"> **Technology and governance**
 
@@ -12,11 +12,11 @@
 
 KTS is not a program, department, subsidiary or automatic vendor of Harmony for Hope. H4H is not an owner of KTS or ALLIS. Each organization maintains its own financial accounts, records, assets, contracts and decision-making authority. Any purchase, sponsorship, license or collaboration is governed by its applicable written agreement and independent approval process.
 
-## ALLIS
+## <img src="../../../media-assets/header-accent-technical.svg" alt="" width="6" height="22"> ALLIS
 
 **Administrative Learning and Location Intelligence System (ALLIS)** is a distinct computational intelligence and governance development. Its research and engineering are separate from the proposed community land trust and the intended MountainShares DUNA.
 
-## Institutional distinctions
+## <img src="../../../media-assets/header-accent-technical.svg" alt="" width="6" height="22"> Institutional distinctions
 
 | Entity or development | Role |
 | --- | --- |
@@ -29,14 +29,14 @@ KTS is not a program, department, subsidiary or automatic vendor of Harmony for 
 
 Technical development proceeds in parallel with community work. No deployment, data access, integration with protected people-space, funding commitment or production qualification is implied by these relationships. KTS ownership of ALLIS does not confer governance authority over the land trust or the intended DUNA.
 
-## Related documentation
+## <img src="../../../media-assets/header-accent-technical.svg" alt="" width="6" height="22"> Related documentation
 
 - [H4H–KTS relationship and predevelopment evidence](../../predevelopment/technical-development/README.md)
 - [KTS Related-Party Boundaries](https://github.com/kiddstechnical/Kidds-Technical-Services/blob/10a14e35a8860684aba89ea03cd00ad37edac153/01_Company/Related-Party%20Boundaries.md)
 - [Common Ground — relationship to longer-term development](../../README.md#relationship-to-longer-term-development)
 - [Research and validation](../../research/README.md)
 
-## Institutional records
+## <img src="../../../media-assets/header-accent-technical.svg" alt="" width="6" height="22"> Institutional records
 
 - [Outgoing correspondence](outgoing-correspondence/README.md)
 - [Incoming correspondence](incoming-correspondence/README.md)

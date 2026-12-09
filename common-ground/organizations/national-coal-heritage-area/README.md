@@ -1,4 +1,4 @@
-# National Coal Heritage Area (NCHA)
+# <img src="../../../media-assets/header-title-org-national-coal-heritage-area.svg" alt="National Coal Heritage Area (NCHA)" width="658">
 
 <img src="../../../media-assets/cue-culture.svg" alt="" width="20" height="20"> **Culture and community**
 
@@ -10,7 +10,7 @@
 
 **Institutional contact:** Jess Toon, Executive Director.
 
-## Two separate areas of work
+## <img src="../../../media-assets/header-accent-mount-hope-historic-walking-trail.svg" alt="" width="6" height="22"> Two separate areas of work
 
 | Area | Current status |
 | --- | --- |
@@ -19,14 +19,14 @@
 
 The Coal Heritage Discovery Center is a prominent feature of the Mount Hope Historic Walking Trail. Harmony for Hope shared the public trail website and investment prospectus with NCHA and invited a conversation about shared interests in the downtown Main Street corridor.
 
-## Related initiatives
+## <img src="../../../media-assets/header-accent-mount-hope-historic-walking-trail.svg" alt="" width="6" height="22"> Related initiatives
 
 - [Mount Hope Historic Walking Trail](../../initiatives/mount-hope-historic-walking-trail/README.md)
 - [Main Street / ON TRAC](../../initiatives/main-street-on-trac/README.md)
 - [Fayette County Community Arts Center](../../initiatives/fccac/README.md)
 - [Mount Hope Community Investment Prospectus](../../prospectus/README.md)
 
-## Institutional records
+## <img src="../../../media-assets/header-accent-mount-hope-historic-walking-trail.svg" alt="" width="6" height="22"> Institutional records
 
 - [Incoming correspondence](incoming-correspondence/README.md)
 - [Outgoing correspondence](outgoing-correspondence/README.md)
