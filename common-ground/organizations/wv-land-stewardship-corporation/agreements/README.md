@@ -1,4 +1,4 @@
-# Agreements
+# <img src="../../../../media-assets/header-accent-community-land-trust.svg" alt="" width="9" height="34"> Agreements
 
 <img src="../../../../media-assets/cue-land.svg" alt="" width="20" height="20"> **Land and stewardship**
 

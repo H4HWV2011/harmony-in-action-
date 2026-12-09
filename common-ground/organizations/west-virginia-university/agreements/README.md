@@ -1,4 +1,4 @@
-# Agreements
+# <img src="../../../../media-assets/header-accent-mesh.svg" alt="" width="9" height="34"> Agreements
 
 <img src="../../../../media-assets/cue-research.svg" alt="" width="20" height="20"> **Research and geography**
 

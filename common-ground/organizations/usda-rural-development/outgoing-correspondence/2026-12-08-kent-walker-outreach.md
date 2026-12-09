@@ -1,4 +1,4 @@
-# December 8, 2026 — Kent Walker outreach
+# <img src="../../../../media-assets/header-accent-fccac.svg" alt="" width="9" height="34"> December 8, 2026 — Kent Walker outreach
 
 **Record status:** Text transcription of the prepared signed letter, not the original signed PDF. Delivery unconfirmed.
 
