@@ -18,6 +18,11 @@ The FCCAC opportunity is distinct from public attendance at Community Conversati
 
 Links identify relevant institutional records, not confirmed commitments.
 
+## Planning records
+
+- [Fellowship program design](PROGRAM-DESIGN.md)
+- [Community Champion Leadership Cohort](../community-champion-leadership-cohort/README.md) — distinct structured training and field stewardship.
+
 ## Documents
 
 - [FCCAC Champion Fellowship application reference](fccac/APPLICATION.md)

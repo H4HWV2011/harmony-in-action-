@@ -60,3 +60,5 @@ The living laboratory is a developing research and collaboration framework, not 
 - [Progress reports](common-ground/progress-reports/README.md)
 - [Copyright and public use](COPYRIGHT.md)
 - [Visual identity and information design](media-assets/VISUAL-IDENTITY.md)
+
+[Documentation and planning standard](DOCUMENTATION.md)

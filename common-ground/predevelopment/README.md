@@ -12,6 +12,10 @@ The earlier New River Gorge heritage and visitor-connectivity planning work prov
 
 [H4H–KTS relationship and technical predevelopment evidence](technical-development/README.md) documents the earlier MountainShares collaboration, the emergence of ALLIS as a separate KTS product, historical governance and agreement drafts, and the current KTS corporate boundaries and founder technical-investment evidence. These records distinguish charitable capacity from commercial intellectual property and founder-contributed labor.
 
+## Community Champion program development
+
+The [Leadership Cohort planning records](../initiatives/community-champion-leadership-cohort/README.md) and [technical participation and testing plans](technical-development/participation-planning.md) preserve the program and grant-development lineage without duplicating the original source archive.
+
 ## Original source repositories
 
 - [New River Gorge Safety & Heritage Mesh Pilot — partnerships and readiness](https://github.com/H4HWV2011/New-River-Gorge-Safety-Heritage-Mesh-Pilot/blob/7230a5e5c9b96b7a2d1f64a7bcc21a9f74b5884e/04_partnerships/README.md)

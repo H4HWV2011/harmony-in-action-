@@ -54,3 +54,7 @@ Predevelopment evidence records institutional history. It does not confer access
 Source links are pinned to the reviewed commits; original repositories and document ownership are preserved.
 
 [Predevelopment index](../README.md) · [Common Ground](../../README.md)
+
+## Related participation planning
+
+[Technical participation and testing](participation-planning.md) indexes the historical Community Champion and Safety Champion participation instruments and the separate proposed paid specialist testing cohort.

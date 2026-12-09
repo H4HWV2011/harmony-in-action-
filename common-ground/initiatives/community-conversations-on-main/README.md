@@ -38,6 +38,8 @@ Links identify relevant institutional records, not confirmed commitments.
 
 ## Documents
 
-Public project documents will be indexed here as they are added.
+- [Program design and planning record](PROGRAM-DESIGN.md)
+
+Additional public project documents will be indexed here as they are added.
 
 [All initiatives](../README.md) · [Project overview](../../README.md)

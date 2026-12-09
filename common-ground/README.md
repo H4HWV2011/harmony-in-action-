@@ -23,6 +23,7 @@ Beginning with work in Mount Hope and extending to community development opportu
 - <img src="../media-assets/cue-culture.svg" alt="" width="20" height="20"> [Community Conversations on Main](initiatives/community-conversations-on-main/README.md) — public dialogue and knowledge exchange.
 - <img src="../media-assets/cue-investment.svg" alt="" width="20" height="20"> [Main Street / ON TRAC](initiatives/main-street-on-trac/README.md) — downtown development and institutional coordination.
 - <img src="../media-assets/cue-culture.svg" alt="" width="20" height="20"> [Community Champion Fellowship](initiatives/community-champion-fellowship/README.md) — community leadership development.
+- <img src="../media-assets/cue-culture.svg" alt="" width="20" height="20"> [Community Champion Leadership Cohort](initiatives/community-champion-leadership-cohort/README.md) — planned structured training and field stewardship.
 - <img src="../media-assets/cue-culture.svg" alt="" width="20" height="20"> [Oakvale Area Outreach](initiatives/oakvale-area-outreach/README.md) — community outreach in Mercer County.
 - <img src="../media-assets/cue-investment.svg" alt="" width="20" height="20"> [Community Investment Training Cohort](initiatives/federal-reserve-cohort/README.md) — investment readiness and institutional capacity.
 
@@ -56,6 +57,8 @@ As of December 8, 2026, the reported current ALLIS engineering focus is completi
 | <img src="../media-assets/cue-technology.svg" alt="" width="20" height="20"> **MountainShares Commons** | public-facing application |
 | <img src="../media-assets/cue-technology.svg" alt="" width="20" height="20"> **ALLIS** | separate computational intelligence and governance development owned by Kidds Technical Services |
 | <img src="../media-assets/cue-technology.svg" alt="" width="20" height="20"> **[Kidds Technical Services](organizations/kidds-technical-services/README.md)** | distinct technical development organization; owner and developer of ALLIS |
+
+[Technical participation and testing plans](predevelopment/technical-development/participation-planning.md) distinguish the proposed specialist testing cohort and historical Phase 0 participation agreements from public community programs.
 
 ## Research and collaboration
 
