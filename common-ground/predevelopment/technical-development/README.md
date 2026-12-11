@@ -58,3 +58,7 @@ Source links are pinned to the reviewed commits; original repositories and docum
 ## Related participation planning
 
 [Technical participation and testing](participation-planning.md) indexes the historical Community Champion and Safety Champion participation instruments and the separate proposed paid specialist testing cohort.
+
+## MountainShares public information
+
+[MountainShares public information portfolio](mountainshares/README.md) presents the community guide, banking brief, funding brief, commercial development brief and market evidence for public and institutional readers. These materials distinguish the planned introduction of Ms. ALLIS from separate economic and financial activation, and preserve the classification and limitations of the two founder-contribution records.
