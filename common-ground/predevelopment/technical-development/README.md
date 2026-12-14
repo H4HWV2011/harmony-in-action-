@@ -61,4 +61,4 @@ Source links are pinned to the reviewed commits; original repositories and docum
 
 ## MountainShares public information
 
-[MountainShares public information portfolio](mountainshares/README.md) presents the community guide, banking brief, funding brief, commercial development brief and market evidence for public and institutional readers. These materials distinguish the planned introduction of Ms. ALLIS from separate economic and financial activation, and preserve the classification and limitations of the two founder-contribution records.
+[MountainShares public information index](mountainshares/README.md) includes the principal [Economic Outlook and Institutional Review](mountainshares/MountainShares_Commons_Economic_Outlook_and_Institutional_Review_Complete.pdf) and companion publications for community, banking, funding, commercial and research readers. These materials distinguish the planned introduction of Ms. ALLIS from separate economic and financial activation, and preserve the classification and limitations of the two founder-contribution records.

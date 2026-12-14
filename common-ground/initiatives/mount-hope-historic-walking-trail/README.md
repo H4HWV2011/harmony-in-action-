@@ -13,6 +13,7 @@ The Coal Heritage Discovery Center is a prominent feature of the trail. Harmony 
 - [Harmony for Hope, Inc.](../../organizations/harmony-for-hope/README.md)
 - [National Coal Heritage Area](../../organizations/national-coal-heritage-area/README.md)
 - [City of Mount Hope](../../organizations/city-of-mount-hope/README.md) — municipal context; no current partnership established
+- [Active Southern West Virginia](../../organizations/active-southern-west-virginia/README.md) — historical walking-tour collaborator; see the [municipal record and Phoenix mural evidence](../../organizations/active-southern-west-virginia/historical-collaboration/README.md).
 
 ## <img src="../../../media-assets/header-accent-mount-hope-historic-walking-trail.svg" alt="" width="6" height="22"> Related initiatives
 

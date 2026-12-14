@@ -11,6 +11,9 @@ Main Street community development and related institutional coordination.
 - [New River Gorge Regional Development Authority](../../organizations/nrgrda/README.md)
 
 - <img src="../../../media-assets/cue-culture.svg" alt="" width="20" height="20"> [National Coal Heritage Area](../../organizations/national-coal-heritage-area/README.md) — prospective downtown heritage coordination
+- <img src="../../../media-assets/cue-culture.svg" alt="" width="20" height="20"> [Active Southern West Virginia](../../organizations/active-southern-west-virginia/README.md) — historical revitalization and public-art context; not evidence of a formal ON TRAC agreement.
+
+The Phoenix mural and earlier walking-tour work provide a documented local example of linking cultural activity with downtown recreation. See [historical collaboration and sources](../../organizations/active-southern-west-virginia/historical-collaboration/README.md) and the [investment prospectus](../../prospectus/README.md).
 
 ## <img src="../../../media-assets/header-accent-main-street-on-trac.svg" alt="" width="6" height="22"> Related initiative
 

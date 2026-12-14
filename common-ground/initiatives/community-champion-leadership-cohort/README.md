@@ -8,6 +8,8 @@ Harmony for Hope developed the cohort series to translate the documented Communi
 
 The proposed founding cohort is a free, approximately four-hour in-person training session with supervised learning, field practice, feedback and readiness review. Continuing MountainShares participation is subject to its own onboarding rules and qualified workflows. No physical mesh installation is required for the community-training concept.
 
+The Community Champions name and early volunteer-engagement model trace to H4H's adaptation of the [Active Southern West Virginia Community Captain program](../../organizations/active-southern-west-virginia/README.md). The proposed cohort's field instruction, governance duties and readiness criteria are subsequent H4H development, as documented in the pinned source records below. The [institutional history](../../organizations/active-southern-west-virginia/historical-collaboration/README.md) preserves the earlier attribution without implying Active SWV approval of the curriculum or technical roles.
+
 ## <img src="../../../media-assets/header-accent-community-champion-leadership-cohort.svg" alt="" width="6" height="22"> Planning records
 
 - [Program design and curriculum](PROGRAM-DESIGN.md) — foundational learning, practical competencies and participation boundaries.

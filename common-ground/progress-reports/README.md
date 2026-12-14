@@ -4,6 +4,11 @@
 
 Dated public updates and documented milestones will be indexed here. Distinguish planned activities from completed work.
 
+## December 13, 2026
+
+- [Active Southern West Virginia institutional record](../organizations/active-southern-west-virginia/README.md) — historical downtown collaboration and Community Captain influence indexed with evidence classifications; renewed outreach reported by H4H, with original sent correspondence and any response not yet verified here.
+- [MountainShares economic publication](../predevelopment/technical-development/mountainshares/README.md) — comprehensive economic report indexed alongside existing companion briefs; regional participation evidence cross-referenced. Phase 0 development proceeds independently of any prospective collaborator; no financial-service authorization or new funding commitment is recorded.
+
 ## December 8, 2026
 
 - [Institutional capacity-building history](../predevelopment/capacity-building/README.md) — historical BBLI grant and research sources indexed as predevelopment evidence. No new solicitation or award recorded.

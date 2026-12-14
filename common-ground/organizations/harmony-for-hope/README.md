@@ -14,6 +14,10 @@
 - <img src="../../../media-assets/cue-land.svg" alt="" width="20" height="20"> [Fayette & Mercer Community Land Trust](../../initiatives/community-land-trust/README.md)
 - <img src="../../../media-assets/cue-culture.svg" alt="" width="20" height="20"> [Community Conversations on Main](../../initiatives/community-conversations-on-main/README.md)
 
+## <img src="../../../media-assets/header-accent-institution.svg" alt="" width="6" height="22"> Community engagement origins
+
+[Active Southern West Virginia](../active-southern-west-virginia/README.md) participated in Mount Hope's historic walking-tour and revitalization work. Its Community Captain program also informed the early Community Champions model, according to H4H's co-founder. The [historical collaboration record](../active-southern-west-virginia/historical-collaboration/README.md) distinguishes public evidence from the founder's account of permission, training and recognition. Later H4H fellowship, leadership training and MountainShares development retain their separate scope and authority.
+
 ## <img src="../../../media-assets/header-accent-institution.svg" alt="" width="6" height="22"> Historical capacity-building investment
 
 - [The Greater Kanawha Valley Foundation — BBLI](../greater-kanawha-valley-foundation/README.md): historical capacity-building grant relationship with Harmony for Hope, Inc.

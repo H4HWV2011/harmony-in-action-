@@ -3,6 +3,8 @@
 Harmony in Action | Harmony for Hope, Inc. | December 11, 2026
 **Development-stage public information**
 
+**December 13, 2026 source note:** This December 11 companion brief preserves its original illustrative market calculations and governing-document references. For the wider financial analysis, unresolved parameter differences and model limitations, consult the [comprehensive economic report](MountainShares_Commons_Economic_Outlook_and_Institutional_Review_Complete.pdf).
+
 ## Geographic evidence
 
 The market analysis uses the 2024 American Community Survey one-year State of Residence by Place of Birth table supplied for the project. Summing the West Virginia birthplace estimates for the other 49 states and the District of Columbia produces a population estimate of 926,258. Ohio, Virginia, Florida, North Carolina and Pennsylvania together account for 529,715 of those residents, approximately 57 percent of the identified population. These figures describe birthplace and residence rather than employment status, workforce participation, income, purchasing intent or current customer relationships.
@@ -38,6 +40,10 @@ Sources: [C1](https://www.census.gov/data/tables/time-series/demo/geographic-mob
 | 25% | 231,564 | $10.80 | $53.98 |
 
 Assumes the identified diaspora supplies all transaction volume. Not a forecast.
+
+## Regional participation evidence
+
+Active Southern West Virginia's Community Captain program provides a local precedent for volunteer leadership and organized recognition. Its 2025 midyear report records participation and service activity, rather than MountainShares customer demand or eligible reward obligations. The [regional research register](../../../research/active-swv-regional-precedent.md) distinguishes attendance, volunteer service, repeat engagement and prospective economic participation. Historical influence is documented in the [Active SWV institutional profile](../../../organizations/active-southern-west-virginia/README.md); no current agreement or funding is inferred.
 
 ## Source notes
 

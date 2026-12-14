@@ -20,10 +20,15 @@ Harmony for Hope is seeking a motivated volunteer to help represent and promote 
 
 This concept illustrates a possible public-art treatment associated with the arts center and its role in interpreting Mount Hope's heritage. Final design, permissions, feasibility and implementation remain subject to confirmation. The original artwork is preserved in the [media asset library](../../../media-assets/Mount%20Hope%E2%80%99s%20Cheerful%20Train%20Mural.png). Artist attribution, creation method and reuse terms have not yet been documented here; any third-party character or artwork permissions must be addressed as applicable before implementation or broader reuse.
 
+### Recreation and public-art precedent
+
+The Phoenix Wall is an existing example of Mount Hope's heritage-based public art. The [November 2026 prospectus](../../prospectus/README.md) describes a distinct proposed climbing facility and identifies opportunities to explore recreation programming, technical referrals and funding introductions. Engineering, permissions, operating plans and financing remain necessary before implementation.
+
 ## <img src="../../../media-assets/header-accent-fccac.svg" alt="" width="6" height="22"> Related organizations
 
 - <img src="../../../media-assets/cue-institution.svg" alt="" width="20" height="20"> [Harmony for Hope, Inc.](../../organizations/harmony-for-hope/README.md)
 - <img src="../../../media-assets/cue-culture.svg" alt="" width="20" height="20"> [National Coal Heritage Area](../../organizations/national-coal-heritage-area/README.md) — prospective downtown heritage coordination
+- <img src="../../../media-assets/cue-culture.svg" alt="" width="20" height="20"> [Active Southern West Virginia](../../organizations/active-southern-west-virginia/README.md) — historical Phoenix Wall context and prospective recreation coordination; no facility or programming commitment.
 
 ## <img src="../../../media-assets/header-accent-fccac.svg" alt="" width="6" height="22"> Related initiative
 
