@@ -17,6 +17,7 @@ Beginning with work in Mount Hope and extending to community development opportu
 ![Four overlapping domains: research and geography, land and stewardship, culture and community, and investment and enterprise; technology proceeds in parallel.](../media-assets/common-ground-domains.svg)
 
 - <img src="../media-assets/leaf-prospectus.svg" alt="" width="20" height="20"> [Mount Hope Community Investment Prospectus](prospectus/README.md) — the foundational investment document.
+- [Mount Hope Regional Band](initiatives/mount-hope-regional-band/README.md) — a regional music program that helped establish Harmony for Hope.
 - <img src="../media-assets/leaf-fccac.svg" alt="" width="20" height="20"> [Fayette County Community Arts Center](initiatives/fccac/README.md) — cultural activity, historic preservation and proposed adaptive reuse.
 - <img src="../media-assets/leaf-community-land-trust.svg" alt="" width="20" height="20"> [Fayette & Mercer Community Land Trust](initiatives/community-land-trust/README.md) — development of a distinct, locally governed stewardship institution.
 - <img src="../media-assets/leaf-mount-hope-historic-walking-trail.svg" alt="" width="20" height="20"> [Mount Hope Historic Walking Trail](initiatives/mount-hope-historic-walking-trail/README.md) — historic interpretation, heritage tourism and downtown connections.

@@ -13,6 +13,8 @@
 
 Harmony for Hope reported completion of the signage project and indicated that supporting documents still needed to be retrieved. The original application and guidance concerning any change documentation were requested December 8.
 
+**Public record reviewed December 22, 2026.** The December 17 deadline has passed. December 8 remains the most recent status documented here. Written confirmation from NCHA would establish the final disposition.
+
 ## Documentation and decision points
 
 - Recover original application, award terms and approved scope.

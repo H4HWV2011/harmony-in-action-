@@ -4,6 +4,10 @@
 
 Dated public updates and documented milestones will be indexed here. Distinguish planned activities from completed work.
 
+## December 22, 2026
+
+Harmony for Hope co-founder Carrie Kidd shared a video of the Mount Hope Regional Band’s recent Christmas concert in Smithers, West Virginia. December 22 is the date of this report. [Watch the concert clip on Facebook](https://www.facebook.com/reel/2049839279020289/) · [Band history and other performances](../initiatives/mount-hope-regional-band/README.md)
+
 ## December 21, 2026
 
 - The Richmond Fed published the 2027 roster naming Carrie Kidd of Harmony for Hope, Inc. among the West Virginia participants selected by the Rural Investment Collaborative steering group. [Community Investment Cohort record](../initiatives/federal-reserve-cohort/README.md)

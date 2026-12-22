@@ -8,6 +8,7 @@ Explore the current Common Ground initiatives by their primary area of work. Eac
 
 ## <img src="../../media-assets/cue-culture.svg" alt="" width="20" height="20"> Culture and community
 
+- [Mount Hope Regional Band](mount-hope-regional-band/README.md) — Community performances and how to play with or invite the band.
 - <img src="../../media-assets/leaf-community-conversations-on-main.svg" alt="Conversations on Main" width="20" height="20"> [Community Conversations on Main](community-conversations-on-main/README.md) — Public programming, guest invitations, educational conversations and related cultural production.
 - <img src="../../media-assets/leaf-fccac.svg" alt="FCCAC" width="20" height="20"> [Fayette County Community Arts Center](fccac/README.md) — Preservation, stabilization and redevelopment documentation.
 - <img src="../../media-assets/leaf-community-champion-fellowship.svg" alt="Champion Fellowship" width="20" height="20"> [Community Champion Fellowship](community-champion-fellowship/README.md) — Individualized volunteer leadership development, including the [FCCAC Champion Fellowship](community-champion-fellowship/fccac/README.md).

@@ -4,11 +4,18 @@
 
 *An initiative of Harmony for Hope, Inc.*
 
-Harmony in Action is Harmony for Hope's institutional approach to putting interdisciplinary research and community development into practice. This repository is intended to provide a publicly accessible record of our community development efforts, bringing together research, project documentation, institutional correspondence and opportunities for collaboration.
+In Mount Hope, West Virginia, musicians kept the band tradition alive when their high school closed in 2011. Today the Mount Hope Regional Band performs across the region, and jewelry artist Karen Leathers works in the Artist Alcove on Main Street. Harmony for Hope is building on that work as it pursues rehabilitation of the Fayette County Community Arts Center. Harmony in Action is where we share the research, project records and decisions behind this effort. [Meet the band](common-ground/initiatives/mount-hope-regional-band/README.md) · [Explore the arts center](common-ground/initiatives/fccac/README.md)
 
-Through this repository, participating organizations, prospective collaborators and members of the public can explore our initiatives, understand the relationships between them and follow their development over time.
+## Mount Hope update · December 22, 2026
 
-We recognize that sustainable community development requires the participation of individuals and institutions with different experiences, resources and responsibilities. This repository provides a common point of reference through which those contributions can be documented and understood.
+Carrie Kidd was selected for the 2027 Community Investment Cohort. Training begins in January. A proposed local next step is to ask Mount Hope City Council to request planning assistance from Region 4. [Cohort announcement](common-ground/initiatives/federal-reserve-cohort/README.md) · [City coordination](common-ground/organizations/city-of-mount-hope/README.md)
+
+## Follow the work or get involved
+
+- **Read the latest news.** [Community news](https://harmonyforhopewv.org/news-community-impact/) · [Dated project updates](common-ground/progress-reports/README.md)
+- **Play music or host a concert.** [Contact the Mount Hope Regional Band](https://harmonyforhopewv.org/mhrb/)
+- **Volunteer with the arts center.** [Apply for the unpaid Champion Fellowship](common-ground/initiatives/community-champion-fellowship/fccac/APPLICATION.md)
+- **Bring an idea.** [Suggest a guest or topic for Community Conversations](common-ground/initiatives/community-conversations-on-main/README.md) · [Contact Harmony for Hope](https://harmonyforhopewv.org/get-involved-contact/)
 
 The inclusion of an organization within this repository does not necessarily indicate a formal partnership, endorsement or financial commitment. Institutional relationships are documented according to their respective stages of development.
 

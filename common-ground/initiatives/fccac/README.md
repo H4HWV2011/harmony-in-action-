@@ -2,7 +2,9 @@
 
 <img src="../../../media-assets/leaf-fccac.svg" alt="FCCAC" width="20" height="20"> **Culture and community**
 
-Preservation, stabilization and redevelopment documentation.
+Jewelry artist Karen Leathers works in the Artist Alcove on Main Street. The Mount Hope Regional Band brings live music to neighboring communities, including a recent Christmas concert in Smithers. The arts center, the band and the historic walking trail are the starting point for Harmony for Hope’s rehabilitation proposal. [Visit the Artist Alcove](https://harmonyforhopewv.org/fccac/) · [Meet the band and watch the Smithers performance](../mount-hope-regional-band/README.md)
+
+The November 2026 prospectus estimates $10,000–$12,000 for a boundary survey and replatting, plus about $40,000 for a structural assessment of 708 Main Street. This work would help Harmony for Hope pursue ownership of 704 and 708 Main Street and determine what can be rehabilitated. Legal and transfer costs are additional. [Investment prospectus, pp. 2–5](../../prospectus/README.md)
 
 ## <img src="../../../media-assets/header-accent-fccac.svg" alt="" width="6" height="22"> FCCAC Champion Fellowship
 

@@ -10,6 +10,8 @@
 
 ## <img src="../../../media-assets/header-accent-main-street-on-trac.svg" alt="" width="6" height="22"> Municipal context and historical records
 
+**Proposed next step, December 2026.** Harmony for Hope plans to ask Mount Hope City Council to request assistance from the Region 4 Planning and Development Council for the Main Street project. The request would come from the City if Council chooses to support it. [Mount Hope Community Investment Prospectus](../../prospectus/README.md)
+
 - [Historical predevelopment and partnership evidence](../../predevelopment/README.md)
 
 - <img src="../../../media-assets/cue-investment.svg" alt="" width="20" height="20"> [Main Street / ON TRAC](../../initiatives/main-street-on-trac/README.md)
