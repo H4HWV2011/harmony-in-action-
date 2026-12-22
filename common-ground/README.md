@@ -1,5 +1,7 @@
 # <img src="../media-assets/header-accent-institution.svg" alt="" width="9" height="34"> Common Ground
 
+[Start here](../README.md#start-here) · [Browse initiatives](initiatives/README.md) · [Find an organization](organizations/README.md) · [Latest updates](progress-reports/README.md)
+
 *Planting trees for generations whose shade we may never enjoy.*
 
 **An Appalachian living laboratory for interdisciplinary research, community development and institutional innovation.**

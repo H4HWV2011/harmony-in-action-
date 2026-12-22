@@ -1,5 +1,7 @@
 # <img src="../../../media-assets/header-title-org-wv-hive.svg" alt="WV Hive" width="230">
 
+[Start here](../../../README.md#start-here) · [Organization directory](../README.md)
+
 <img src="../../../media-assets/cue-investment.svg" alt="" width="20" height="20"> **Investment and enterprise**
 
 **Relationship:** Signed client relationship with Harmony for Hope, Inc., as a program of the New River Gorge Regional Development Authority (NRGRDA).

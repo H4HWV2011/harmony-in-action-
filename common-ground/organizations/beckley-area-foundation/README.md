@@ -1,5 +1,7 @@
 # <img src="../../../media-assets/header-title-org-beckley-area-foundation.svg" alt="Beckley Area Foundation" width="460">
 
+[Start here](../../../README.md#start-here) · [Organization directory](../README.md)
+
 <img src="../../../media-assets/cue-investment.svg" alt="" width="20" height="20"> **Investment and enterprise**
 
 **Relationship:** Prospective participant; no commitment recorded here.

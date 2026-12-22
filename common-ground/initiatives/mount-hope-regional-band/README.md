@@ -1,5 +1,7 @@
 # Mount Hope Regional Band
 
+[Start here](../../../README.md#start-here) · [All initiatives](../README.md)
+
 When Mount Hope High School closed in 2011, local musicians kept the community's band tradition alive. The Mount Hope Regional Band grew out of that effort and helped lay the foundation for Harmony for Hope. Today, musicians of different generations play at parades, concerts and community gatherings. The band welcomes players without auditions or membership dues. [Band history and participation details](https://harmonyforhopewv.org/mhrb/)
 
 ## Performances in Smithers, West Virginia

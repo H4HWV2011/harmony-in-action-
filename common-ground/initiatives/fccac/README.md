@@ -1,5 +1,7 @@
 # <img src="../../../media-assets/header-title-fccac.svg" alt="Fayette County Community Arts Center" width="694">
 
+[Start here](../../../README.md#start-here) · [All initiatives](../README.md)
+
 <img src="../../../media-assets/leaf-fccac.svg" alt="FCCAC" width="20" height="20"> **Culture and community**
 
 Jewelry artist Karen Leathers works in the Artist Alcove on Main Street. The Mount Hope Regional Band brings live music to neighboring communities, including a recent Christmas concert in Smithers. The arts center, the band and the historic walking trail are the starting point for Harmony for Hope’s rehabilitation proposal. [Visit the Artist Alcove](https://harmonyforhopewv.org/fccac/) · [Meet the band and watch the Smithers performance](../mount-hope-regional-band/README.md)

@@ -1,5 +1,7 @@
 # <img src="../../../media-assets/header-title-org-usda-rural-development.svg" alt="USDA Rural Development — Rural Partners Network" width="748">
 
+[Start here](../../../README.md#start-here) · [Organization directory](../README.md)
+
 <img src="../../../media-assets/cue-investment.svg" alt="" width="20" height="20"> **Investment and enterprise**
 
 **Relationship:** Prospective funding and technical assistance resource; outreach prepared following Jenn's recommendation. No funding award, formal partnership or commitment recorded.

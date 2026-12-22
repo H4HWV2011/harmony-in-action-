@@ -1,5 +1,7 @@
 # <img src="../../../media-assets/header-title-org-kidds-technical-services.svg" alt="Kidd's Technical Services, LLC (KTS)" width="694">
 
+[Start here](../../../README.md#start-here) · [Organization directory](../README.md)
+
 <img src="../../../media-assets/cue-technology.svg" alt="" width="20" height="20"> **Technology and governance**
 
 **Relationship:** Independent commercial technical-services business owned and directed by Carrie Kidd, as described in its current corporate documentation. Kidds Technical Services originated through collaboration with Harmony for Hope, Inc. to develop MountainShares. ALLIS subsequently emerged as a separate product owned and developed by KTS.

@@ -1,5 +1,7 @@
 # <img src="../../../media-assets/header-title-org-starry-eyes-media.svg" alt="Starry Eyes Media" width="352">
 
+[Start here](../../../README.md#start-here) · [Organization directory](../README.md)
+
 <img src="../../../media-assets/leaf-mesh.svg" alt="" width="20" height="20"> **Historical free public Wi-Fi project**
 
 **Relationship:** Letter of support for the earlier proposed free public Wi-Fi project only.

@@ -1,5 +1,7 @@
 # <img src="../../media-assets/header-accent-prospectus.svg" alt="" width="9" height="34"> Mount Hope Community Investment Prospectus
 
+[Start here](../../README.md#start-here) · [Common Ground](../README.md)
+
 <img src="../../media-assets/cue-investment.svg" alt="" width="20" height="20"> **Investment and enterprise**
 
 ## November 16, 2026 edition

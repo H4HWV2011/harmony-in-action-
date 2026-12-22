@@ -1,5 +1,30 @@
 # <img src="../../media-assets/header-accent-institution.svg" alt="" width="9" height="34"> Find your organization
 
+[Start here](../../README.md#start-here) · [Browse initiatives](../initiatives/README.md)
+
+Select a name to see the organization's role, correspondence and any agreements. Each profile explains the status of the relationship.
+
+- [Active Southern West Virginia](active-southern-west-virginia/README.md)
+- [Beckley Area Foundation](beckley-area-foundation/README.md)
+- [City of Mount Hope](city-of-mount-hope/README.md)
+- [Federal Reserve Bank of Richmond](federal-reserve-bank-of-richmond/README.md)
+- [Harmony for Hope, Inc.](harmony-for-hope/README.md)
+- [Kidds Technical Services (KTS)](kidds-technical-services/README.md)
+- [Main Street West Virginia](main-street-west-virginia/README.md)
+- [Marshall University](marshall-university/README.md)
+- [National Coal Heritage Area (NCHA)](national-coal-heritage-area/README.md)
+- [New River Gorge National Park and Preserve](new-river-gorge-national-park-and-preserve/README.md)
+- [New River Gorge Regional Development Authority](nrgrda/README.md)
+- [The Greater Kanawha Valley Foundation (TGKVF)](greater-kanawha-valley-foundation/README.md)
+- [Town of Thurmond](town-of-thurmond/README.md)
+- [USDA Rural Development — Rural Partners Network](usda-rural-development/README.md)
+- [West Virginia Land Stewardship Corporation](wv-land-stewardship-corporation/README.md)
+- [West Virginia University](west-virginia-university/README.md)
+- [WV Hive](wv-hive/README.md)
+
+<details>
+<summary>Compare organizations, initiative connections and relationship status</summary>
+
 This directory includes the maintaining organization, institutional contacts, resources and prospective collaborators. Each organization appears once. The leaves identify specific initiative connections and separately identified historical or technical context, not the organization's own industry, legal status or brand.
 
 **One leaf = one documented initiative or related development area.** Organizations with multiple connections have multiple leaves. Similar colors identify related subject areas; the adjacent text identifies the individual initiative. A leaf never represents a confirmed partnership, endorsement, financial commitment, authorization or participation. Read each profile for its actual relationship and evidence.
@@ -27,5 +52,7 @@ This directory includes the maintaining organization, institutional contacts, re
 ## Reading the leaves
 
 The initiative index uses the same leaf colors. Historical predevelopment and technical/research context are explicitly named rather than presented as new initiative commitments. Associations are based on the existing organization profiles and reciprocal initiative links. Harmony for Hope is listed across its maintained program portfolio; that does not imply every program is operational.
+
+</details>
 
 [Initiative directory](../initiatives/README.md) · [Historical predevelopment and partnership evidence](../predevelopment/README.md) · [Project overview](../README.md)

@@ -1,5 +1,7 @@
 # <img src="../../../media-assets/header-title-org-town-of-thurmond.svg" alt="Town of Thurmond" width="334">
 
+[Start here](../../../README.md#start-here) · [Organization directory](../README.md)
+
 <img src="../../../media-assets/cue-institution.svg" alt="" width="20" height="20"> **Institutional identity**
 
 **Relationship:** Documented historical local support for the earlier heritage and connectivity pilot's future Thurmond planning.

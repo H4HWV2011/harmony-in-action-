@@ -1,5 +1,7 @@
 # <img src="../../../../media-assets/header-accent-fccac.svg" alt="" width="9" height="34"> FCCAC Champion Fellowship — application reference
 
+[Start here](../../../../README.md#start-here) · [All initiatives](../../README.md)
+
 This record transcribes the application supplied for repository documentation. The introduction and applicant questions are retained; interface controls are omitted. No applicant responses or personal records belong in this public repository. Submit applications through the [official FCCAC Champion Fellowship application form](https://docs.google.com/forms/d/e/1FAIpQLSeZeLqfGbeN2wkJL-AFo2tLQ7HPjZj30jIovsWUpOkx4vwJ_A/viewform?usp=sharing&ouid=108883464378682385427).
 
 ## <img src="../../../../media-assets/header-accent-fccac.svg" alt="" width="6" height="22"> Section 1 of 6 — Fayette County Community Arts Center (FCCAC) – Champion Fellowship Application

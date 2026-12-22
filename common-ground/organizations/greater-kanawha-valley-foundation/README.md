@@ -1,5 +1,7 @@
 # <img src="../../../media-assets/header-title-org-greater-kanawha-valley-foundation.svg" alt="The Greater Kanawha Valley Foundation (TGKVF)" width="712">
 
+[Start here](../../../README.md#start-here) · [Organization directory](../README.md)
+
 <img src="../../../media-assets/cue-investment.svg" alt="" width="20" height="20"> **Investment and enterprise**
 
 **Relationship:** Historical capacity-building funder of Harmony for Hope, Inc. through the Building Bridges Leadership Institute (BBLI). No new funding request, agreement, endorsement or commitment is recorded.

@@ -1,5 +1,7 @@
 # <img src="../../../media-assets/header-title-community-champion-leadership-cohort.svg" alt="West Virginia Community Champion Leadership Cohort Series" width="622">
 
+[Start here](../../../README.md#start-here) · [All initiatives](../README.md)
+
 <img src="../../../media-assets/leaf-community-champion-leadership-cohort.svg" alt="Leadership Cohort" width="20" height="20"> **Culture and community** · <img src="../../../media-assets/cue-research.svg" alt="" width="20" height="20"> **Place-based learning**
 
 **Status:** Working program-development framework; founding cohort not confirmed for delivery. Statewide adaptation is a long-term objective, not a current statewide operation.

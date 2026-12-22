@@ -4,7 +4,15 @@
 
 *An initiative of Harmony for Hope, Inc.*
 
-In Mount Hope, West Virginia, musicians kept the band tradition alive when their high school closed in 2011. Today the Mount Hope Regional Band performs across the region, and jewelry artist Karen Leathers works in the Artist Alcove on Main Street. Harmony for Hope is building on that work as it pursues rehabilitation of the Fayette County Community Arts Center. Harmony in Action is where we share the research, project records and decisions behind this effort. [Meet the band](common-ground/initiatives/mount-hope-regional-band/README.md) · [Explore the arts center](common-ground/initiatives/fccac/README.md)
+## Start here
+
+- [Read the latest Mount Hope updates](common-ground/progress-reports/README.md)
+- [Explore the arts center](common-ground/initiatives/fccac/README.md) or [read the investment prospectus (PDF, 16 pages)](common-ground/prospectus/Mount_Hope_Investment_Prospectus_FINAL_Expanded-1.pdf)
+- [Meet the Mount Hope Regional Band](common-ground/initiatives/mount-hope-regional-band/README.md) or [watch the Smithers Christmas concert clip](https://www.facebook.com/reel/2049839279020289/)
+- [Volunteer or bring an idea](#follow-the-work-or-get-involved)
+- [Browse all initiatives](common-ground/initiatives/README.md) or [find an organization by name](common-ground/organizations/README.md)
+
+In Mount Hope, West Virginia, musicians kept the band tradition alive when their high school closed in 2011. Today the Mount Hope Regional Band performs across the region, and jewelry artist Karen Leathers works in the Artist Alcove on Main Street. Harmony for Hope is building on that work as it pursues rehabilitation of the Fayette County Community Arts Center. Harmony in Action is where we share the research, project records and decisions behind this effort.
 
 ## Mount Hope update · December 22, 2026
 
@@ -20,6 +28,13 @@ Carrie Kidd was selected for the 2027 Community Investment Cohort. Training begi
 The inclusion of an organization within this repository does not necessarily indicate a formal partnership, endorsement or financial commitment. Institutional relationships are documented according to their respective stages of development.
 
 **Uniting communities with music, art and Appalachian heritage through technology.**
+
+## About the project
+
+[Common Ground project overview](common-ground/README.md) · [Research](common-ground/research/README.md) · [Prospectus and supporting records](common-ground/prospectus/README.md)
+
+<details>
+<summary>How Harmony in Action, Common Ground and the other initiatives fit together</summary>
 
 ## Intellectual foundation and first project
 
@@ -49,6 +64,11 @@ The living laboratory is a developing research and collaboration framework, not 
 | <img src="media-assets/cue-technology.svg" alt="" width="20" height="20"> **[Kidds Technical Services](common-ground/organizations/kidds-technical-services/README.md)** | distinct technical development organization; owner and developer of ALLIS |
 | <img src="media-assets/cue-technology.svg" alt="" width="20" height="20"> **ALLIS** | separate computational intelligence and governance development; not the community land trust or MountainShares DUNA |
 
+</details>
+
+<details>
+<summary>Browse by subject using the illustrated guide</summary>
+
 ## Explore Harmony in Action
 
 | Explore the work | Explore the work |
@@ -59,13 +79,6 @@ The living laboratory is a developing research and collaboration framework, not 
 
 *Select a domain to explore its records. Violet identifies parallel technology development, not a prerequisite for public community programs. Colors describe subjects, not status, ownership or partnership.*
 
-- [Common Ground — first place-based project](common-ground/README.md)
-- <img src="media-assets/cue-investment.svg" alt="" width="20" height="20"> [Community investment prospectus](common-ground/prospectus/README.md)
-- [Project initiatives](common-ground/initiatives/README.md)
-- [Find your organization](common-ground/organizations/README.md)
-- <img src="media-assets/cue-research.svg" alt="" width="20" height="20"> [Research](common-ground/research/README.md)
-- [Progress reports](common-ground/progress-reports/README.md)
-- [Copyright and public use](COPYRIGHT.md)
-- [Visual identity and information design](media-assets/VISUAL-IDENTITY.md)
+</details>
 
-[Documentation and planning standard](DOCUMENTATION.md)
+[Copyright and public use](COPYRIGHT.md) · [Visual identity](media-assets/VISUAL-IDENTITY.md) · [Documentation standard](DOCUMENTATION.md)

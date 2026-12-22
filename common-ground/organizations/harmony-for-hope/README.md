@@ -1,5 +1,7 @@
 # <img src="../../../media-assets/header-title-org-harmony-for-hope.svg" alt="Harmony for Hope, Inc." width="442">
 
+[Start here](../../../README.md#start-here) · [Organization directory](../README.md)
+
 <img src="../../../media-assets/cue-institution.svg" alt="" width="20" height="20"> **Institutional identity**
 
 **Relationship:** Maintaining organization.

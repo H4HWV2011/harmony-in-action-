@@ -1,5 +1,7 @@
 # <img src="../../../media-assets/header-title-org-city-of-mount-hope.svg" alt="City of Mount Hope" width="370">
 
+[Start here](../../../README.md#start-here) · [Organization directory](../README.md)
+
 <img src="../../../media-assets/cue-institution.svg" alt="" width="20" height="20"> **Institutional identity**
 
 **Relationship:** Municipal stakeholder; historical letter of support for the earlier connectivity and heritage pilot. No current partnership with Harmony for Hope or the FCCAC project has been established.
