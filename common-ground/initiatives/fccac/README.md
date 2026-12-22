@@ -38,6 +38,21 @@ Links identify relevant institutional records, not confirmed commitments.
 
 ## <img src="../../../media-assets/header-accent-fccac.svg" alt="" width="6" height="22"> Documents
 
-Public project documents will be indexed here as they are added.
+### Lease and site history
+
+- [Lease agreement (DOCX)](../../../media-assets/12a%20Lease_Agreement_6_1_22.docx) — Section 1.1 identifies 704 and 708 Main Street as the premises for the Fayette County Community Arts Center and Incubator, Education, and Training Center. The lease lists the term for 704 as beginning January 1, 2018, and the term for 708 as beginning August 1, 2022.
+- [Architectural site visit and address correction (PDF)](../../../media-assets/12a%20706-Main-St-site-visit-report%20corrected%2008122024.pdf) — The January 12, 2022 visit documented conditions and proposed stabilization and rehabilitation work. Michael Gioulis’s August 12, 2024 correction identifies **704** as the first-floor north storefront, **706** as the second-floor residence, and **708** as the first-floor south storefront.
+
+### Building condition
+
+- [Property Condition Assessment (PDF)](../../../media-assets/12a%20Harmony%20for%20Hope-Property%20Condition%20Assessment.pdf) — ECS Mid-Atlantic assessed the property identified in its July 10, 2023 report as **708 Main Street**. The report documents building conditions, recommended repairs, and estimated replacement reserves.
+
+### Environmental assessments
+
+Greenbrier Environmental Group prepared the following reports for the West Virginia Department of Environmental Protection on behalf of Harmony for Hope. All three are dated June 30, 2023, and identify the subject property as **708 Main Street**.
+
+- [Phase I Environmental Site Assessment (PDF)](../../../media-assets/12a%20Phase%20I%20ESA%20-%20Harmony%20for%20Hope%20-%20Mt.%20Hope%2C%20WV%20-%206-30-2023%20%281%29.pdf) — The assessment flagged suspected mold and the possible historical use of lead-based paint and asbestos-containing materials.
+- [Lead-based paint inspection (PDF)](../../../media-assets/12a%20LBP%20Inspection%20Report%20-%20Harmony%20for%20Hope%20-%206-30-2023.pdf) — Screening focused on first-floor interior and exterior surfaces. The inspector documented lead-based paint on tested components, including window trim.
+- [Asbestos-containing materials inspection (PDF)](../../../media-assets/12a%20ACM%20Inspection%20Report%20-%20Harmony%20for%20Hope%20-%206-30-2023.pdf) — The laboratory reported no asbestos detected in the 17 samples collected. The results apply to the sampled materials.
 
 [Historical predevelopment and partnership evidence](../../predevelopment/README.md) · [All initiatives](../README.md) · [Project overview](../../README.md)
