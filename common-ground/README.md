@@ -14,6 +14,14 @@ Common Ground is the first place-based project of Harmony in Action, an initiati
 
 Beginning with work in Mount Hope and extending to community development opportunities in Fayette and Mercer counties, the project brings together cultural preservation, community investment, local entrepreneurship, knowledge exchange and accountable property stewardship. The aim is to establish enduring community capacity rather than create a community around a predetermined technology.
 
+## How the work in Mount Hope grew
+
+When Mount Hope High School closed in 2011, musicians found a way to keep playing together. The Mount Hope Regional Band grew out of that effort and became part of the foundation for Harmony for Hope. In 2017 H4H joined a downtown team to help people walking Main Street learn what happened inside the buildings they passed. The team brought together local artists, historic sites and first-hand accounts in a walking tour. [Band history](initiatives/mount-hope-regional-band/README.md) · [Walking tour history and sources](initiatives/mount-hope-historic-walking-trail/README.md)
+
+The work also raised a practical question for an all-volunteer organization. Who can carry it forward? A $10,000 Greater Kanawha Valley Foundation capacity-building award for 2024–25 supported H4H’s work on volunteer orientation and Coalfields Chronicles. H4H’s later case study and the foundation’s program-wide assessment offer two perspectives on that experience. Today the arts center fellowship gives a volunteer a specific role in outreach, documentation and public representation. [Grant and reporting history](predevelopment/capacity-building/README.md) · [FCCAC Champion Fellowship](initiatives/community-champion-fellowship/fccac/README.md)
+
+The November 2026 investment proposal builds on people already making music, selling artwork and interpreting local history. Before committing to rehabilitation, H4H needs to know which property it can take responsibility for and which uses the structure can support. The answers determine what H4H can responsibly ask a funder to help build. [Investment request and evidence](prospectus/README.md)
+
 ## Project components
 
 ![Four overlapping domains: research and geography, land and stewardship, culture and community, and investment and enterprise; technology proceeds in parallel.](../media-assets/common-ground-domains.svg)

@@ -4,7 +4,9 @@
 
 <img src="../../../media-assets/leaf-main-street-on-trac.svg" alt="Main Street / ON TRAC" width="20" height="20"> **Investment and enterprise**
 
-Main Street community development and related institutional coordination.
+An existing mural, an artist selling work, and a place to eat each give people a different reason to spend time downtown. The question for Mount Hope is whether someone drawn to one will visit the others. The November prospectus proposes tracking visits, occupied spaces and local spending to test that idea. It identifies ON TRAC as a possible source of downtown planning assistance. Enrollment and designation remain open questions. [Prospectus, sections 1.2–1.4 and 6](../../prospectus/README.md)
+
+One example of why this coordination matters is 116 Main Street. The December 8 transition log records details from a broker listing for the building associated with the DuBois on Main Museum, which interprets DuBois High School and local Black history. The listing text supplied to H4H gave an asking price of $129,900. For a community following the future of the collection, an asking price answers only what was advertised. The record leaves ownership changes, the museum’s future and continued public access open. [December 8 record and broker-listing update](property-and-institutional-transition-log/2026-12-08.md#ms-20261208-02)
 
 ## <img src="../../../media-assets/header-accent-main-street-on-trac.svg" alt="" width="6" height="22"> Related organizations
 
