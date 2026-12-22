@@ -4,6 +4,10 @@
 
 Dated public updates and documented milestones will be indexed here. Distinguish planned activities from completed work.
 
+## December 21, 2026
+
+- The Richmond Fed published the 2027 roster naming Carrie Kidd of Harmony for Hope, Inc. among the West Virginia participants selected by the Rural Investment Collaborative steering group. [Community Investment Cohort record](../initiatives/federal-reserve-cohort/README.md)
+
 ## December 13, 2026
 
 - [Active Southern West Virginia institutional record](../organizations/active-southern-west-virginia/README.md) — historical downtown collaboration and Community Captain influence indexed with evidence classifications; renewed outreach reported by H4H, with original sent correspondence and any response not yet verified here.
