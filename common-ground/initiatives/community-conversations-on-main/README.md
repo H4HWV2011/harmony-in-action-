@@ -39,7 +39,6 @@ The public program has value independent of technology deployment, formal resear
 ## <img src="../../../media-assets/header-accent-community-conversations-on-main.svg" alt="" width="6" height="22"> Related organizations
 
 - <img src="../../../media-assets/cue-institution.svg" alt="" width="20" height="20"> [Harmony for Hope, Inc.](../../organizations/harmony-for-hope/README.md)
-- <img src="../../../media-assets/cue-research.svg" alt="" width="20" height="20"> [Marshall University](../../organizations/marshall-university/README.md)
 
 Links identify relevant institutional records, not confirmed commitments.
 
