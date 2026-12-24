@@ -4,23 +4,27 @@
 
 <img src="../../../media-assets/leaf-community-conversations-on-main.svg" alt="Conversations on Main" width="20" height="20"> **Culture and community**
 
-*Interesting people. Meaningful conversations. Appalachian possibilities.*
+*Real conversations with people who built something in West Virginia, recorded live on Main Street.*
+
+**[You built something in West Virginia. Be our guest.](BE-OUR-GUEST.md)**
 
 <p align="center"><img src="../../../media-assets/927824011_122199067502913767_7945099906943585260_n.jpg" alt="Historic brick storefronts and the painted Aide's Department Store sign along Main Street in Mount Hope, West Virginia, beneath a warm evening sky." width="520"></p>
 
 <p align="center"><em>Historic Main Street in Mount Hope — the setting for the planned conversation series, not a photograph of an event.</em></p>
 
-Community Conversations on Main is a planned public cultural and educational program of Harmony for Hope, Inc., beginning in 2027. It brings together people whose experiences offer insight into Appalachian life, leadership, creativity, entrepreneurship and opportunity through informal, moderated conversations.
+Community Conversations on Main is a planned public cultural and educational program of Harmony for Hope, Inc., beginning in 2027. Host Carrie Ann "Mamma" Kidd will sit down with West Virginia entrepreneurs and leaders for a long, honest conversation about how they did it. The audience then asks its own questions. Each evening is planned to become a full-length video and a set of short clips.
+
+The purpose is to make the experience of building something here visible and useful to the next person who wants to try.
 
 ## <img src="../../../media-assets/header-accent-community-conversations-on-main.svg" alt="" width="6" height="22"> What to expect
 
-Small, accessible gatherings with opportunities to listen, ask questions and exchange ideas. Subjects may include Appalachian heritage, entrepreneurship, education, historic preservation, cultural production, community development and innovation. The guest's own experiences help shape each conversation.
+A small live audience, one guest and a real exchange. Entrepreneurs and community leaders are the main focus. Artists, musicians, historians and others who have built something in West Virginia are also welcome. The guest's own experiences shape each conversation.
 
 ## <img src="../../../media-assets/header-accent-community-conversations-on-main.svg" alt="" width="6" height="22"> Participation and cultural production
 
 Community members may express interest, recommend guests or suggest conversation topics by contacting [Harmony for Hope](mailto:ckidd@harmonyforhopewv.org). Selected conversations may be shared through authorized recordings and digital storytelling. Participation does not automatically authorize recording, publication, identification or academic research.
 
-**For prospective guest conversationalists:** [Community Conversations — Guest Information (PDF)](../../../media-assets/Community-Conversations-Guest-Information.pdf).
+**For prospective guests:** [Read the invitation](BE-OUR-GUEST.md). It explains what we ask, what we provide and what a yes can do for Mount Hope and West Virginia.
 
 The public program has value independent of technology deployment, formal research or Community Champion training. Attendance does not require membership in MountainShares or use of MountainShares Commons.
 
@@ -41,7 +45,9 @@ Links identify relevant institutional records, not confirmed commitments.
 
 ## <img src="../../../media-assets/header-accent-community-conversations-on-main.svg" alt="" width="6" height="22"> Documents
 
-- [Community Conversations — Guest Information (PDF)](../../../media-assets/Community-Conversations-Guest-Information.pdf)
+- [Guest invitation](BE-OUR-GUEST.md)
+- [Guest invitation letter](GUEST-LETTER.md)
+- [Earlier guest information sheet (PDF)](../../../media-assets/Community-Conversations-Guest-Information.pdf)
 - [Program design and planning record](PROGRAM-DESIGN.md)
 
 Additional public project documents will be indexed here as they are added.

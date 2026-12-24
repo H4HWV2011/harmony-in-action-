@@ -23,6 +23,7 @@ Carrie Kidd was selected for the 2027 Community Investment Cohort. Training begi
 - **Read the latest news.** [Community news](https://harmonyforhopewv.org/news-community-impact/) · [Dated project updates](common-ground/progress-reports/README.md)
 - **Play music or host a concert.** [Contact the Mount Hope Regional Band](https://harmonyforhopewv.org/mhrb/)
 - **Volunteer with the arts center.** [Apply for the unpaid Champion Fellowship](common-ground/initiatives/community-champion-fellowship/fccac/APPLICATION.md)
+- **Tell your story.** Built something in West Virginia? [Be a guest on Community Conversations on Main](common-ground/initiatives/community-conversations-on-main/BE-OUR-GUEST.md)
 - **Bring an idea.** [Suggest a guest or topic for Community Conversations](common-ground/initiatives/community-conversations-on-main/README.md) · [Contact Harmony for Hope](https://harmonyforhopewv.org/get-involved-contact/)
 
 The inclusion of an organization within this repository does not necessarily indicate a formal partnership, endorsement or financial commitment. Institutional relationships are documented according to their respective stages of development.
