@@ -20,7 +20,7 @@ Carrie Kidd was selected for the 2027 Community Investment Cohort. Training begi
 
 ## What Kidd’s Technical Services contributes
 
-The Mount Hope work draws on mapping, data preparation and technical planning for MountainShares. Kidd’s Technical Services also develops ALLIS, which has a documented local release. A question about the arts center fellowship shows why its privacy safeguards matter. [KTS contributions, safeguards and project records](common-ground/organizations/kidds-technical-services/README.md#what-kts-contributes)
+Kidd’s Technical Services contributes mapping, data preparation and technical planning for MountainShares. [KTS’s role in Mount Hope](common-ground/organizations/kidds-technical-services/README.md#what-kts-contributes)
 
 ## Follow the work or get involved
 
