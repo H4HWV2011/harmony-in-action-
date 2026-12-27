@@ -6,9 +6,13 @@
 
 ## Building Bridges Leadership Institute (BBLI)
 
-[The Greater Kanawha Valley Foundation (TGKVF)](../../organizations/greater-kanawha-valley-foundation/README.md) provided capacity-building support to Harmony for Hope, Inc. under the project titled **Bridging the Gap: Volunteer Orientation and Coalfields Chronicles Initiative**. The $10,000 capacity-building grant was awarded for 2024–2025. Harmony for Hope received the award letter in December 2023 and received funding around spring 2024, as recalled by the organization's president. This investment is part of Harmony for Hope's institutional predevelopment history.
+[The Greater Kanawha Valley Foundation (TGKVF)](../../organizations/greater-kanawha-valley-foundation/README.md) provided capacity-building support to Harmony for Hope, Inc. under the project titled **Bridging the Gap: Volunteer Orientation and Coalfields Chronicles Initiative**. In her [revised case study](https://mammakidd.substack.com/p/building-capacity-in-the-new-river-4cf), Carrie Kidd gives March 1 through December 31, 2024 as the grant period for H4H’s $10,000 Phase II award. Harmony for Hope received the award letter in December 2023 and received funding around spring 2024, as recalled by the organization's president. This investment is part of Harmony for Hope's institutional predevelopment history.
 
 The experience forms part of the history of institutional capacity preceding Common Ground. Harmony for Hope's practitioner account describes organizational learning and subsequent work in governance, documentation, infrastructure and resource coordination. This history should not be read as a claim that TGKVF funded every subsequent development or approved the current prospectus.
+
+## What changed for Harmony for Hope
+
+Carrie Kidd describes an early plan to introduce volunteers to local history through virtual reality. As the work shifted toward governance, the board faced a practical question: when the founder stepped aside from a decision involving her technical business, who had the time and information to review the work? Kidd reports that H4H produced a roughly 280-page volunteer and operations handbook, strengthened its financial recordkeeping and documented responsibilities across H4H, MountainShares and Kidd’s Technical Services. These are H4H’s reported outcomes. Red Spruce Collective evaluated BBLI across participating organizations. [Read the revised case study](https://mammakidd.substack.com/p/building-capacity-in-the-new-river-4cf)
 
 ## Documentary chronology
 
@@ -16,7 +20,7 @@ The experience forms part of the history of institutional capacity preceding Com
 | --- | --- | --- |
 | December 2023 | Award letter received | Historical award notification |
 | Spring 2024 (approximate) | Grant funding received | $10,000 capacity-building investment |
-| 2024–2025 | Awarded grant period | Historical capacity-building work |
+| March 1–December 31, 2024 | H4H grant period | Dates reported in the revised case study |
 | 2025 | Original final report due | Report was not submitted by the original deadline |
 | Summer 2025 | Independent BBLI program assessment conducted by Red Spruce Collective | Program-level evaluation commissioned by TGKVF |
 | July 28, 2026 | Harmony for Hope submitted its final grant report | Delayed submission after the original reporting deadline; the report described the grant-period work and reasons for the delay |
@@ -30,7 +34,7 @@ The experience forms part of the history of institutional capacity preceding Com
 | Source | Classification |
 | --- | --- |
 | [Building Bridges Leadership Institute Assessment Book 2025](https://tgkvf.org/building-bridges-leadership-institute-assessment-book-2025/) | Independent program assessment by Red Spruce Collective, commissioned by TGKVF |
-| [Building Capacity in the New River Gorge Commons: Harmony for Hope, TGKVF, and the Making of a Rural Economic Geography Lab — revised case study](https://mammakidd.substack.com/p/building-capacity-in-the-new-river-4cf) | Practitioner-authored reflection; full revised text not independently retrieved during the prior review |
+| [Building Capacity in the New River Gorge Commons — revised case study](https://mammakidd.substack.com/p/building-capacity-in-the-new-river-4cf) | Carrie Kidd’s August 2026 account of H4H’s grant period, change in scope and organizational outcomes |
 | [Earlier case study edition](https://mammakidd.substack.com/p/building-capacity-in-the-new-river) | Earlier practitioner account; retain for comparison rather than silently replacing the historical record |
 | [WOAY NewsWatch — Non-profit based in Mt. Hope receives grant, now adjusting their expectations](https://woay.com/non-profit-based-in-mt-hope-receives-grant-now-adjusting-their-expectations/) | Public media coverage of the grant experience; linked as supplied, not an independent verification of all organizational outcomes |
 
