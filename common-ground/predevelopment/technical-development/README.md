@@ -16,6 +16,12 @@ Kidd's Technical Services originated through collaboration with Harmony for Hope
 
 The Mesh Pilot portfolio identifies its master agreement and two statements of work as public reference copies of executed instruments with Carrie Ann Kidd d/b/a KTS. The parties retain the controlling signed originals. A statement of work defines authorized scope. Delivery, acceptance, payment and any later assignment to the LLC require their own records. [Agreement history](../../organizations/harmony-for-hope/agreements/README.md)
 
+## How Ms. ALLIS fits into MountainShares Commons
+
+**ALLIS** is the system Kidd’s Technical Services owns and develops. **Ms. ALLIS** is the community assistant that MountainShares plans to introduce through **MountainShares Commons**, its public-facing application. Harmony for Hope provides the charitable setting for that introduction. The local ALLIS release gives the project a technical starting point. Public access to the assistant and any later financial functions have separate release requirements. [MountainShares public guide](mountainshares/01-public-guide.md)
+
+For example, a visitor might ask Ms. ALLIS which historic site is nearby and when it is open. The planned geography and time components would help her identify the right place and check when the published hours apply. Public sources could answer that question. Using a resident’s private memory would require separate permission. The architecture records below show which parts of that design KTS has tested.
+
 ## ALLIS architecture and development status
 
 Kidd’s Technical Services develops ALLIS locally. The December 2026 release (R0222) lets a signed-in person ask a question and receive an answer. Its release record, earlier engineering records and development plan cover different stages of the work. Public use in Mount Hope remains proposed. [R0222 release scope](https://github.com/kiddstechnical/ALLIS-Administrative-Learning-and-Location-Intelligence-System/blob/62485ce918f66a07f4c7d6176618016f45f90ce6/CURRENT.md)
