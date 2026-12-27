@@ -35,6 +35,8 @@ The inclusion of an organization within this repository does not necessarily ind
 
 ## About the project
 
+[The Greater Kanawha Valley Foundation (TGKVF)](common-ground/organizations/greater-kanawha-valley-foundation/README.md) awarded Harmony for Hope $10,000 for volunteer orientation and Coalfields Chronicles in 2024–2025 through its Building Bridges Leadership Institute. [Grant history](common-ground/predevelopment/capacity-building/README.md)
+
 [Common Ground project overview](common-ground/README.md) · [Research](common-ground/research/README.md) · [Prospectus and supporting records](common-ground/prospectus/README.md)
 
 <details>
