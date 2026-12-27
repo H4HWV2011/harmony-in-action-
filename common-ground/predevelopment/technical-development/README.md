@@ -18,30 +18,12 @@ The Mesh Pilot portfolio identifies its master agreement and two statements of w
 
 ## How Ms. ALLIS fits into MountainShares Commons
 
-**ALLIS** is the system Kidd’s Technical Services owns and develops. **Ms. ALLIS** is the community assistant that MountainShares plans to introduce through **MountainShares Commons**, its public-facing application. Harmony for Hope provides the charitable setting for that introduction. The local ALLIS release gives the project a technical starting point. Public access to the assistant and any later financial functions have separate release requirements. [MountainShares public guide](mountainshares/01-public-guide.md)
+Ms. ALLIS is the community assistant planned for MountainShares Commons. [Read about Ms. ALLIS in Mount Hope](MS-ALLIS.md), including a walking-trail example and what public access would involve.
 
-For example, a visitor might ask Ms. ALLIS which historic site is nearby and when it is open. The planned geography and time components would help her identify the right place and check when the published hours apply. Public sources could answer that question. Using a resident’s private memory would require separate permission. The architecture records below show which parts of that design KTS has tested.
+<a id="allis-architecture-and-development-status"></a>
+<a id="hilbert-domains-planned-for-integration"></a>
 
-## ALLIS architecture and development status
-
-Kidd’s Technical Services develops ALLIS locally. The December 2026 release (R0222) lets a signed-in person ask a question and receive an answer. Its release record, earlier engineering records and development plan cover different stages of the work. Public use in Mount Hope remains proposed. [R0222 release scope](https://github.com/kiddstechnical/ALLIS-Administrative-Learning-and-Location-Intelligence-System/blob/62485ce918f66a07f4c7d6176618016f45f90ce6/CURRENT.md)
-
-| Component | What the records show |
-| --- | --- |
-| Blood-Brain Barrier | The August 2026 build tested a safeguard between tentative machine reasoning and actions with lasting effects. Routine filtering and permission to act on personal data have separate checks. [As-built safeguard record](https://github.com/H4HWV2011/msjarvis-public-docs/blob/64587cb5ae6944dd2d11e2eaaedead3831095336/thesis/16-blood-brain-barrier-and-safeguards.md) |
-| Private memory (`H_people`) | R0222 tested reading one private record with permission that expired after use. Separately, KTS proved properties of a mathematical model that gives each person an isolated memory space. The running release stores records with permissions. Integration of the modeled geometry remains open. [Runtime boundary](https://github.com/kiddstechnical/ALLIS-Administrative-Learning-and-Location-Intelligence-System/blob/62485ce918f66a07f4c7d6176618016f45f90ce6/architecture/private-state/h-people-boundary.md) · [Model and proof](https://github.com/kiddstechnical/Administrative-Learning-Location-Intelligence-System-Lean/blob/e9c9383bf073d9f302ff474a2917cd1b4b7374e79015b98db4b5402bcf8f1c72/source/r0222-h-people/README.md) |
-| Consciousness coordinator and protocol | The earlier build connected the gateway, reasoning sandbox and bridge. Its published procedure checks whether those services can see one another and route work. “Consciousness coordinator” is the project's name for this software architecture. KTS also published a research protocol for testing how ALLIS identifies a place across changes in wording, geography and time. [Built components and checks](https://github.com/H4HWV2011/msjarvis-public-docs/blob/64587cb5ae6944dd2d11e2eaaedead3831095336/thesis/25-consciousness-coordinator-and-services.md) · [Research protocol](https://github.com/H4HWV2011/msjarvis-public-docs/blob/64587cb5ae6944dd2d11e2eaaedead3831095336/docs/vision/The%20Governed%20Sovereign%20Intelligence.md) |
-
-### Hilbert domains planned for integration
-
-ALLIS uses *Hilbert domain* to describe a mathematical representation of a particular kind of information. Each domain needs its own evidence before it can supply information to a live answer. Full smart-contract Hilbert state remains a development goal. [State model](https://github.com/H4HWV2011/msjarvis-public-docs/blob/64587cb5ae6944dd2d11e2eaaedead3831095336/thesis/04-hilbert-space-state.md) · [Qualification plan](https://github.com/kiddstechnical/ALLIS-Administrative-Learning-and-Location-Intelligence-System/blob/62485ce918f66a07f4c7d6176618016f45f90ce6/architecture/state-models/hilbert-qualification-plan.md)
-
-| Domain | Starting point for the planned work |
-| --- | --- |
-| Geography and application state (`H_geo`, `H_App`) | KTS qualified a static geographic representation and modeled its relationship to application state. Connecting those representations to live conversation requires a later release. [Domain interfaces](https://github.com/kiddstechnical/ALLIS-Administrative-Learning-and-Location-Intelligence-System/blob/62485ce918f66a07f4c7d6176618016f45f90ce6/architecture/state-models/hilbert-projection-interfaces.md) |
-| Public persons | The roadmap includes public information about people in civic roles. The existing `H_p` civic projection runs separately from chat. Private personal records have their own rules under `H_people`. [Current domain status](https://github.com/kiddstechnical/ALLIS-Administrative-Learning-and-Location-Intelligence-System/blob/62485ce918f66a07f4c7d6176618016f45f90ce6/CURRENT.md) |
-| Time and community | The time work distinguishes when something happened or applied from when it was recorded. The release plan keeps `H_t` and `H_time` distinct pending review. The community model (`H_commons`) describes how to combine anonymized contributions. Live conversational use of these domains remains planned. [Time qualification](https://github.com/kiddstechnical/ALLIS-Administrative-Learning-and-Location-Intelligence-System/blob/62485ce918f66a07f4c7d6176618016f45f90ce6/architecture/state-models/hilbert-qualification-plan.md) · [Community model](https://github.com/H4HWV2011/msjarvis-public-docs/blob/64587cb5ae6944dd2d11e2eaaedead3831095336/thesis/51-The%20Community%20Hilbert%20Commons%20%E2%80%94%20Anonymized%20Aggregation%20Over%20Sovereign%20Subspaces.md) |
-| Spiritual domain | The earlier architecture documents values-guided routing, including when to refer a matter to a person. A distinct spiritual Hilbert domain remains proposed. [Spiritual Root and Mother Carrie protocols](https://github.com/H4HWV2011/msjarvis-public-docs/blob/64587cb5ae6944dd2d11e2eaaedead3831095336/thesis/34-spiritual-root-and-mother-carrie.md) |
+[Local release and safeguards](MS-ALLIS.md#allis-architecture-and-development-status) · [Hilbert domains planned for integration](MS-ALLIS.md#hilbert-domains-planned-for-integration)
 
 ## Institutional relationships
 
