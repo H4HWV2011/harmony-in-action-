@@ -6,7 +6,7 @@ The earlier New River Gorge heritage and visitor-connectivity planning work prov
 
 ## Institutional capacity-building foundation
 
-[The Greater Kanawha Valley Foundation (TGKVF)](../organizations/greater-kanawha-valley-foundation/README.md) supported Harmony for Hope’s volunteer orientation and Coalfields Chronicles work through its Building Bridges Leadership Institute. The [grant history and research sources](capacity-building/README.md) document the $10,000 award for 2024–2025 and Harmony for Hope’s reporting.
+[The Greater Kanawha Valley Foundation (TGKVF)](../organizations/greater-kanawha-valley-foundation/README.md) supported Harmony for Hope’s volunteer orientation and Coalfields Chronicles work through its Building Bridges Leadership Institute. The [grant history and research sources](capacity-building/README.md) document the $10,000 award and Harmony for Hope’s reporting.
 
 ## Technical development and related-party history
 
