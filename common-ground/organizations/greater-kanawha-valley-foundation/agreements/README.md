@@ -9,7 +9,7 @@ The Greater Kanawha Valley Foundation
 - Amount: $10,000.
 - Award letter received: December 2023.
 - Funding received: approximately spring 2024.
-- Grant period: 2024–2025.
+- H4H’s grant period ran from March 1 through December 31, 2024, according to [Carrie Kidd’s revised case study](https://mammakidd.substack.com/p/building-capacity-in-the-new-river-4cf).
 - Final report due in 2025; not submitted until July 28, 2026. According to the president's December 8, 2026 clarification, TGKVF required no further report; historical reporting is complete on that basis. No outstanding reporting action is recorded.
 - This entry is a historical grant index; the original grant records are not reproduced here.
 
