@@ -18,6 +18,10 @@ In Mount Hope, West Virginia, musicians kept the band tradition alive when their
 
 Carrie Kidd was selected for the 2027 Community Investment Cohort. Training begins in January. A proposed local next step is to ask Mount Hope City Council to request planning assistance from Region 4. [Cohort announcement](common-ground/initiatives/federal-reserve-cohort/README.md) · [City coordination](common-ground/organizations/city-of-mount-hope/README.md)
 
+## What Kidd’s Technical Services contributes
+
+The Mount Hope work draws on mapping, data preparation and technical planning for MountainShares. Kidd’s Technical Services also develops ALLIS, which has a documented local release. A question about the arts center fellowship shows why its privacy safeguards matter. [KTS contributions, safeguards and project records](common-ground/organizations/kidds-technical-services/README.md#what-kts-contributes)
+
 ## Follow the work or get involved
 
 - **Read the latest news.** [Community news](https://harmonyforhopewv.org/news-community-impact/) · [Dated project updates](common-ground/progress-reports/README.md)
