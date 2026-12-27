@@ -4,6 +4,14 @@
 
 Harmony for Hope, Inc.
 
+## Public records of executed instruments
+
+The Mesh Pilot portfolio identifies the following documents as public reference copies. The signed originals retained by the parties control. The contractor named in all three is Carrie Ann Kidd doing business as Kidd’s Technical Services. Assignment to a successor LLC requires separate written documentation.
+
+- [Master Services Agreement, July 6, 2025](https://github.com/H4HWV2011/New-River-Gorge-Safety-Heritage-Mesh-Pilot/blob/676d1af83c65f05494155a4149df0775bacc0927/02_organization/governance/related_party_services/Master_Services_Agreement.md) — framework for technical services, project rights and written work authorizations.
+- [SOW-000](https://github.com/H4HWV2011/New-River-Gorge-Safety-Heritage-Mesh-Pilot/blob/676d1af83c65f05494155a4149df0775bacc0927/02_organization/governance/related_party_services/Statement_of_Work_SOW-000.md) — initial infrastructure, MountainShares development, geospatial services and documentation.
+- [SOW-001, amended June 19, 2026](https://github.com/H4HWV2011/New-River-Gorge-Safety-Heritage-Mesh-Pilot/blob/676d1af83c65f05494155a4149df0775bacc0927/02_organization/governance/related_party_services/Statement_of_Work_SOW-001.md) — early operations, maintenance and support for approved community programs.
+
 ## Historical H4H–contractor instruments
 
 | Source | Documented status |
