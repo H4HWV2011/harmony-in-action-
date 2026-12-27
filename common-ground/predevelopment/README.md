@@ -6,7 +6,7 @@ The earlier New River Gorge heritage and visitor-connectivity planning work prov
 
 ## Institutional capacity-building foundation
 
-[Building Bridges Leadership Institute — institutional capacity-building history](capacity-building/README.md) documents the earlier philanthropic investment in Harmony for Hope, the subsequent organizational learning, and relevant research sources. It precedes and contextualizes the partnership-readiness evidence below. Historical capacity-building support is a separate evidence category from letters of support and new project commitments.
+[The Greater Kanawha Valley Foundation (TGKVF)](../organizations/greater-kanawha-valley-foundation/README.md) supported Harmony for Hope’s volunteer orientation and Coalfields Chronicles work through its Building Bridges Leadership Institute. The [grant history and research sources](capacity-building/README.md) document the $10,000 award for 2024–2025 and Harmony for Hope’s reporting.
 
 ## Technical development and related-party history
 
