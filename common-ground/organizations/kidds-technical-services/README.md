@@ -14,9 +14,20 @@
 
 KTS is not a program, department, subsidiary or automatic vendor of Harmony for Hope. H4H is not an owner of KTS or ALLIS. Each organization maintains its own financial accounts, records, assets, contracts and decision-making authority. Any purchase, sponsorship, license or collaboration is governed by its applicable written agreement and independent approval process.
 
-## <img src="../../../media-assets/header-accent-technical.svg" alt="" width="6" height="22"> ALLIS
+## What KTS contributes
 
-**Administrative Learning and Location Intelligence System (ALLIS)** is a distinct computational intelligence and governance development. Its research and engineering are separate from the proposed community land trust and the intended MountainShares DUNA.
+Harmony for Hope leads the community programs. The technical work began with Carrie Ann Kidd, doing business as Kidd’s Technical Services, helping design MountainShares. The project’s service records cover mapping, databases, software, hosting and instructions for the people who operate the systems. The independent LLC also offers heritage preservation, web-connected maps and training under written scopes. [Project service records](../../predevelopment/technical-development/README.md#project-services) · [KTS service portfolio](https://github.com/kiddstechnical/Kidds-Technical-Services/blob/10a14e35a8860684aba89ea03cd00ad37edac153/README.md)
+
+KTS owns and develops the **Administrative Learning and Location Intelligence System (ALLIS)**. Its December 26, 2026 release record documents nine components running locally and three passing acceptance questions. One test read a private memory with one-time permission. KTS makes the release evidence and formal proofs available for review. Public access through Harmony in Action or MountainShares Commons remains a proposed use. [Local release and test results](https://github.com/kiddstechnical/ALLIS-Administrative-Learning-and-Location-Intelligence-System/blob/62485ce918f66a07f4c7d6176618016f45f90ce6/acceptance/closeout/r0222-production-activation.md)
+
+### Why the safeguards matter in Mount Hope
+
+Imagine a viewer hears about the arts center fellowship during *Community Conversations on Main* and asks, “What would I do as a fellow?” The published application supplies the answer. Asking the question gives H4H no permission to enroll the viewer, record an interest on their behalf or share their private information. This is a proposed use case for review. [Fellowship application](../../initiatives/community-champion-fellowship/fccac/APPLICATION.md) · [Community Conversations](../../initiatives/community-conversations-on-main/README.md)
+
+| Safeguard | What it contributes |
+| --- | --- |
+| **Blood-Brain Barrier** | In the ALLIS architecture, a tentative conclusion must pass checks before it can become a lasting record or trigger an action. That distinction matters if a system infers that a viewer wants to apply. [Safeguard design](https://github.com/H4HWV2011/msjarvis-public-docs/blob/64587cb5ae6944dd2d11e2eaaedead3831095336/thesis/16-blood-brain-barrier-and-safeguards.md) |
+| **H_people** | Sign-in, permission to use a private record and permission to share it are separate decisions. The local system uses records with permissions. A separate Lean model proves 27 statements about individual memory spaces and controlled access, including that changing one person’s modeled memory leaves another’s alone. [Privacy rules](https://github.com/kiddstechnical/ALLIS-Administrative-Learning-and-Location-Intelligence-System/blob/62485ce918f66a07f4c7d6176618016f45f90ce6/architecture/private-state/h-people-boundary.md) · [Proof and its scope](https://github.com/kiddstechnical/Administrative-Learning-Location-Intelligence-System-Lean/blob/e9c9383bf073d9f302ff474a2917cd1b4b7374e79015b98db4b5402bcf8f1c72/source/r0222-h-people/README.md) |
 
 ## <img src="../../../media-assets/header-accent-technical.svg" alt="" width="6" height="22"> Institutional distinctions
 
